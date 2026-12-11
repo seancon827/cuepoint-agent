@@ -7,8 +7,8 @@
   },
   "model": "claude-sonnet-5-5",
   "price_per_million_tokens": { "input": 2.0, "output": 10.0 },
-  "daily_budget_usd": 0.25,
-  "monthly_budget_usd": 5.0,
+  "daily_budget_usd": 2.0,
+  "monthly_budget_usd": 62.0,
   "max_output_tokens": 3000,
   "max_slides": 7,
   "reward_weights": {
