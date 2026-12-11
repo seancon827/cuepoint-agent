@@ -3,18 +3,13 @@
 Runs free on GitHub Actions once a day. It thinks, makes a post, publishes it,
 then scores its old posts by engagement and learns from them.
 
-## 1. Instagram (about 20 min, one time)
-1. Make the new Instagram account.
-2. Switch it to a Professional account (Settings → Account type → Creator).
-3. Make a Facebook Page and link the Instagram account to it.
-4. Go to developers.facebook.com → create an app (type: Business).
-   Add the "Instagram Graph API" product.
-5. In Graph API Explorer, generate a token with these permissions:
-   `instagram_basic, instagram_content_publish, instagram_manage_insights, pages_show_list, pages_read_engagement`
-6. Convert it to a long-lived token (Access Token Debugger → "Extend").
-   It lasts about 60 days. Put a reminder in your phone to renew it.
-7. Find your IG user ID: in Graph API Explorer run
-   `me/accounts?fields=instagram_business_account` and copy the `instagram_business_account` id.
+## 1. Instagram (uses Instagram Login, no Facebook Page)
+1. Instagram account @cuepoint.daily is a Creator account.
+2. Meta developer app with the Instagram use case ("Instagram API with Instagram Login"),
+   permissions `instagram_business_basic`, `instagram_business_content_publish`, `instagram_business_manage_insights`.
+3. In the app's Instagram API setup, @cuepoint.daily is added and a token is generated.
+   That token lasts about 60 days. Put a reminder in your phone to generate a new one and update the secret.
+4. IG user ID = the account ID shown next to @cuepoint.daily on that same setup page.
 
 ## 2. GitHub (10 min)
 8. Make a new PUBLIC repo (public so Instagram can download the images).

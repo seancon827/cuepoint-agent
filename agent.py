@@ -27,7 +27,8 @@ ROOT = pathlib.Path(__file__).parent
 CONFIG = json.loads((ROOT / "config.json").read_text(encoding="utf-8"))
 STATE_PATH = ROOT / "state.json"
 IMG_DIR = ROOT / "images"
-GRAPH = f"https://graph.facebook.com/{CONFIG.get('graph_api_version', 'v21.0')}"
+# Instagram API with Instagram Login (no Facebook Page needed)
+GRAPH = f"https://graph.instagram.com/{CONFIG.get('graph_api_version', 'v21.0')}"
 IG_USER_ID = os.environ.get("IG_USER_ID", "")
 IG_TOKEN = os.environ.get("IG_ACCESS_TOKEN", "")
 
