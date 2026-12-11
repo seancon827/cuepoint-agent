@@ -2,50 +2,53 @@
   "spend": {
     "2026-12-11": 0.00882
   },
-  "posts": [],
+  "posts": [
+    {
+      "date": "2026-12-11",
+      "theme": "Beginner EQ mixing: bass swap transition",
+      "format": "carousel",
+      "slides": [
+        {
+          "title": "Stop clashing basslines in your mixes",
+          "body": "Two kick drums and two basslines at once sounds muddy. Here's the 4-step fix that works on any controller."
+        },
+        {
+          "title": "Step 1: Kill the low EQ on the incoming track",
+          "body": "Before you bring the new track in, turn its low knob all the way down. Now you can push the fader up without any mud."
+        },
+        {
+          "title": "Step 2: Match the phrase, then fade in",
+          "body": "Start the new track on the first beat of a phrase (every 8 or 16 bars). Bring the fader up slowly while the lows stay cut."
+        },
+        {
+          "title": "Step 3: Swap the bass on the downbeat",
+          "body": "When the next phrase hits, pull the low EQ down on the old track and push it up on the new one at the same time. One bass at a time."
+        },
+        {
+          "title": "Step 4: Ease out the old track",
+          "body": "Once the bass swap is done, fade the old track's fader out or filter it away. Clean, tight, no clash."
+        },
+        {
+          "title": "Practice it for 10 minutes a day",
+          "body": "Pick two tracks with similar BPM. Loop the swap until it feels automatic. Save this for your next practice session."
+        }
+      ],
+      "caption": "The bass swap is the one transition that makes a beginner mix sound like a pro mix. Cut the lows on the incoming track, line up the phrase, swap on the downbeat. Try it today with any two tracks at a similar BPM. Save this for your next practice session and send it to a DJ friend who's still fighting muddy mixes.\n\n#djtips #djing #beginnerdj #ddjflx4 #mixingtips #djlife #basswap #learntodj #controllerdj #djtutorial",
+      "hypothesis": "A practical step-by-step carousel on a core beginner pain point (muddy mixes) will earn saves and shares as a reference post. Baseline test for the carousel format with an EQ topic.",
+      "images": [
+        "images/2026-12-11_0_1.jpg",
+        "images/2026-12-11_0_2.jpg",
+        "images/2026-12-11_0_3.jpg",
+        "images/2026-12-11_0_4.jpg",
+        "images/2026-12-11_0_5.jpg",
+        "images/2026-12-11_0_6.jpg"
+      ],
+      "media_id": "18207953020375874"
+    }
+  ],
   "lessons": [],
   "followers": {
     "2026-12-11": 0
   },
-  "pending": {
-    "date": "2026-12-11",
-    "theme": "Beginner EQ mixing: bass swap transition",
-    "format": "carousel",
-    "slides": [
-      {
-        "title": "Stop clashing basslines in your mixes",
-        "body": "Two kick drums and two basslines at once sounds muddy. Here's the 4-step fix that works on any controller."
-      },
-      {
-        "title": "Step 1: Kill the low EQ on the incoming track",
-        "body": "Before you bring the new track in, turn its low knob all the way down. Now you can push the fader up without any mud."
-      },
-      {
-        "title": "Step 2: Match the phrase, then fade in",
-        "body": "Start the new track on the first beat of a phrase (every 8 or 16 bars). Bring the fader up slowly while the lows stay cut."
-      },
-      {
-        "title": "Step 3: Swap the bass on the downbeat",
-        "body": "When the next phrase hits, pull the low EQ down on the old track and push it up on the new one at the same time. One bass at a time."
-      },
-      {
-        "title": "Step 4: Ease out the old track",
-        "body": "Once the bass swap is done, fade the old track's fader out or filter it away. Clean, tight, no clash."
-      },
-      {
-        "title": "Practice it for 10 minutes a day",
-        "body": "Pick two tracks with similar BPM. Loop the swap until it feels automatic. Save this for your next practice session."
-      }
-    ],
-    "caption": "The bass swap is the one transition that makes a beginner mix sound like a pro mix. Cut the lows on the incoming track, line up the phrase, swap on the downbeat. Try it today with any two tracks at a similar BPM. Save this for your next practice session and send it to a DJ friend who's still fighting muddy mixes.\n\n#djtips #djing #beginnerdj #ddjflx4 #mixingtips #djlife #basswap #learntodj #controllerdj #djtutorial",
-    "hypothesis": "A practical step-by-step carousel on a core beginner pain point (muddy mixes) will earn saves and shares as a reference post. Baseline test for the carousel format with an EQ topic.",
-    "images": [
-      "images/2026-12-11_0_1.jpg",
-      "images/2026-12-11_0_2.jpg",
-      "images/2026-12-11_0_3.jpg",
-      "images/2026-12-11_0_4.jpg",
-      "images/2026-12-11_0_5.jpg",
-      "images/2026-12-11_0_6.jpg"
-    ]
-  }
+  "pending": null
 }
