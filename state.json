@@ -85,6 +85,9 @@
         "voice": "Count, drop on the one, swap on the phrase. Try it in your next practice session."
       }
     ],
-    "video": "images/2026-12-11_1.mp4"
+    "video": "images/2026-12-11_1.mp4",
+    "attempts": 1,
+    "failed_at": 1797022581.831758,
+    "error": "API access blocked."
   }
 }
