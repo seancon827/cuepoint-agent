@@ -2,7 +2,9 @@ name: instagram-agent
 
 on:
   schedule:
-    - cron: "13 17 * * *"   # every day ~10:13am Denver time (17:13 UTC)
+    - cron: "13 15 * * *"   # ~8:13am Denver
+    - cron: "13 19 * * *"   # ~12:13pm Denver
+    - cron: "13 1 * * *"    # ~6:13pm Denver
   workflow_dispatch:         # lets you run it by hand from the Actions tab
 
 permissions:
