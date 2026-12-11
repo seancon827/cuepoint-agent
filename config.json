@@ -1,0 +1,24 @@
+{
+  "account": {
+    "niche": "Cue Point (@cuepoint.daily): practical DJ tips. Mixing and transition techniques, EQ and gain staging, phrasing and beatmatching, set building and track selection, controller and CDJ workflow, practice habits, playing your first gigs.",
+    "audience": "Beginner to intermediate DJs, roughly 16-30, who own a controller (like a DDJ-FLX4) and want to sound good enough to play out.",
+    "voice": "Like a DJ friend who's a few years ahead of you: confident, casual, specific, zero fluff. Short punchy lines. Concrete steps over vague advice.",
+    "never": "No politics, no swearing, no drug or alcohol references, no trashing other DJs or genres, never mention the owner's real name, school or location, never claim to have played specific venues or festivals, no fake stats."
+  },
+  "model": "claude-sonnet-5-5",
+  "price_per_million_tokens": { "input": 2.0, "output": 10.0 },
+  "daily_budget_usd": 0.25,
+  "monthly_budget_usd": 5.0,
+  "max_output_tokens": 3000,
+  "max_slides": 7,
+  "reward_weights": {
+    "likes": 1,
+    "comments": 3,
+    "saved": 5,
+    "shares": 6,
+    "reach": 0.05
+  },
+  "colors": { "background": "#111111", "text": "#FFFFFF", "accent": "#F5C518" },
+  "image_base_url": "https://raw.githubusercontent.com/YOUR_GITHUB_USERNAME/YOUR_REPO_NAME/main",
+  "graph_api_version": "v21.0"
+}
