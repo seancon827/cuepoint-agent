@@ -373,7 +373,40 @@ def reel_due(s):
     r = CONFIG.get("reels", {})
     if not r.get("enabled"):
         return False
-    return not any(p.get("format") == "reel" and p.get("date") == today() for p in s["posts"])
+    day = local_now().date().isoformat()
+    return not any(p.get("format") == "reel" and str(p.get("slot", "")).startswith(day) for p in s["posts"])
+
+
+# ---------------------------------------------------------------- posting times
+
+def local_now():
+    from zoneinfo import ZoneInfo
+    return datetime.datetime.now(ZoneInfo(CONFIG.get("timezone", "America/Denver")))
+
+
+def current_slot():
+    """The latest posting time that has passed today, e.g. '2026-12-11#1'. None before the first one."""
+    now = local_now()
+    passed = [i for i, t in enumerate(CONFIG["post_times_local"])
+              if now.time() >= datetime.time.fromisoformat(t)]
+    return f"{now.date().isoformat()}#{passed[-1]}" if passed else None
+
+
+def due():
+    """Exit 10 if this run should post (a posting time passed with no post yet, or a retry is due)."""
+    s = load_state()
+    p = s.get("pending")
+    if p:
+        if time.time() - p.get("failed_at", 0) > 3600:
+            print("Retrying a post that hasn't published yet.")
+            sys.exit(10)
+        print("Waiting before retrying the last failed post.")
+        return
+    slot = current_slot()
+    if slot and not any(x.get("slot") == slot for x in s["posts"]):
+        print(f"Post due for slot {slot}.")
+        sys.exit(10)
+    print("Nothing due right now.")
 
 
 # ---------------------------------------------------------------- commands
@@ -381,12 +414,8 @@ def reel_due(s):
 def plan():
     s = load_state()
     if s.get("pending"):
-        if s["pending"]["date"] < (datetime.date.today() - datetime.timedelta(days=2)).isoformat():
-            print("Dropping a post that failed to publish for 2+ days.")
-            s["pending"] = None
-        else:
-            print("A post is already waiting to publish.")
-            return
+        print("A post is already waiting to publish.")
+        return
     if not alive(s):
         save_state(s)
         return
@@ -401,7 +430,7 @@ def plan():
     tags = post.get("hashtags", [])
     caption = post.get("caption", "") + ("\n\n" + " ".join(tags) if tags else "")
     stem = f"{today()}_{len(s['posts'])}"
-    pending = {"date": today(), "theme": post.get("theme"), "caption": caption[:2200],
+    pending = {"date": today(), "slot": current_slot(), "theme": post.get("theme"), "caption": caption[:2200],
                "hypothesis": post.get("hypothesis")}
     if want_reel and post.get("scenes"):
         scenes = post["scenes"][:7]
@@ -452,6 +481,25 @@ def publish():
     print(f"Posted! media id {p['media_id']}")
 
 
+def publish_safely():
+    try:
+        publish()
+    except Exception as e:
+        s = load_state()
+        p = s.get("pending")
+        if p:
+            p["attempts"] = p.get("attempts", 0) + 1
+            p["failed_at"] = time.time()
+            p["error"] = str(e)[:500]
+            if p["attempts"] >= 3:
+                s.setdefault("failed_posts", []).append(p)
+                s["pending"] = None
+                print("Gave up on this post after 3 tries.")
+            save_state(s)
+        print(f"PUBLISH FAILED: {e}")
+        sys.exit(1)
+
+
 def status():
     s = load_state()
     print(f"Spent today: ${spent_today(s):.4f} / ${CONFIG['daily_budget_usd']}")
@@ -466,4 +514,4 @@ def status():
 
 if __name__ == "__main__":
     cmd = sys.argv[1] if len(sys.argv) > 1 else "status"
-    {"plan": plan, "publish": publish, "status": status}.get(cmd, status)()
+    {"due": due, "plan": plan, "publish": publish_safely, "status": status}.get(cmd, status)()

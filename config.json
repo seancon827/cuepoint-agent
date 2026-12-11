@@ -32,5 +32,11 @@
     "enabled": true,
     "piper_bin": "piper/piper",
     "voice_model": "voices/en_US-ryan-high.onnx"
-  }
+  },
+  "timezone": "America/Denver",
+  "post_times_local": [
+    "08:00",
+    "12:00",
+    "18:00"
+  ]
 }
