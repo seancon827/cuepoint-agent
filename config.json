@@ -19,6 +19,6 @@
     "reach": 0.05
   },
   "colors": { "background": "#111111", "text": "#FFFFFF", "accent": "#F5C518" },
-  "image_base_url": "https://raw.githubusercontent.com/YOUR_GITHUB_USERNAME/YOUR_REPO_NAME/main",
+  "image_base_url": "https://raw.githubusercontent.com/seancon827/cuepoint-agent/main",
   "graph_api_version": "v21.0"
 }
