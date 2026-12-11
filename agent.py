@@ -17,8 +17,10 @@ import datetime
 import json
 import os
 import pathlib
+import subprocess
 import sys
 import time
+import wave
 
 import requests
 from PIL import Image, ImageDraw, ImageFont
@@ -92,14 +94,14 @@ def graph_post(path, **params):
     return data
 
 
-def wait_until_ready(container_id):
-    for _ in range(30):
+def wait_until_ready(container_id, tries=30, every=5):
+    for _ in range(tries):
         status = graph_get(container_id, fields="status_code").get("status_code")
         if status == "FINISHED":
             return
         if status == "ERROR":
             raise RuntimeError(f"Instagram couldn't process container {container_id}")
-        time.sleep(5)
+        time.sleep(every)
     raise RuntimeError(f"Container {container_id} never finished processing")
 
 
@@ -143,8 +145,10 @@ def scoreboard(s):
     scored.sort(key=lambda p: p["score"], reverse=True)
 
     def line(p):
+        first = (p.get("slides") or p.get("scenes") or [{}])[0]
+        hook = first.get("title") or first.get("text") or ""
         return (f"- {p['date']} | {p.get('format')} | theme: {p.get('theme')} | "
-                f"first slide: {p['slides'][0].get('title', '')!r} | SCORE {p['score']} | "
+                f"hook: {hook!r} | SCORE {p['score']} | "
                 f"{p.get('metrics')} | was testing: {p.get('hypothesis')}")
 
     parts = []
@@ -164,7 +168,20 @@ def scoreboard(s):
     return "\n\n".join(parts)
 
 
-def think(s):
+REEL_FORMAT = """TODAY'S POST MUST BE A REEL: a short animated instruction video with a voiceover.
+- 4-7 scenes. Each scene: "text" = big on-screen words (max ~10 words), "voice" = what the narrator says
+  over it (1-2 natural, spoken sentences, max ~25 words). Total voiceover ~60-80 words (20-30 seconds).
+- Scene 1 is the hook: say the payoff in the first 2 seconds. Last scene: a quick recap or one clear next step.
+- Write the voice like a real DJ talking to a friend: contractions, short sentences, no reading of hashtags or symbols.
+Return ONLY a JSON object, no other text:
+{"lessons": ["..."],
+  "post": {"theme": "...", "format": "reel",
+           "scenes": [{"text": "...", "voice": "..."}],
+           "caption": "...", "hashtags": ["#..."],
+           "hypothesis": "what this post tests"}}"""
+
+
+def think(s, want_reel=False):
     import anthropic
 
     a = CONFIG["account"]
@@ -192,6 +209,8 @@ Return ONLY a JSON object, no other text:
            "slides": [{{"title": "...", "body": "..."}}],
            "caption": "...", "hashtags": ["#..."],
            "hypothesis": "what this post tests"}}}}"""
+    if want_reel:
+        system = system[: system.index("Return ONLY a JSON object")] + REEL_FORMAT
 
     user = f"Today is {today()}.\n\nYOUR CURRENT LESSONS:\n" + \
            ("\n".join(f"- {l}" for l in s["lessons"]) or "(none yet)") + \
@@ -273,6 +292,90 @@ def render(slides, stem):
     return paths
 
 
+# ---------------------------------------------------------------- reels (video + voiceover)
+
+GAP = 0.35  # seconds of silence after each scene
+
+
+def tts(text, out_wav):
+    """Speak text into a WAV file with Piper (free, runs offline on the GitHub runner)."""
+    r = CONFIG["reels"]
+    subprocess.run([str(ROOT / r["piper_bin"]), "--model", str(ROOT / r["voice_model"]),
+                    "--output_file", str(out_wav)],
+                   input=text.encode("utf-8"), check=True, capture_output=True)
+
+
+def wav_seconds(path):
+    with wave.open(str(path)) as w:
+        return w.getnframes() / w.getframerate()
+
+
+def reel_frame(lines, scene_i, total, path):
+    c = CONFIG["colors"]
+    W, H, M = 1080, 1920, 90
+    img = Image.new("RGB", (W, H), c["background"])
+    d = ImageDraw.Draw(img)
+    # progress bar across the top, one segment per scene
+    seg = (W - 2 * M - (total - 1) * 12) / total
+    for k in range(total):
+        x0 = M + k * (seg + 12)
+        d.rounded_rectangle([x0, 140, x0 + seg, 152], 6,
+                            fill=c["accent"] if k <= scene_i else "#333333")
+    d.text((M, 190), "CUE POINT", font=font(36, True), fill=c["accent"])
+    big = font(92, True)
+    block = 120 * len(lines)
+    y = (H - block) // 2 - 80
+    for ln in lines:
+        d.text((M, y), ln, font=big, fill=c["text"])
+        y += 120
+    d.text((M, H - 260), f"{scene_i + 1}/{total}", font=font(40), fill=c["accent"])
+    img.save(path, "PNG")
+
+
+def render_reel(scenes, stem):
+    build = ROOT / "build" / stem
+    build.mkdir(parents=True, exist_ok=True)
+    IMG_DIR.mkdir(exist_ok=True)
+    measure = ImageDraw.Draw(Image.new("RGB", (10, 10)))
+    entries, audio, params = [], b"", None
+    for i, sc in enumerate(scenes):
+        wav_path = build / f"s{i}.wav"
+        tts(sc["voice"], wav_path)
+        with wave.open(str(wav_path)) as w:
+            params = params or w.getparams()
+            audio += w.readframes(w.getnframes())
+            audio += b"\x00" * int(GAP * w.getframerate()) * w.getsampwidth() * w.getnchannels()
+        dur = wav_seconds(wav_path) + GAP
+        lines = wrap(measure, sc["text"], font(92, True), 1080 - 180)[:6]
+        # animate: reveal the on-screen words line by line while the voice talks
+        for k in range(1, len(lines) + 1):
+            frame = build / f"s{i}_{k}.png"
+            reel_frame(lines[:k], i, len(scenes), frame)
+            entries.append((frame, dur / len(lines)))
+    voice = build / "voice.wav"
+    with wave.open(str(voice), "wb") as w:
+        w.setparams(params)
+        w.writeframes(audio)
+    lst = build / "frames.txt"
+    with lst.open("w") as f:
+        for frame, dur in entries:
+            f.write(f"file '{frame.resolve()}'\nduration {dur:.3f}\n")
+        f.write(f"file '{entries[-1][0].resolve()}'\n")
+    out = IMG_DIR / f"{stem}.mp4"
+    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-f", "concat", "-safe", "0", "-i", str(lst),
+                    "-i", str(voice), "-vf", "fps=30,format=yuv420p", "-c:v", "libx264",
+                    "-preset", "veryfast", "-crf", "23", "-c:a", "aac", "-b:a", "128k", "-ar", "44100",
+                    "-shortest", "-movflags", "+faststart", str(out)], check=True)
+    return out.relative_to(ROOT).as_posix()
+
+
+def reel_due(s):
+    r = CONFIG.get("reels", {})
+    if not r.get("enabled"):
+        return False
+    return not any(p.get("format") == "reel" and p.get("date") == today() for p in s["posts"])
+
+
 # ---------------------------------------------------------------- commands
 
 def plan():
@@ -288,22 +391,29 @@ def plan():
         save_state(s)
         return
     update_scores(s)
-    data = think(s)
+    want_reel = reel_due(s)
+    data = think(s, want_reel)
     if data is None:
         save_state(s)
         return
     s["lessons"] = data.get("lessons", s["lessons"])[:12]
     post = data["post"]
-    slides = post["slides"][: CONFIG["max_slides"]]
     tags = post.get("hashtags", [])
     caption = post.get("caption", "") + ("\n\n" + " ".join(tags) if tags else "")
-    s["pending"] = {
-        "date": today(), "theme": post.get("theme"), "format": post.get("format"),
-        "slides": slides, "caption": caption[:2200], "hypothesis": post.get("hypothesis"),
-        "images": render(slides, f"{today()}_{len(s['posts'])}"),
-    }
+    stem = f"{today()}_{len(s['posts'])}"
+    pending = {"date": today(), "theme": post.get("theme"), "caption": caption[:2200],
+               "hypothesis": post.get("hypothesis")}
+    if want_reel and post.get("scenes"):
+        scenes = post["scenes"][:7]
+        pending.update(format="reel", scenes=scenes, video=render_reel(scenes, stem))
+        what = f"reel, {len(scenes)} scenes"
+    else:
+        slides = post["slides"][: CONFIG["max_slides"]]
+        pending.update(format=post.get("format"), slides=slides, images=render(slides, stem))
+        what = f"{len(slides)} slide(s)"
+    s["pending"] = pending
     save_state(s)
-    print(f"Planned: {post.get('theme')} ({len(slides)} slide(s)). Testing: {post.get('hypothesis')}")
+    print(f"Planned: {post.get('theme')} ({what}). Testing: {post.get('hypothesis')}")
 
 
 def publish():
@@ -313,6 +423,18 @@ def publish():
         print("Nothing to publish.")
         return
     base = CONFIG["image_base_url"].rstrip("/")
+    if p.get("video"):
+        # Reel: synthetic voiceover, so it's labeled as AI-generated
+        container = graph_post(f"{IG_USER_ID}/media", media_type="REELS",
+                               video_url=f"{base}/{p['video']}", caption=p["caption"],
+                               is_ai_generated="true")["id"]
+        wait_until_ready(container, tries=12, every=30)
+        p["media_id"] = graph_post(f"{IG_USER_ID}/media_publish", creation_id=container)["id"]
+        s["posts"].append(p)
+        s["pending"] = None
+        save_state(s)
+        print(f"Posted reel! media id {p['media_id']}")
+        return
     urls = [f"{base}/{img}" for img in p["images"]]
     if len(urls) == 1:
         container = graph_post(f"{IG_USER_ID}/media", image_url=urls[0], caption=p["caption"])["id"]

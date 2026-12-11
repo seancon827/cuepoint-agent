@@ -23,6 +23,21 @@ jobs:
         with:
           python-version: "3.12"
       - run: pip install anthropic requests pillow
+      - uses: actions/cache@v4
+        with:
+          path: |
+            piper
+            voices
+          key: piper-ryan-high-v1
+      - name: Install ffmpeg and Piper voice
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+          [ -x piper/piper ] || curl -sL https://github.com/rhasspy/piper/releases/download/2023.11.14-2/piper_linux_x86_64.tar.gz | tar xz
+          mkdir -p voices
+          V=https://huggingface.co/rhasspy/piper-voices/resolve/main/en/en_US/ryan/high
+          [ -f voices/en_US-ryan-high.onnx ] || curl -sL -o voices/en_US-ryan-high.onnx $V/en_US-ryan-high.onnx
+          [ -f voices/en_US-ryan-high.onnx.json ] || curl -sL -o voices/en_US-ryan-high.onnx.json $V/en_US-ryan-high.onnx.json
+          echo "Hello from Cue Point" | piper/piper --model voices/en_US-ryan-high.onnx --output_file /tmp/check.wav && echo "voice OK"
 
       - name: Think and make today's post
         run: python agent.py plan
@@ -37,7 +52,7 @@ jobs:
 
       - name: Post to Instagram
         run: |
-          sleep 30
+          sleep 45
           python agent.py publish
 
       - name: Save memory
