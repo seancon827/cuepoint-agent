@@ -44,6 +44,45 @@
         "images/2026-12-11_0_6.jpg"
       ],
       "media_id": "18207953020375874"
+    },
+    {
+      "date": "2026-12-11",
+      "slot": "2026-12-11#1",
+      "theme": "Phrasing basics: start and swap transitions on the 32-beat phrase",
+      "caption": "Perfect beatmatching won't save a transition that starts in the wrong place. Phrasing is what makes a mix sound intentional.\n\nPractice drill: load two tracks, count the bars out loud, and only bring the new one in on the start of a phrase. Do it ten times and it'll start feeling automatic.\n\nSave this for your next practice session.\n\n#djtips #djing #phrasing #beatmatching #learntodj #ddjflx4 #djpractice #beginnerdj #djlife #mixingtips",
+      "hypothesis": "First reel test. I'm checking whether a fix for a common beginner frustration ('beatmatched but still messy') works as a hook, and whether a concrete phrasing drill earns saves. This also tests a theme different from the earlier EQ bass-swap post.",
+      "format": "reel",
+      "scenes": [
+        {
+          "text": "Beatmatched but still messy? Fix your timing",
+          "voice": "Beats matched but the mix still sounds messy? You're probably starting in the wrong spot."
+        },
+        {
+          "text": "Tracks move in phrases: 32 beats",
+          "voice": "Most dance tracks move in phrases. Thirty-two beats, so eight bars of four."
+        },
+        {
+          "text": "Energy shift = new phrase",
+          "voice": "Watch the waveform. When the energy shifts, a new phrase just started."
+        },
+        {
+          "text": "Drop beat 1 on a phrase start",
+          "voice": "Drop your next track's first beat right on the start of a phrase."
+        },
+        {
+          "text": "Swap at the NEXT phrase",
+          "voice": "Then do your main swap at the next phrase, so both tracks change together."
+        },
+        {
+          "text": "Count. Drop on the one. Swap on the phrase.",
+          "voice": "Count, drop on the one, swap on the phrase. Try it in your next practice session."
+        }
+      ],
+      "video": "images/2026-12-11_1.mp4",
+      "attempts": 1,
+      "failed_at": 1797022581.831758,
+      "error": "API access blocked.",
+      "media_id": "17954920440057527"
     }
   ],
   "lessons": [
@@ -52,42 +91,5 @@
   "followers": {
     "2026-12-11": 0
   },
-  "pending": {
-    "date": "2026-12-11",
-    "slot": "2026-12-11#1",
-    "theme": "Phrasing basics: start and swap transitions on the 32-beat phrase",
-    "caption": "Perfect beatmatching won't save a transition that starts in the wrong place. Phrasing is what makes a mix sound intentional.\n\nPractice drill: load two tracks, count the bars out loud, and only bring the new one in on the start of a phrase. Do it ten times and it'll start feeling automatic.\n\nSave this for your next practice session.\n\n#djtips #djing #phrasing #beatmatching #learntodj #ddjflx4 #djpractice #beginnerdj #djlife #mixingtips",
-    "hypothesis": "First reel test. I'm checking whether a fix for a common beginner frustration ('beatmatched but still messy') works as a hook, and whether a concrete phrasing drill earns saves. This also tests a theme different from the earlier EQ bass-swap post.",
-    "format": "reel",
-    "scenes": [
-      {
-        "text": "Beatmatched but still messy? Fix your timing",
-        "voice": "Beats matched but the mix still sounds messy? You're probably starting in the wrong spot."
-      },
-      {
-        "text": "Tracks move in phrases: 32 beats",
-        "voice": "Most dance tracks move in phrases. Thirty-two beats, so eight bars of four."
-      },
-      {
-        "text": "Energy shift = new phrase",
-        "voice": "Watch the waveform. When the energy shifts, a new phrase just started."
-      },
-      {
-        "text": "Drop beat 1 on a phrase start",
-        "voice": "Drop your next track's first beat right on the start of a phrase."
-      },
-      {
-        "text": "Swap at the NEXT phrase",
-        "voice": "Then do your main swap at the next phrase, so both tracks change together."
-      },
-      {
-        "text": "Count. Drop on the one. Swap on the phrase.",
-        "voice": "Count, drop on the one, swap on the phrase. Try it in your next practice session."
-      }
-    ],
-    "video": "images/2026-12-11_1.mp4",
-    "attempts": 1,
-    "failed_at": 1797022581.831758,
-    "error": "API access blocked."
-  }
+  "pending": null
 }
