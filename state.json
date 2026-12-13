@@ -102,6 +102,42 @@
       },
       "permalink": "https://www.instagram.com/reel/Dg2JkjjAHqM/",
       "score": 11.05
+    },
+    {
+      "date": "2026-12-13",
+      "slot": "2026-12-12#2",
+      "theme": "Gain staging basics: set trim on the drop, match channel meters, keep the master out of the red",
+      "caption": "If your transitions jump in volume or start sounding crunchy, check your gain before you blame your EQ.\n\nThe routine:\n1. EQs flat, channel fader up\n2. Play the loudest part of the track and set the trim so the meter peaks just under red\n3. Do the same for the incoming track in your headphones\n4. Keep the master out of the red. For more volume, turn up the speakers, not the mixer.\n\nSave this and run through it before your next practice mix.\n\n#djtips #gainstaging #beginnerdj #djing #ddjflx4 #djpractice #learntodj #mixingtips #djlife #rekordbox",
+      "hypothesis": "Building on what worked: a reel with a pain-point hook and a concrete step-by-step fix. Testing a new theme, gain staging, to see whether a quick pre-mix routine people can use at their controller earns more saves and shares than the phrasing reel did (11.05).",
+      "format": "reel",
+      "scenes": [
+        {
+          "text": "Volume jumps when you mix? Fix your gain",
+          "voice": "Volume jumping when you mix in? That's your gain, not your EQ."
+        },
+        {
+          "text": "EQs flat. Fader all the way up.",
+          "voice": "Start with your EQs flat at twelve and the channel fader all the way up."
+        },
+        {
+          "text": "Play the drop. Set the TRIM.",
+          "voice": "Play the drop, then turn the trim knob until the meter sits just under the red."
+        },
+        {
+          "text": "Next track: same peak, same spot",
+          "voice": "Do the same on the next track. Both meters should peak at the same spot."
+        },
+        {
+          "text": "Master never hits red",
+          "voice": "Keep the master out of the red. Need it louder? Turn up the speakers."
+        },
+        {
+          "text": "Trim on the drop. Match meters. No red.",
+          "voice": "Trim on the drop, match the meters, no red. Try it tonight."
+        }
+      ],
+      "video": "images/2026-12-13_2.mp4",
+      "media_id": "18103491428099860"
     }
   ],
   "lessons": [
@@ -115,39 +151,5 @@
     "2026-12-11": 0,
     "2026-12-13": 0
   },
-  "pending": {
-    "date": "2026-12-13",
-    "slot": "2026-12-12#2",
-    "theme": "Gain staging basics: set trim on the drop, match channel meters, keep the master out of the red",
-    "caption": "If your transitions jump in volume or start sounding crunchy, check your gain before you blame your EQ.\n\nThe routine:\n1. EQs flat, channel fader up\n2. Play the loudest part of the track and set the trim so the meter peaks just under red\n3. Do the same for the incoming track in your headphones\n4. Keep the master out of the red. For more volume, turn up the speakers, not the mixer.\n\nSave this and run through it before your next practice mix.\n\n#djtips #gainstaging #beginnerdj #djing #ddjflx4 #djpractice #learntodj #mixingtips #djlife #rekordbox",
-    "hypothesis": "Building on what worked: a reel with a pain-point hook and a concrete step-by-step fix. Testing a new theme, gain staging, to see whether a quick pre-mix routine people can use at their controller earns more saves and shares than the phrasing reel did (11.05).",
-    "format": "reel",
-    "scenes": [
-      {
-        "text": "Volume jumps when you mix? Fix your gain",
-        "voice": "Volume jumping when you mix in? That's your gain, not your EQ."
-      },
-      {
-        "text": "EQs flat. Fader all the way up.",
-        "voice": "Start with your EQs flat at twelve and the channel fader all the way up."
-      },
-      {
-        "text": "Play the drop. Set the TRIM.",
-        "voice": "Play the drop, then turn the trim knob until the meter sits just under the red."
-      },
-      {
-        "text": "Next track: same peak, same spot",
-        "voice": "Do the same on the next track. Both meters should peak at the same spot."
-      },
-      {
-        "text": "Master never hits red",
-        "voice": "Keep the master out of the red. Need it louder? Turn up the speakers."
-      },
-      {
-        "text": "Trim on the drop. Match meters. No red.",
-        "voice": "Trim on the drop, match the meters, no red. Try it tonight."
-      }
-    ],
-    "video": "images/2026-12-13_2.mp4"
-  }
+  "pending": null
 }
