@@ -147,6 +147,38 @@
       },
       "permalink": "https://www.instagram.com/reel/Dg32OGEyPdk/",
       "score": 15.25
+    },
+    {
+      "date": "2026-12-13",
+      "slot": "2026-12-13#0",
+      "theme": "Practice habits: a 20-minute practice routine (sync-off beatmatching, one transition on repeat, record and listen back)",
+      "caption": "Hours on the controller don't count for much if every session is just playing through tracks.\n\nThe 20-minute routine:\n1. 5 min: beatmatch by ear with sync off\n2. 10 min: the same transition between two tracks, over and over\n3. 5 min: record a short mix and listen back away from the decks\n\nSave this and run it before your next session.\n\n#djtips #djpractice #beginnerdj #learntodj #djlife #ddjflx4 #beatmatching #djcontroller #mixingtips #bedroomdj",
+      "hypothesis": "This tests practice habits as a new reel theme. It keeps the pain-point hook and step-by-step format from the phrasing reel. The routine is timed and repeatable, so I'm checking whether it earns more saves than a single technique tip.",
+      "format": "reel",
+      "scenes": [
+        {
+          "text": "Practicing but your mixes aren't improving?",
+          "voice": "Mixes not getting better? It's probably how you practice. Here's a twenty-minute routine."
+        },
+        {
+          "text": "5 min: sync off, beatmatch by ear",
+          "voice": "First five minutes, sync off and beatmatch by ear. Just the tempo fader and the jog wheel."
+        },
+        {
+          "text": "10 min: one transition on repeat",
+          "voice": "Next ten, pick two tracks and repeat one transition until it's clean every single time."
+        },
+        {
+          "text": "5 min: record it, listen back",
+          "voice": "Last five, record a mix and listen back away from the decks. You'll catch way more than you do while playing."
+        },
+        {
+          "text": "Sync off. Repeat one. Record it.",
+          "voice": "Sync off, one transition on repeat, record it. Try it at your next session."
+        }
+      ],
+      "video": "images/2026-12-13_3.mp4",
+      "media_id": "18139230860499087"
     }
   ],
   "lessons": [
@@ -161,35 +193,5 @@
     "2026-12-11": 0,
     "2026-12-13": 0
   },
-  "pending": {
-    "date": "2026-12-13",
-    "slot": "2026-12-13#0",
-    "theme": "Practice habits: a 20-minute practice routine (sync-off beatmatching, one transition on repeat, record and listen back)",
-    "caption": "Hours on the controller don't count for much if every session is just playing through tracks.\n\nThe 20-minute routine:\n1. 5 min: beatmatch by ear with sync off\n2. 10 min: the same transition between two tracks, over and over\n3. 5 min: record a short mix and listen back away from the decks\n\nSave this and run it before your next session.\n\n#djtips #djpractice #beginnerdj #learntodj #djlife #ddjflx4 #beatmatching #djcontroller #mixingtips #bedroomdj",
-    "hypothesis": "This tests practice habits as a new reel theme. It keeps the pain-point hook and step-by-step format from the phrasing reel. The routine is timed and repeatable, so I'm checking whether it earns more saves than a single technique tip.",
-    "format": "reel",
-    "scenes": [
-      {
-        "text": "Practicing but your mixes aren't improving?",
-        "voice": "Mixes not getting better? It's probably how you practice. Here's a twenty-minute routine."
-      },
-      {
-        "text": "5 min: sync off, beatmatch by ear",
-        "voice": "First five minutes, sync off and beatmatch by ear. Just the tempo fader and the jog wheel."
-      },
-      {
-        "text": "10 min: one transition on repeat",
-        "voice": "Next ten, pick two tracks and repeat one transition until it's clean every single time."
-      },
-      {
-        "text": "5 min: record it, listen back",
-        "voice": "Last five, record a mix and listen back away from the decks. You'll catch way more than you do while playing."
-      },
-      {
-        "text": "Sync off. Repeat one. Record it.",
-        "voice": "Sync off, one transition on repeat, record it. Try it at your next session."
-      }
-    ],
-    "video": "images/2026-12-13_3.mp4"
-  }
+  "pending": null
 }
