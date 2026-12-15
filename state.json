@@ -189,6 +189,42 @@
       },
       "permalink": "https://www.instagram.com/reel/Dg5bGZHMrJK/",
       "score": 9.7
+    },
+    {
+      "date": "2026-12-15",
+      "slot": "2026-12-14#2",
+      "theme": "Track selection: harmonic mixing with Camelot key codes (same number, one up or down, swap the letter) to avoid key clashes",
+      "caption": "Your beats are locked but the blend still sounds wrong? Check the keys before you blame your mixing.\n\nThe four safe moves:\n1. Same code (8A \u2192 8A)\n2. One number up (8A \u2192 9A)\n3. One number down (8A \u2192 7A)\n4. Same number, swap letter (8A \u2192 8B)\n\nKey detection isn't perfect, so always trust your ears in the headphones first. Save this for when you're building your next set.\n\n#djtips #harmonicmixing #camelotwheel #djlife #beginnerdj #ddjflx4 #rekordbox #djing #learntodj #mixingtips",
+      "hypothesis": "Building on what's working: a reel with a pain-point hook, a concrete software and controller fix, and a short memorable rule in the recap, since the technical reels earned the saves. New test: track selection (harmonic mixing) as a theme. A four-rule cheat sheet people check while building playlists should earn more saves than the gain staging reel (2), and might earn the account's first shares.",
+      "format": "reel",
+      "scenes": [
+        {
+          "text": "Beatmatched but it still sounds sour? Check the key",
+          "voice": "If your blend sounds off even with the beats locked, it's probably a key clash. Here's the quick fix."
+        },
+        {
+          "text": "Show keys as Camelot codes, like 8A",
+          "voice": "Set your software's key display to Camelot-style codes. Every track gets a number and a letter."
+        },
+        {
+          "text": "Same code = safest blend",
+          "voice": "Same code is the safe bet. 8A into 8A sits together clean."
+        },
+        {
+          "text": "One number up or down works too",
+          "voice": "Moving one step either way, like 8A to 9A or 7A, still sounds smooth."
+        },
+        {
+          "text": "Same number, swap the letter",
+          "voice": "And 8A to 8B flips minor to major. It's a mood change, but it's still clean."
+        },
+        {
+          "text": "Same. Up one. Down one. Swap letter.",
+          "voice": "So it's same, up one, down one, or swap the letter. Sort your next playlist by key and try it tonight."
+        }
+      ],
+      "video": "images/2026-12-15_4.mp4",
+      "media_id": "18133543756868392"
     }
   ],
   "lessons": [
@@ -206,39 +242,5 @@
     "2026-12-13": 0,
     "2026-12-15": 0
   },
-  "pending": {
-    "date": "2026-12-15",
-    "slot": "2026-12-14#2",
-    "theme": "Track selection: harmonic mixing with Camelot key codes (same number, one up or down, swap the letter) to avoid key clashes",
-    "caption": "Your beats are locked but the blend still sounds wrong? Check the keys before you blame your mixing.\n\nThe four safe moves:\n1. Same code (8A \u2192 8A)\n2. One number up (8A \u2192 9A)\n3. One number down (8A \u2192 7A)\n4. Same number, swap letter (8A \u2192 8B)\n\nKey detection isn't perfect, so always trust your ears in the headphones first. Save this for when you're building your next set.\n\n#djtips #harmonicmixing #camelotwheel #djlife #beginnerdj #ddjflx4 #rekordbox #djing #learntodj #mixingtips",
-    "hypothesis": "Building on what's working: a reel with a pain-point hook, a concrete software and controller fix, and a short memorable rule in the recap, since the technical reels earned the saves. New test: track selection (harmonic mixing) as a theme. A four-rule cheat sheet people check while building playlists should earn more saves than the gain staging reel (2), and might earn the account's first shares.",
-    "format": "reel",
-    "scenes": [
-      {
-        "text": "Beatmatched but it still sounds sour? Check the key",
-        "voice": "If your blend sounds off even with the beats locked, it's probably a key clash. Here's the quick fix."
-      },
-      {
-        "text": "Show keys as Camelot codes, like 8A",
-        "voice": "Set your software's key display to Camelot-style codes. Every track gets a number and a letter."
-      },
-      {
-        "text": "Same code = safest blend",
-        "voice": "Same code is the safe bet. 8A into 8A sits together clean."
-      },
-      {
-        "text": "One number up or down works too",
-        "voice": "Moving one step either way, like 8A to 9A or 7A, still sounds smooth."
-      },
-      {
-        "text": "Same number, swap the letter",
-        "voice": "And 8A to 8B flips minor to major. It's a mood change, but it's still clean."
-      },
-      {
-        "text": "Same. Up one. Down one. Swap letter.",
-        "voice": "So it's same, up one, down one, or swap the letter. Sort your next playlist by key and try it tonight."
-      }
-    ],
-    "video": "images/2026-12-15_4.mp4"
-  }
+  "pending": null
 }
