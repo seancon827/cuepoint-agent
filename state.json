@@ -1,7 +1,8 @@
 {
   "spend": {
     "2026-12-11": 0.044508,
-    "2026-12-13": 0.08766
+    "2026-12-13": 0.08766,
+    "2026-12-15": 0.056216
   },
   "posts": [
     {
@@ -96,12 +97,12 @@
       "metrics": {
         "likes": 1,
         "comments": 0,
-        "reach": 101,
+        "reach": 102,
         "saved": 1,
         "shares": 0
       },
       "permalink": "https://www.instagram.com/reel/Dg2JkjjAHqM/",
-      "score": 11.05
+      "score": 11.1
     },
     {
       "date": "2026-12-13",
@@ -141,12 +142,12 @@
       "metrics": {
         "likes": 0,
         "comments": 0,
-        "reach": 105,
+        "reach": 106,
         "saved": 2,
         "shares": 0
       },
       "permalink": "https://www.instagram.com/reel/Dg32OGEyPdk/",
-      "score": 15.25
+      "score": 15.3
     },
     {
       "date": "2026-12-13",
@@ -178,20 +179,66 @@
         }
       ],
       "video": "images/2026-12-13_3.mp4",
-      "media_id": "18139230860499087"
+      "media_id": "18139230860499087",
+      "metrics": {
+        "likes": 4,
+        "comments": 0,
+        "reach": 114,
+        "saved": 0,
+        "shares": 0
+      },
+      "permalink": "https://www.instagram.com/reel/Dg5bGZHMrJK/",
+      "score": 9.7
     }
   ],
   "lessons": [
-    "Only 3 posts so far, and the gain staging reel from 2026-12-13 has no results yet. Every lesson here is a tentative signal, not a rule.",
-    "Reels got far more reach than carousels: the phrasing reel reached 101 accounts, the EQ carousel reached 1. Keep making reels while the data builds, and retest carousels later.",
-    "A hook that names a frustration beginners already feel ('Beatmatched but still messy?') plus a concrete fix earned a save. Keep using pain-point hooks with a promised fix.",
-    "Saves and shares are the high-value metrics. Posts should be step-by-step and easy to reuse at the controller, not just inspiring.",
-    "Followers are still at 0, so reach probably comes from non-followers. The hook has to land with people who've never seen the account.",
-    "Themes not yet tested in reel format: set building, practice habits, first gigs, CDJ workflow. Rotate through them to find the strongest topic, and don't repeat EQ bass swap, phrasing or gain staging yet."
+    "All four posts are from one week with 0 followers, so every lesson is tentative. Reach seems to come from non-followers, so the hook has to land with strangers.",
+    "Reels reach about 100-115 accounts each. The only carousel reached 1. Keep making reels and retest carousels later.",
+    "Reach barely changes between reels (102-114), so the score is decided by saves. Optimize for saves first.",
+    "Technical fixes you do at the controller earned saves: gain staging got 2 (15.3), phrasing got 1 (11.1). The practice routine got 4 likes and 0 saves (9.7). Concrete mixer or software fixes beat general habit advice.",
+    "Pain-point hooks that name the symptom and promise a fix ('Volume jumps when you mix? Fix your gain') led the top two posts. Keep using them.",
+    "No post has earned a share or comment yet. Shares (x6) are the biggest untapped lever.",
+    "Short rules people can remember and reuse ('trim on the drop, match meters, master out of the red') seem to drive saves. End with a compact recap.",
+    "Themes not yet tested as reels: set building and track selection, first gigs, CDJ workflow. Don't repeat EQ bass swap, phrasing, gain staging or practice routine yet."
   ],
   "followers": {
     "2026-12-11": 0,
-    "2026-12-13": 0
+    "2026-12-13": 0,
+    "2026-12-15": 0
   },
-  "pending": null
+  "pending": {
+    "date": "2026-12-15",
+    "slot": "2026-12-14#2",
+    "theme": "Track selection: harmonic mixing with Camelot key codes (same number, one up or down, swap the letter) to avoid key clashes",
+    "caption": "Your beats are locked but the blend still sounds wrong? Check the keys before you blame your mixing.\n\nThe four safe moves:\n1. Same code (8A \u2192 8A)\n2. One number up (8A \u2192 9A)\n3. One number down (8A \u2192 7A)\n4. Same number, swap letter (8A \u2192 8B)\n\nKey detection isn't perfect, so always trust your ears in the headphones first. Save this for when you're building your next set.\n\n#djtips #harmonicmixing #camelotwheel #djlife #beginnerdj #ddjflx4 #rekordbox #djing #learntodj #mixingtips",
+    "hypothesis": "Building on what's working: a reel with a pain-point hook, a concrete software and controller fix, and a short memorable rule in the recap, since the technical reels earned the saves. New test: track selection (harmonic mixing) as a theme. A four-rule cheat sheet people check while building playlists should earn more saves than the gain staging reel (2), and might earn the account's first shares.",
+    "format": "reel",
+    "scenes": [
+      {
+        "text": "Beatmatched but it still sounds sour? Check the key",
+        "voice": "If your blend sounds off even with the beats locked, it's probably a key clash. Here's the quick fix."
+      },
+      {
+        "text": "Show keys as Camelot codes, like 8A",
+        "voice": "Set your software's key display to Camelot-style codes. Every track gets a number and a letter."
+      },
+      {
+        "text": "Same code = safest blend",
+        "voice": "Same code is the safe bet. 8A into 8A sits together clean."
+      },
+      {
+        "text": "One number up or down works too",
+        "voice": "Moving one step either way, like 8A to 9A or 7A, still sounds smooth."
+      },
+      {
+        "text": "Same number, swap the letter",
+        "voice": "And 8A to 8B flips minor to major. It's a mood change, but it's still clean."
+      },
+      {
+        "text": "Same. Up one. Down one. Swap letter.",
+        "voice": "So it's same, up one, down one, or swap the letter. Sort your next playlist by key and try it tonight."
+      }
+    ],
+    "video": "images/2026-12-15_4.mp4"
+  }
 }
