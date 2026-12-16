@@ -235,6 +235,42 @@
       },
       "permalink": "https://www.instagram.com/reel/Dg9Or_aNrc2/",
       "score": 19.25
+    },
+    {
+      "date": "2026-12-16",
+      "slot": "2026-12-15#2",
+      "theme": "CDJ workflow: four setup checks for controller DJs playing CDJs for the first time (USB export, Master Tempo, tempo range, vinyl jog mode)",
+      "caption": "First time on CDJs after learning on a controller? The mixing is the same skill. The setup is what catches people out.\n\nRun these four checks before you play:\n1. Playlists exported to USB from rekordbox, with cues and grids\n2. Master Tempo on, so the key stays put when you pitch\n3. Tempo range checked. A narrower range means finer control\n4. Jog set to vinyl mode, so you can hold the track with the platter\n\nSave this for the day before your first CDJ session.\n\n#djtips #cdj #pioneerdj #rekordbox #djlife #learntodj #beginnerdj #ddjflx4 #djing #djpractice",
+      "hypothesis": "Builds on what's working: a pain-point hook, concrete settings at the gear and a compact four-item recap. Tests a new theme, CDJ workflow, framed around a moment of anxiety many controller DJs face. A pre-gig checklist should earn saves and the account's first shares, since people send it to friends about to play on CDJs.",
+      "format": "reel",
+      "scenes": [
+        {
+          "text": "Controller to CDJs? Do these 4 checks first",
+          "voice": "Moving from a controller to CDJs? Do these four checks before your first track."
+        },
+        {
+          "text": "1. Export your playlists to USB",
+          "voice": "Export your playlists to a USB stick in rekordbox. Your cues and beatgrids come with you."
+        },
+        {
+          "text": "2. Turn Master Tempo on",
+          "voice": "Turn on Master Tempo. That keeps the key steady when you move the pitch fader."
+        },
+        {
+          "text": "3. Check the tempo range",
+          "voice": "Check the tempo range setting. A narrower range gives you finer pitch control when you beatmatch."
+        },
+        {
+          "text": "4. Set the jog to vinyl mode",
+          "voice": "Set the jog to vinyl mode, so touching the top of the platter holds the track like on your controller."
+        },
+        {
+          "text": "USB. Master Tempo. Range. Vinyl mode.",
+          "voice": "So that's USB, Master Tempo, tempo range and vinyl mode. Check all four and you won't freeze up."
+        }
+      ],
+      "video": "images/2026-12-16_5.mp4",
+      "media_id": "18136263877703640"
     }
   ],
   "lessons": [
@@ -253,39 +289,5 @@
     "2026-12-15": 0,
     "2026-12-16": 2
   },
-  "pending": {
-    "date": "2026-12-16",
-    "slot": "2026-12-15#2",
-    "theme": "CDJ workflow: four setup checks for controller DJs playing CDJs for the first time (USB export, Master Tempo, tempo range, vinyl jog mode)",
-    "caption": "First time on CDJs after learning on a controller? The mixing is the same skill. The setup is what catches people out.\n\nRun these four checks before you play:\n1. Playlists exported to USB from rekordbox, with cues and grids\n2. Master Tempo on, so the key stays put when you pitch\n3. Tempo range checked. A narrower range means finer control\n4. Jog set to vinyl mode, so you can hold the track with the platter\n\nSave this for the day before your first CDJ session.\n\n#djtips #cdj #pioneerdj #rekordbox #djlife #learntodj #beginnerdj #ddjflx4 #djing #djpractice",
-    "hypothesis": "Builds on what's working: a pain-point hook, concrete settings at the gear and a compact four-item recap. Tests a new theme, CDJ workflow, framed around a moment of anxiety many controller DJs face. A pre-gig checklist should earn saves and the account's first shares, since people send it to friends about to play on CDJs.",
-    "format": "reel",
-    "scenes": [
-      {
-        "text": "Controller to CDJs? Do these 4 checks first",
-        "voice": "Moving from a controller to CDJs? Do these four checks before your first track."
-      },
-      {
-        "text": "1. Export your playlists to USB",
-        "voice": "Export your playlists to a USB stick in rekordbox. Your cues and beatgrids come with you."
-      },
-      {
-        "text": "2. Turn Master Tempo on",
-        "voice": "Turn on Master Tempo. That keeps the key steady when you move the pitch fader."
-      },
-      {
-        "text": "3. Check the tempo range",
-        "voice": "Check the tempo range setting. A narrower range gives you finer pitch control when you beatmatch."
-      },
-      {
-        "text": "4. Set the jog to vinyl mode",
-        "voice": "Set the jog to vinyl mode, so touching the top of the platter holds the track like on your controller."
-      },
-      {
-        "text": "USB. Master Tempo. Range. Vinyl mode.",
-        "voice": "So that's USB, Master Tempo, tempo range and vinyl mode. Check all four and you won't freeze up."
-      }
-    ],
-    "video": "images/2026-12-16_5.mp4"
-  }
+  "pending": null
 }
