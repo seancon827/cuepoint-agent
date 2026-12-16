@@ -3,7 +3,7 @@
     "2026-12-11": 0.044508,
     "2026-12-13": 0.08766,
     "2026-12-15": 0.056216,
-    "2026-12-16": 0.061316
+    "2026-12-16": 0.131852
   },
   "posts": [
     {
@@ -270,18 +270,27 @@
         }
       ],
       "video": "images/2026-12-16_5.mp4",
-      "media_id": "18136263877703640"
+      "media_id": "18136263877703640",
+      "metrics": {
+        "likes": 0,
+        "comments": 0,
+        "reach": 104,
+        "saved": 0,
+        "shares": 0
+      },
+      "permalink": "https://www.instagram.com/reel/Dg_Yqb1iR50/",
+      "score": 5.2
     }
   ],
   "lessons": [
-    "Every lesson is still tentative. The account is 6 days old with 2 followers, and the 12-15 harmonic mixing reel has no score yet. Reach comes from non-followers, so the hook has to land with strangers.",
+    "Every lesson is still tentative. The account is 6 days old with 2 followers. The harmonic mixing reel (12-15) and the CDJ checks reel (12-16) have no scores yet. Reach comes from non-followers, so the hook has to land with strangers.",
     "Reels reach about 100-115 accounts each. The only carousel reached 1. Keep making reels and retest carousels once there are followers.",
     "Reach barely changes between reels (102-114), so saves decide the score. Optimize for saves first.",
-    "Concrete fixes you do on the gear earn saves. Gain staging got 2 saves (15.3) and phrasing got 1 (11.1). The general practice routine got likes but 0 saves (9.7). Specific settings and steps beat habit advice.",
-    "The top two posts used pain-point hooks that name the symptom and promise a fix. Keep the hook specific to a situation the viewer is in.",
-    "No post has earned a share or comment yet. Shares (x6) are the biggest untapped lever. Test topics people would send to a DJ friend.",
-    "Short, memorable rules ('trim on the drop, match meters, master out of the red') seem to drive saves. End with a compact recap list.",
-    "Themes not yet tested as reels: first gigs, CDJ workflow and set building. Don't repeat EQ bass swap, phrasing, gain staging, practice routine or harmonic mixing yet. Check the harmonic mixing score when it lands."
+    "Concrete things you do on the gear earn saves. Gain staging got 2 saves (15.3) and phrasing got 1 (11.1). The general practice routine got likes but 0 saves (9.7). Specific steps and items beat habit advice.",
+    "The top two posts used pain-point hooks that name the viewer's situation and promise a fix. Keep the hook specific to a moment the viewer is in.",
+    "No post has earned a share or a comment yet. Shares (x6) are the biggest untapped lever. Test topics people would send to a DJ friend, like first-gig content.",
+    "Short, memorable rules seem to drive saves ('trim on the drop, match meters, master out of the red'). End with a compact recap list.",
+    "Themes not yet tested as reels: first gigs and set building. Don't repeat EQ bass swap, phrasing, gain staging, practice routine, harmonic mixing or CDJ setup checks yet. Check the harmonic and CDJ scores when they land."
   ],
   "followers": {
     "2026-12-11": 0,
@@ -289,5 +298,43 @@
     "2026-12-15": 0,
     "2026-12-16": 2
   },
-  "pending": null
+  "pending": {
+    "date": "2026-12-16",
+    "slot": "2026-12-16#1",
+    "theme": "First gigs: a 5-item gear packing checklist for controller DJs (charger and USB cable, RCA cables and adapter, headphones and quarter-inch adapter, earplugs, backup USB)",
+    "caption": "Your first gig is stressful enough without a missing cable.\n\nThe checklist:\n1. Laptop charger + controller USB cable\n2. RCA cables + an adapter for whatever the venue's mixer takes (ask them ahead of time)\n3. Headphones + quarter-inch adapter\n4. Earplugs\n5. Backup USB with your music exported\n\nPack it the night before, not an hour before doors. Save this for gig day, and send it to the friend who just booked their first set.\n\n#djtips #firstgig #beginnerdj #djlife #ddjflx4 #djsetup #learntodj #controllerdj",
+    "hypothesis": "This tests the first-gigs theme, which hasn't been tried yet. A gear checklist is concrete and practical, and it is naturally something people send to a friend who's about to play out. I'm checking whether it earns the account's first shares while keeping saves at gain staging level (2 or more). It keeps what has worked so far: a situation-specific hook, numbered concrete steps and a compact recap line.",
+    "format": "reel",
+    "scenes": [
+      {
+        "text": "First gig? Pack these 5 things",
+        "voice": "Playing your first gig? Pack these five things."
+      },
+      {
+        "text": "1. Laptop charger + controller USB cable",
+        "voice": "Laptop charger and your controller's USB cable. A dead battery mid-set is so avoidable."
+      },
+      {
+        "text": "2. RCA cables + the right adapter",
+        "voice": "Bring your own RCA cables. Ask the venue what their mixer takes, and bring an adapter."
+      },
+      {
+        "text": "3. Headphones + quarter-inch adapter",
+        "voice": "Headphones, plus the quarter-inch adapter. Booth gear often only takes the big jack."
+      },
+      {
+        "text": "4. Earplugs",
+        "voice": "Earplugs. Booths are loud, and you need those ears all night."
+      },
+      {
+        "text": "5. Backup USB with your music",
+        "voice": "A backup USB with your music exported, just in case the laptop gives up."
+      },
+      {
+        "text": "Charger. Cables. Headphones. Earplugs. Backup.",
+        "voice": "Charger, cables, headphones, earplugs, backup. Pack it the night before."
+      }
+    ],
+    "video": "images/2026-12-16_6.mp4"
+  }
 }
