@@ -280,6 +280,46 @@
       },
       "permalink": "https://www.instagram.com/reel/Dg_Yqb1iR50/",
       "score": 5.2
+    },
+    {
+      "date": "2026-12-16",
+      "slot": "2026-12-16#1",
+      "theme": "First gigs: a 5-item gear packing checklist for controller DJs (charger and USB cable, RCA cables and adapter, headphones and quarter-inch adapter, earplugs, backup USB)",
+      "caption": "Your first gig is stressful enough without a missing cable.\n\nThe checklist:\n1. Laptop charger + controller USB cable\n2. RCA cables + an adapter for whatever the venue's mixer takes (ask them ahead of time)\n3. Headphones + quarter-inch adapter\n4. Earplugs\n5. Backup USB with your music exported\n\nPack it the night before, not an hour before doors. Save this for gig day, and send it to the friend who just booked their first set.\n\n#djtips #firstgig #beginnerdj #djlife #ddjflx4 #djsetup #learntodj #controllerdj",
+      "hypothesis": "This tests the first-gigs theme, which hasn't been tried yet. A gear checklist is concrete and practical, and it is naturally something people send to a friend who's about to play out. I'm checking whether it earns the account's first shares while keeping saves at gain staging level (2 or more). It keeps what has worked so far: a situation-specific hook, numbered concrete steps and a compact recap line.",
+      "format": "reel",
+      "scenes": [
+        {
+          "text": "First gig? Pack these 5 things",
+          "voice": "Playing your first gig? Pack these five things."
+        },
+        {
+          "text": "1. Laptop charger + controller USB cable",
+          "voice": "Laptop charger and your controller's USB cable. A dead battery mid-set is so avoidable."
+        },
+        {
+          "text": "2. RCA cables + the right adapter",
+          "voice": "Bring your own RCA cables. Ask the venue what their mixer takes, and bring an adapter."
+        },
+        {
+          "text": "3. Headphones + quarter-inch adapter",
+          "voice": "Headphones, plus the quarter-inch adapter. Booth gear often only takes the big jack."
+        },
+        {
+          "text": "4. Earplugs",
+          "voice": "Earplugs. Booths are loud, and you need those ears all night."
+        },
+        {
+          "text": "5. Backup USB with your music",
+          "voice": "A backup USB with your music exported, just in case the laptop gives up."
+        },
+        {
+          "text": "Charger. Cables. Headphones. Earplugs. Backup.",
+          "voice": "Charger, cables, headphones, earplugs, backup. Pack it the night before."
+        }
+      ],
+      "video": "images/2026-12-16_6.mp4",
+      "media_id": "18666360376052511"
     }
   ],
   "lessons": [
@@ -298,43 +338,5 @@
     "2026-12-15": 0,
     "2026-12-16": 2
   },
-  "pending": {
-    "date": "2026-12-16",
-    "slot": "2026-12-16#1",
-    "theme": "First gigs: a 5-item gear packing checklist for controller DJs (charger and USB cable, RCA cables and adapter, headphones and quarter-inch adapter, earplugs, backup USB)",
-    "caption": "Your first gig is stressful enough without a missing cable.\n\nThe checklist:\n1. Laptop charger + controller USB cable\n2. RCA cables + an adapter for whatever the venue's mixer takes (ask them ahead of time)\n3. Headphones + quarter-inch adapter\n4. Earplugs\n5. Backup USB with your music exported\n\nPack it the night before, not an hour before doors. Save this for gig day, and send it to the friend who just booked their first set.\n\n#djtips #firstgig #beginnerdj #djlife #ddjflx4 #djsetup #learntodj #controllerdj",
-    "hypothesis": "This tests the first-gigs theme, which hasn't been tried yet. A gear checklist is concrete and practical, and it is naturally something people send to a friend who's about to play out. I'm checking whether it earns the account's first shares while keeping saves at gain staging level (2 or more). It keeps what has worked so far: a situation-specific hook, numbered concrete steps and a compact recap line.",
-    "format": "reel",
-    "scenes": [
-      {
-        "text": "First gig? Pack these 5 things",
-        "voice": "Playing your first gig? Pack these five things."
-      },
-      {
-        "text": "1. Laptop charger + controller USB cable",
-        "voice": "Laptop charger and your controller's USB cable. A dead battery mid-set is so avoidable."
-      },
-      {
-        "text": "2. RCA cables + the right adapter",
-        "voice": "Bring your own RCA cables. Ask the venue what their mixer takes, and bring an adapter."
-      },
-      {
-        "text": "3. Headphones + quarter-inch adapter",
-        "voice": "Headphones, plus the quarter-inch adapter. Booth gear often only takes the big jack."
-      },
-      {
-        "text": "4. Earplugs",
-        "voice": "Earplugs. Booths are loud, and you need those ears all night."
-      },
-      {
-        "text": "5. Backup USB with your music",
-        "voice": "A backup USB with your music exported, just in case the laptop gives up."
-      },
-      {
-        "text": "Charger. Cables. Headphones. Earplugs. Backup.",
-        "voice": "Charger, cables, headphones, earplugs, backup. Pack it the night before."
-      }
-    ],
-    "video": "images/2026-12-16_6.mp4"
-  }
+  "pending": null
 }
