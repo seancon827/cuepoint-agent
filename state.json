@@ -330,6 +330,54 @@
       },
       "permalink": "https://www.instagram.com/reel/DhBm7y_hLRZ/",
       "score": 4.3
+    },
+    {
+      "date": "2026-12-17",
+      "slot": "2026-12-16#2",
+      "theme": "Set building: prepping a 1-hour set (pull about 30 tracks, tag energy 1-5, warm-build-peak arc, two hot cues per track, lock the first three transitions)",
+      "caption": "A good set starts before you touch the decks. Do this prep once and your first hour stops feeling like a scramble. Save it for your next booking, and send it to the friend who's playing their first set soon.\n\n#djtips #beginnerdj #djlife #setbuilding #rekordbox #serato #ddjflx4 #djpractice #learntodj #firstgig",
+      "hypothesis": "This tests set building, the last untested core theme. It extends track selection, the account's best performer, and keeps the pain-point hook, concrete software steps and a compact recap. I expect it to match or beat harmonic mixing on saves (2+). The test is whether framing it as prep for an upcoming set earns the account's first shares.",
+      "format": "carousel",
+      "slides": [
+        {
+          "title": "Got a 1-hour set? Plan it like this",
+          "body": "Winging the tracklist is how sets go flat halfway through. Here's the prep to do the week before."
+        },
+        {
+          "title": "Do the math first",
+          "body": "Mixed tracks usually play around 3-4 minutes, so an hour is roughly 15-20 tracks. Pull about 30 so you can read the room and adapt."
+        },
+        {
+          "title": "Tag every track's energy 1-5",
+          "body": "Use star ratings or the comments field in rekordbox or Serato. 1 = chill groove, 5 = peak time. Sort by it and you can see your set's shape."
+        },
+        {
+          "title": "Build the arc: warm, build, peak",
+          "body": "Open with 2s and 3s. Climb into 4s through the middle. Save your 5s for the last stretch. Finish strong, not on a filler track."
+        },
+        {
+          "title": "Set two hot cues per track",
+          "body": "Cue A on the first beat. Cue B on the drop or first vocal. No more scrolling the waveform mid-mix, hoping you land it."
+        },
+        {
+          "title": "Lock your first three transitions",
+          "body": "Nerves hit hardest in the opening minutes. Rehearse your first three mixes until they're automatic. Keep the rest flexible."
+        },
+        {
+          "title": "Recap: save this before your set",
+          "body": "Pull 30. Tag 1-5. Warm, build, peak. Two cues per track. First three mixes locked."
+        }
+      ],
+      "images": [
+        "images/2026-12-17_7_1.jpg",
+        "images/2026-12-17_7_2.jpg",
+        "images/2026-12-17_7_3.jpg",
+        "images/2026-12-17_7_4.jpg",
+        "images/2026-12-17_7_5.jpg",
+        "images/2026-12-17_7_6.jpg",
+        "images/2026-12-17_7_7.jpg"
+      ],
+      "media_id": "18031020125928274"
     }
   ],
   "lessons": [
@@ -350,51 +398,5 @@
     "2026-12-16": 2,
     "2026-12-17": 2
   },
-  "pending": {
-    "date": "2026-12-17",
-    "slot": "2026-12-16#2",
-    "theme": "Set building: prepping a 1-hour set (pull about 30 tracks, tag energy 1-5, warm-build-peak arc, two hot cues per track, lock the first three transitions)",
-    "caption": "A good set starts before you touch the decks. Do this prep once and your first hour stops feeling like a scramble. Save it for your next booking, and send it to the friend who's playing their first set soon.\n\n#djtips #beginnerdj #djlife #setbuilding #rekordbox #serato #ddjflx4 #djpractice #learntodj #firstgig",
-    "hypothesis": "This tests set building, the last untested core theme. It extends track selection, the account's best performer, and keeps the pain-point hook, concrete software steps and a compact recap. I expect it to match or beat harmonic mixing on saves (2+). The test is whether framing it as prep for an upcoming set earns the account's first shares.",
-    "format": "carousel",
-    "slides": [
-      {
-        "title": "Got a 1-hour set? Plan it like this",
-        "body": "Winging the tracklist is how sets go flat halfway through. Here's the prep to do the week before."
-      },
-      {
-        "title": "Do the math first",
-        "body": "Mixed tracks usually play around 3-4 minutes, so an hour is roughly 15-20 tracks. Pull about 30 so you can read the room and adapt."
-      },
-      {
-        "title": "Tag every track's energy 1-5",
-        "body": "Use star ratings or the comments field in rekordbox or Serato. 1 = chill groove, 5 = peak time. Sort by it and you can see your set's shape."
-      },
-      {
-        "title": "Build the arc: warm, build, peak",
-        "body": "Open with 2s and 3s. Climb into 4s through the middle. Save your 5s for the last stretch. Finish strong, not on a filler track."
-      },
-      {
-        "title": "Set two hot cues per track",
-        "body": "Cue A on the first beat. Cue B on the drop or first vocal. No more scrolling the waveform mid-mix, hoping you land it."
-      },
-      {
-        "title": "Lock your first three transitions",
-        "body": "Nerves hit hardest in the opening minutes. Rehearse your first three mixes until they're automatic. Keep the rest flexible."
-      },
-      {
-        "title": "Recap: save this before your set",
-        "body": "Pull 30. Tag 1-5. Warm, build, peak. Two cues per track. First three mixes locked."
-      }
-    ],
-    "images": [
-      "images/2026-12-17_7_1.jpg",
-      "images/2026-12-17_7_2.jpg",
-      "images/2026-12-17_7_3.jpg",
-      "images/2026-12-17_7_4.jpg",
-      "images/2026-12-17_7_5.jpg",
-      "images/2026-12-17_7_6.jpg",
-      "images/2026-12-17_7_7.jpg"
-    ]
-  }
+  "pending": null
 }
