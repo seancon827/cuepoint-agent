@@ -4,7 +4,7 @@
     "2026-12-13": 0.08766,
     "2026-12-15": 0.056216,
     "2026-12-16": 0.131852,
-    "2026-12-17": 0.060824
+    "2026-12-17": 0.133244
   },
   "posts": [
     {
@@ -322,14 +322,14 @@
       "video": "images/2026-12-16_6.mp4",
       "media_id": "18666360376052511",
       "metrics": {
-        "likes": 2,
+        "likes": 3,
         "comments": 0,
-        "reach": 46,
+        "reach": 109,
         "saved": 0,
         "shares": 0
       },
       "permalink": "https://www.instagram.com/reel/DhBm7y_hLRZ/",
-      "score": 4.3
+      "score": 8.45
     },
     {
       "date": "2026-12-17",
@@ -377,19 +377,28 @@
         "images/2026-12-17_7_6.jpg",
         "images/2026-12-17_7_7.jpg"
       ],
-      "media_id": "18031020125928274"
+      "media_id": "18031020125928274",
+      "metrics": {
+        "likes": 0,
+        "comments": 0,
+        "reach": 0,
+        "saved": 0,
+        "shares": 0
+      },
+      "permalink": "https://www.instagram.com/p/DhCF9RSIfed/",
+      "score": 0.0
     }
   ],
   "lessons": [
-    "Every lesson is still tentative. The account is 6 days old with 2 followers. The CDJ checks post and the first-gig packing checklist (both 12-16) have no scores yet. Reach comes from non-followers, so the hook has to land with strangers.",
-    "Reels reach about 100-115 accounts each. The only static carousel reached 1. Keep the multi-slide, reel-style format and retest static carousels once there are followers.",
-    "Reach barely changes between reels (102-114), so saves decide the score. Optimize for saves first.",
-    "Reference content people come back to wins. The harmonic mixing cheat sheet scored highest (19.25, 2 saves, 4 likes). Gain staging got 2 saves (15.3) and phrasing got 1 (11.1). The general practice routine got 0 saves (9.7). Specific steps beat habit advice.",
+    "Every lesson is still tentative. The account is 6 days old with 2 followers, and 3 posts have no scores yet: CDJ checks (12-16), the gig packing checklist (12-16) and set building (12-17). Reach comes from non-followers, so the hook has to land with strangers.",
+    "Reels reach about 100-115 accounts each. The only static carousel reached 1. Stick with reels and retest carousels once there are followers.",
+    "Reach barely changes between reels (102-114), so saves and shares decide the score. Optimize for saves first.",
+    "Reference content people come back to wins. Harmonic mixing scored 19.25 (2 saves), gain staging 15.3 (2 saves), phrasing 11.1 (1 save) and the general practice routine 9.7 (0 saves). Specific steps beat habit advice.",
     "Pain-point hooks that name the viewer's exact moment ('Beatmatched but it still sounds sour?') top the scores. Keep hooks specific and situational.",
-    "Track selection and prep topics (harmonic mixing) beat pure technique so far. Set building is the next natural extension.",
-    "No post has earned a share or a comment yet. Shares (x6) are the biggest untapped lever. Test content people would send to a friend before a gig.",
-    "Short, memorable rules drive saves. End every post with a compact recap line.",
-    "Don't repeat these yet: EQ bass swap, phrasing, gain staging, practice routine, harmonic mixing, CDJ setup checks, gig packing checklist. Check the CDJ and packing scores when they land, since they're the first test of first-gig content."
+    "Track selection and prep (harmonic mixing) beat pure technique so far. The set building score will show whether prep keeps winning.",
+    "No post has earned a share or a comment yet. Shares (x6) are the biggest untapped lever. Test content people would send to a friend.",
+    "Short, memorable rules drive saves. End every post with a compact recap line people can remember.",
+    "Don't repeat these yet: EQ bass swap, phrasing, gain staging, practice routine, harmonic mixing, CDJ setup checks, gig packing checklist, set prep. Compare the CDJ, packing and set-building scores when they land."
   ],
   "followers": {
     "2026-12-11": 0,
@@ -398,5 +407,39 @@
     "2026-12-16": 2,
     "2026-12-17": 2
   },
-  "pending": null
+  "pending": {
+    "date": "2026-12-17",
+    "slot": "2026-12-17#0",
+    "theme": "Mistake recovery: a 4-step rescue for a train-wrecked transition (incoming fader down, re-cue in headphones, echo out the playing track, drop the new track on the one)",
+    "caption": "Every DJ train-wrecks a mix eventually. What matters is how fast you get out of it.\n\nThe rescue:\n1. Pull the incoming fader down\n2. Re-cue in your headphones (hot cue or drop)\n3. Echo out the playing track\n4. Slam the new track in on the first beat of a phrase\n\nFader down. Echo out. Drop on the one.\n\nPractice it on purpose. Mess up a mix and rescue it, a few times in a row, before your next gig.\n\n#djtips #djing #beginnerdj #ddjflx4 #djlife #mixingtips #rekordbox #djpractice #learntodj #bedroomdj",
+    "hypothesis": "New theme test: mistake recovery. A panic-moment hook ('Mix falling apart?') and a 3-part memorable rule should earn at least the 2 saves the best reels got. It could also earn the account's first shares, because a get-out-of-trouble trick is something DJs send to friends before a gig. Format stays the same (pain-point hook, steps, recap rule), so any lift should come from the topic and the shareability.",
+    "format": "reel",
+    "scenes": [
+      {
+        "text": "Mix falling apart? The 5-second rescue",
+        "voice": "Mix falling apart mid-transition? Here's the five-second rescue."
+      },
+      {
+        "text": "1. New track fader DOWN",
+        "voice": "Pull the new track's fader down first. Stop fighting the jog wheel."
+      },
+      {
+        "text": "2. Re-cue it in your headphones",
+        "voice": "Cue it in your headphones and jump to a hot cue or the drop."
+      },
+      {
+        "text": "3. Echo out the playing track",
+        "voice": "Hit echo on the track that's playing, then pull its fader. The tail covers the gap."
+      },
+      {
+        "text": "4. Drop the new track on the one",
+        "voice": "Bring the new track in on the first beat of a phrase. It'll sound planned."
+      },
+      {
+        "text": "Fader down. Echo out. Drop on the one.",
+        "voice": "Fader down, echo out, drop on the one. Run it a few times tonight so it's muscle memory."
+      }
+    ],
+    "video": "images/2026-12-17_8.mp4"
+  }
 }
