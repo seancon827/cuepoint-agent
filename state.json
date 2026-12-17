@@ -432,6 +432,54 @@
       },
       "permalink": "https://www.instagram.com/reel/DhDnR8oByp0/",
       "score": 14.55
+    },
+    {
+      "date": "2026-12-17",
+      "slot": "2026-12-17#1",
+      "theme": "Transition toolkit: 4 transitions beyond the basic blend (filter fade, echo out, loop and swap, the cut) and when to use each",
+      "caption": "The long EQ blend is great. It just shouldn't be your only move.\n\nThese four cover most situations you'll hit in a set. Pick one, run it 10 times tonight, and add the next one next week.\n\nFilter for smooth. Echo for escapes. Loop for time. Cut for impact.\n\nSave it for your next practice session. Send it to the friend who only knows one transition.\n\n#djtips #djing #beginnerdj #ddjflx4 #djtransitions #learntodj #djlife #mixingtips #rekordbox #serato",
+      "hypothesis": "Two tests in one post. Format: the first carousel since the 1-reach launch post, to check whether carousels can match reel reach (about 100+) now that the account has history. Content: a situation-based 'which transition when' cheat sheet, built to earn more saves than single-technique posts and the account's first shares through the 'send to a friend' angle. It keeps the proven pain-point hook and the short recap rule.",
+      "format": "carousel",
+      "slides": [
+        {
+          "title": "Doing the same transition every mix?",
+          "body": "Here are 4 you can learn tonight on a DDJ-FLX4 or any 2-channel controller. Each one fixes a different problem."
+        },
+        {
+          "title": "1. Filter fade",
+          "body": "Start the incoming track filtered low. Over 16 bars, open its filter while you high-pass the outgoing track. Smooth for long blends with busy basslines."
+        },
+        {
+          "title": "2. Echo out",
+          "body": "Set beat FX to Echo, 1 beat. Hit it on the last bar of the phrase, cut the outgoing fader, then drop the new track on the one. Clean escape hatch."
+        },
+        {
+          "title": "3. Loop and swap",
+          "body": "Outro too short? Loop the last 4 bars of the outgoing track. Bring the incoming track in under it, swap the bass, then release the loop and fade out."
+        },
+        {
+          "title": "4. The cut",
+          "body": "Cue the new track at its drop. On the one after a breakdown, move the crossfader across in a single motion. No blend. Works when energy and tempo match."
+        },
+        {
+          "title": "Pick by situation",
+          "body": "Busy basslines: filter fade. Key or BPM jump: echo out. Short outro: loop and swap. Big energy moment: the cut. Learn one a week."
+        },
+        {
+          "title": "Four exits, one rule",
+          "body": "Filter for smooth. Echo for escapes. Loop for time. Cut for impact. Whatever you pick, land it on the one."
+        }
+      ],
+      "images": [
+        "images/2026-12-17_9_1.jpg",
+        "images/2026-12-17_9_2.jpg",
+        "images/2026-12-17_9_3.jpg",
+        "images/2026-12-17_9_4.jpg",
+        "images/2026-12-17_9_5.jpg",
+        "images/2026-12-17_9_6.jpg",
+        "images/2026-12-17_9_7.jpg"
+      ],
+      "media_id": "18112250512981468"
     }
   ],
   "lessons": [
@@ -453,51 +501,5 @@
     "2026-12-16": 2,
     "2026-12-17": 2
   },
-  "pending": {
-    "date": "2026-12-17",
-    "slot": "2026-12-17#1",
-    "theme": "Transition toolkit: 4 transitions beyond the basic blend (filter fade, echo out, loop and swap, the cut) and when to use each",
-    "caption": "The long EQ blend is great. It just shouldn't be your only move.\n\nThese four cover most situations you'll hit in a set. Pick one, run it 10 times tonight, and add the next one next week.\n\nFilter for smooth. Echo for escapes. Loop for time. Cut for impact.\n\nSave it for your next practice session. Send it to the friend who only knows one transition.\n\n#djtips #djing #beginnerdj #ddjflx4 #djtransitions #learntodj #djlife #mixingtips #rekordbox #serato",
-    "hypothesis": "Two tests in one post. Format: the first carousel since the 1-reach launch post, to check whether carousels can match reel reach (about 100+) now that the account has history. Content: a situation-based 'which transition when' cheat sheet, built to earn more saves than single-technique posts and the account's first shares through the 'send to a friend' angle. It keeps the proven pain-point hook and the short recap rule.",
-    "format": "carousel",
-    "slides": [
-      {
-        "title": "Doing the same transition every mix?",
-        "body": "Here are 4 you can learn tonight on a DDJ-FLX4 or any 2-channel controller. Each one fixes a different problem."
-      },
-      {
-        "title": "1. Filter fade",
-        "body": "Start the incoming track filtered low. Over 16 bars, open its filter while you high-pass the outgoing track. Smooth for long blends with busy basslines."
-      },
-      {
-        "title": "2. Echo out",
-        "body": "Set beat FX to Echo, 1 beat. Hit it on the last bar of the phrase, cut the outgoing fader, then drop the new track on the one. Clean escape hatch."
-      },
-      {
-        "title": "3. Loop and swap",
-        "body": "Outro too short? Loop the last 4 bars of the outgoing track. Bring the incoming track in under it, swap the bass, then release the loop and fade out."
-      },
-      {
-        "title": "4. The cut",
-        "body": "Cue the new track at its drop. On the one after a breakdown, move the crossfader across in a single motion. No blend. Works when energy and tempo match."
-      },
-      {
-        "title": "Pick by situation",
-        "body": "Busy basslines: filter fade. Key or BPM jump: echo out. Short outro: loop and swap. Big energy moment: the cut. Learn one a week."
-      },
-      {
-        "title": "Four exits, one rule",
-        "body": "Filter for smooth. Echo for escapes. Loop for time. Cut for impact. Whatever you pick, land it on the one."
-      }
-    ],
-    "images": [
-      "images/2026-12-17_9_1.jpg",
-      "images/2026-12-17_9_2.jpg",
-      "images/2026-12-17_9_3.jpg",
-      "images/2026-12-17_9_4.jpg",
-      "images/2026-12-17_9_5.jpg",
-      "images/2026-12-17_9_6.jpg",
-      "images/2026-12-17_9_7.jpg"
-    ]
-  }
+  "pending": null
 }
