@@ -3,7 +3,8 @@
     "2026-12-11": 0.044508,
     "2026-12-13": 0.08766,
     "2026-12-15": 0.056216,
-    "2026-12-16": 0.131852
+    "2026-12-16": 0.131852,
+    "2026-12-17": 0.060824
   },
   "posts": [
     {
@@ -319,24 +320,81 @@
         }
       ],
       "video": "images/2026-12-16_6.mp4",
-      "media_id": "18666360376052511"
+      "media_id": "18666360376052511",
+      "metrics": {
+        "likes": 2,
+        "comments": 0,
+        "reach": 46,
+        "saved": 0,
+        "shares": 0
+      },
+      "permalink": "https://www.instagram.com/reel/DhBm7y_hLRZ/",
+      "score": 4.3
     }
   ],
   "lessons": [
-    "Every lesson is still tentative. The account is 6 days old with 2 followers. The harmonic mixing reel (12-15) and the CDJ checks reel (12-16) have no scores yet. Reach comes from non-followers, so the hook has to land with strangers.",
-    "Reels reach about 100-115 accounts each. The only carousel reached 1. Keep making reels and retest carousels once there are followers.",
+    "Every lesson is still tentative. The account is 6 days old with 2 followers. The CDJ checks post and the first-gig packing checklist (both 12-16) have no scores yet. Reach comes from non-followers, so the hook has to land with strangers.",
+    "Reels reach about 100-115 accounts each. The only static carousel reached 1. Keep the multi-slide, reel-style format and retest static carousels once there are followers.",
     "Reach barely changes between reels (102-114), so saves decide the score. Optimize for saves first.",
-    "Concrete things you do on the gear earn saves. Gain staging got 2 saves (15.3) and phrasing got 1 (11.1). The general practice routine got likes but 0 saves (9.7). Specific steps and items beat habit advice.",
-    "The top two posts used pain-point hooks that name the viewer's situation and promise a fix. Keep the hook specific to a moment the viewer is in.",
-    "No post has earned a share or a comment yet. Shares (x6) are the biggest untapped lever. Test topics people would send to a DJ friend, like first-gig content.",
-    "Short, memorable rules seem to drive saves ('trim on the drop, match meters, master out of the red'). End with a compact recap list.",
-    "Themes not yet tested as reels: first gigs and set building. Don't repeat EQ bass swap, phrasing, gain staging, practice routine, harmonic mixing or CDJ setup checks yet. Check the harmonic and CDJ scores when they land."
+    "Reference content people come back to wins. The harmonic mixing cheat sheet scored highest (19.25, 2 saves, 4 likes). Gain staging got 2 saves (15.3) and phrasing got 1 (11.1). The general practice routine got 0 saves (9.7). Specific steps beat habit advice.",
+    "Pain-point hooks that name the viewer's exact moment ('Beatmatched but it still sounds sour?') top the scores. Keep hooks specific and situational.",
+    "Track selection and prep topics (harmonic mixing) beat pure technique so far. Set building is the next natural extension.",
+    "No post has earned a share or a comment yet. Shares (x6) are the biggest untapped lever. Test content people would send to a friend before a gig.",
+    "Short, memorable rules drive saves. End every post with a compact recap line.",
+    "Don't repeat these yet: EQ bass swap, phrasing, gain staging, practice routine, harmonic mixing, CDJ setup checks, gig packing checklist. Check the CDJ and packing scores when they land, since they're the first test of first-gig content."
   ],
   "followers": {
     "2026-12-11": 0,
     "2026-12-13": 0,
     "2026-12-15": 0,
-    "2026-12-16": 2
+    "2026-12-16": 2,
+    "2026-12-17": 2
   },
-  "pending": null
+  "pending": {
+    "date": "2026-12-17",
+    "slot": "2026-12-16#2",
+    "theme": "Set building: prepping a 1-hour set (pull about 30 tracks, tag energy 1-5, warm-build-peak arc, two hot cues per track, lock the first three transitions)",
+    "caption": "A good set starts before you touch the decks. Do this prep once and your first hour stops feeling like a scramble. Save it for your next booking, and send it to the friend who's playing their first set soon.\n\n#djtips #beginnerdj #djlife #setbuilding #rekordbox #serato #ddjflx4 #djpractice #learntodj #firstgig",
+    "hypothesis": "This tests set building, the last untested core theme. It extends track selection, the account's best performer, and keeps the pain-point hook, concrete software steps and a compact recap. I expect it to match or beat harmonic mixing on saves (2+). The test is whether framing it as prep for an upcoming set earns the account's first shares.",
+    "format": "carousel",
+    "slides": [
+      {
+        "title": "Got a 1-hour set? Plan it like this",
+        "body": "Winging the tracklist is how sets go flat halfway through. Here's the prep to do the week before."
+      },
+      {
+        "title": "Do the math first",
+        "body": "Mixed tracks usually play around 3-4 minutes, so an hour is roughly 15-20 tracks. Pull about 30 so you can read the room and adapt."
+      },
+      {
+        "title": "Tag every track's energy 1-5",
+        "body": "Use star ratings or the comments field in rekordbox or Serato. 1 = chill groove, 5 = peak time. Sort by it and you can see your set's shape."
+      },
+      {
+        "title": "Build the arc: warm, build, peak",
+        "body": "Open with 2s and 3s. Climb into 4s through the middle. Save your 5s for the last stretch. Finish strong, not on a filler track."
+      },
+      {
+        "title": "Set two hot cues per track",
+        "body": "Cue A on the first beat. Cue B on the drop or first vocal. No more scrolling the waveform mid-mix, hoping you land it."
+      },
+      {
+        "title": "Lock your first three transitions",
+        "body": "Nerves hit hardest in the opening minutes. Rehearse your first three mixes until they're automatic. Keep the rest flexible."
+      },
+      {
+        "title": "Recap: save this before your set",
+        "body": "Pull 30. Tag 1-5. Warm, build, peak. Two cues per track. First three mixes locked."
+      }
+    ],
+    "images": [
+      "images/2026-12-17_7_1.jpg",
+      "images/2026-12-17_7_2.jpg",
+      "images/2026-12-17_7_3.jpg",
+      "images/2026-12-17_7_4.jpg",
+      "images/2026-12-17_7_5.jpg",
+      "images/2026-12-17_7_6.jpg",
+      "images/2026-12-17_7_7.jpg"
+    ]
+  }
 }
