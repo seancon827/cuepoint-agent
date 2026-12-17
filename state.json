@@ -387,6 +387,42 @@
       },
       "permalink": "https://www.instagram.com/p/DhCF9RSIfed/",
       "score": 0.0
+    },
+    {
+      "date": "2026-12-17",
+      "slot": "2026-12-17#0",
+      "theme": "Mistake recovery: a 4-step rescue for a train-wrecked transition (incoming fader down, re-cue in headphones, echo out the playing track, drop the new track on the one)",
+      "caption": "Every DJ train-wrecks a mix eventually. What matters is how fast you get out of it.\n\nThe rescue:\n1. Pull the incoming fader down\n2. Re-cue in your headphones (hot cue or drop)\n3. Echo out the playing track\n4. Slam the new track in on the first beat of a phrase\n\nFader down. Echo out. Drop on the one.\n\nPractice it on purpose. Mess up a mix and rescue it, a few times in a row, before your next gig.\n\n#djtips #djing #beginnerdj #ddjflx4 #djlife #mixingtips #rekordbox #djpractice #learntodj #bedroomdj",
+      "hypothesis": "New theme test: mistake recovery. A panic-moment hook ('Mix falling apart?') and a 3-part memorable rule should earn at least the 2 saves the best reels got. It could also earn the account's first shares, because a get-out-of-trouble trick is something DJs send to friends before a gig. Format stays the same (pain-point hook, steps, recap rule), so any lift should come from the topic and the shareability.",
+      "format": "reel",
+      "scenes": [
+        {
+          "text": "Mix falling apart? The 5-second rescue",
+          "voice": "Mix falling apart mid-transition? Here's the five-second rescue."
+        },
+        {
+          "text": "1. New track fader DOWN",
+          "voice": "Pull the new track's fader down first. Stop fighting the jog wheel."
+        },
+        {
+          "text": "2. Re-cue it in your headphones",
+          "voice": "Cue it in your headphones and jump to a hot cue or the drop."
+        },
+        {
+          "text": "3. Echo out the playing track",
+          "voice": "Hit echo on the track that's playing, then pull its fader. The tail covers the gap."
+        },
+        {
+          "text": "4. Drop the new track on the one",
+          "voice": "Bring the new track in on the first beat of a phrase. It'll sound planned."
+        },
+        {
+          "text": "Fader down. Echo out. Drop on the one.",
+          "voice": "Fader down, echo out, drop on the one. Run it a few times tonight so it's muscle memory."
+        }
+      ],
+      "video": "images/2026-12-17_8.mp4",
+      "media_id": "18114292877219376"
     }
   ],
   "lessons": [
@@ -407,39 +443,5 @@
     "2026-12-16": 2,
     "2026-12-17": 2
   },
-  "pending": {
-    "date": "2026-12-17",
-    "slot": "2026-12-17#0",
-    "theme": "Mistake recovery: a 4-step rescue for a train-wrecked transition (incoming fader down, re-cue in headphones, echo out the playing track, drop the new track on the one)",
-    "caption": "Every DJ train-wrecks a mix eventually. What matters is how fast you get out of it.\n\nThe rescue:\n1. Pull the incoming fader down\n2. Re-cue in your headphones (hot cue or drop)\n3. Echo out the playing track\n4. Slam the new track in on the first beat of a phrase\n\nFader down. Echo out. Drop on the one.\n\nPractice it on purpose. Mess up a mix and rescue it, a few times in a row, before your next gig.\n\n#djtips #djing #beginnerdj #ddjflx4 #djlife #mixingtips #rekordbox #djpractice #learntodj #bedroomdj",
-    "hypothesis": "New theme test: mistake recovery. A panic-moment hook ('Mix falling apart?') and a 3-part memorable rule should earn at least the 2 saves the best reels got. It could also earn the account's first shares, because a get-out-of-trouble trick is something DJs send to friends before a gig. Format stays the same (pain-point hook, steps, recap rule), so any lift should come from the topic and the shareability.",
-    "format": "reel",
-    "scenes": [
-      {
-        "text": "Mix falling apart? The 5-second rescue",
-        "voice": "Mix falling apart mid-transition? Here's the five-second rescue."
-      },
-      {
-        "text": "1. New track fader DOWN",
-        "voice": "Pull the new track's fader down first. Stop fighting the jog wheel."
-      },
-      {
-        "text": "2. Re-cue it in your headphones",
-        "voice": "Cue it in your headphones and jump to a hot cue or the drop."
-      },
-      {
-        "text": "3. Echo out the playing track",
-        "voice": "Hit echo on the track that's playing, then pull its fader. The tail covers the gap."
-      },
-      {
-        "text": "4. Drop the new track on the one",
-        "voice": "Bring the new track in on the first beat of a phrase. It'll sound planned."
-      },
-      {
-        "text": "Fader down. Echo out. Drop on the one.",
-        "voice": "Fader down, echo out, drop on the one. Run it a few times tonight so it's muscle memory."
-      }
-    ],
-    "video": "images/2026-12-17_8.mp4"
-  }
+  "pending": null
 }
