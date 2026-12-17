@@ -4,7 +4,7 @@
     "2026-12-13": 0.08766,
     "2026-12-15": 0.056216,
     "2026-12-16": 0.131852,
-    "2026-12-17": 0.133244
+    "2026-12-17": 0.1995
   },
   "posts": [
     {
@@ -422,19 +422,29 @@
         }
       ],
       "video": "images/2026-12-17_8.mp4",
-      "media_id": "18114292877219376"
+      "media_id": "18114292877219376",
+      "metrics": {
+        "likes": 3,
+        "comments": 0,
+        "reach": 31,
+        "saved": 2,
+        "shares": 0
+      },
+      "permalink": "https://www.instagram.com/reel/DhDnR8oByp0/",
+      "score": 14.55
     }
   ],
   "lessons": [
-    "Every lesson is still tentative. The account is 6 days old with 2 followers, and 3 posts have no scores yet: CDJ checks (12-16), the gig packing checklist (12-16) and set building (12-17). Reach comes from non-followers, so the hook has to land with strangers.",
-    "Reels reach about 100-115 accounts each. The only static carousel reached 1. Stick with reels and retest carousels once there are followers.",
-    "Reach barely changes between reels (102-114), so saves and shares decide the score. Optimize for saves first.",
-    "Reference content people come back to wins. Harmonic mixing scored 19.25 (2 saves), gain staging 15.3 (2 saves), phrasing 11.1 (1 save) and the general practice routine 9.7 (0 saves). Specific steps beat habit advice.",
-    "Pain-point hooks that name the viewer's exact moment ('Beatmatched but it still sounds sour?') top the scores. Keep hooks specific and situational.",
-    "Track selection and prep (harmonic mixing) beat pure technique so far. The set building score will show whether prep keeps winning.",
-    "No post has earned a share or a comment yet. Shares (x6) are the biggest untapped lever. Test content people would send to a friend.",
-    "Short, memorable rules drive saves. End every post with a compact recap line people can remember.",
-    "Don't repeat these yet: EQ bass swap, phrasing, gain staging, practice routine, harmonic mixing, CDJ setup checks, gig packing checklist, set prep. Compare the CDJ, packing and set-building scores when they land."
+    "Every lesson is still tentative. The account is 7 days old with 2 followers. Four posts have no scores yet: CDJ checks, gig packing, set building and mistake recovery. Reach comes from non-followers, so the hook has to land with strangers.",
+    "Format is now limited to single or carousel. The one carousel reached 1 account, but it was the very first post on a 0-follower account, so format and launch timing can't be separated. Today's carousel is a fair retest. Compare its reach with the reels' 102-114.",
+    "Across the reels, reach barely moved (102-114), so saves and shares decided the score. Optimize for saves first.",
+    "Reference content people come back to wins. Harmonic mixing scored 19.25 (2 saves), gain staging 15.3 (2 saves), phrasing 11.1 (1 save) and the practice routine 9.7 (0 saves). Concrete steps beat habit advice.",
+    "Pain-point hooks that name the viewer's exact moment ('Beatmatched but it still sounds sour?') score best. Keep hooks specific and situational.",
+    "Prep and track selection (harmonic mixing) beat pure technique so far. Set building and mistake recovery scores will confirm or contradict this.",
+    "No post has earned a share or comment yet. Shares (x6) are the biggest untapped lever. Test cheat-sheet style content people would send to a DJ friend.",
+    "Short, memorable rules drive saves. End every post with a compact recap line.",
+    "A 'which tool for which situation' cheat sheet is untested. It could beat single-technique posts on saves because it works as a decision guide.",
+    "Don't repeat these yet: EQ bass swap, phrasing, gain staging, practice routine, harmonic mixing, CDJ checks, gig packing, set prep, mistake recovery, transition toolkit (today)."
   ],
   "followers": {
     "2026-12-11": 0,
@@ -443,5 +453,51 @@
     "2026-12-16": 2,
     "2026-12-17": 2
   },
-  "pending": null
+  "pending": {
+    "date": "2026-12-17",
+    "slot": "2026-12-17#1",
+    "theme": "Transition toolkit: 4 transitions beyond the basic blend (filter fade, echo out, loop and swap, the cut) and when to use each",
+    "caption": "The long EQ blend is great. It just shouldn't be your only move.\n\nThese four cover most situations you'll hit in a set. Pick one, run it 10 times tonight, and add the next one next week.\n\nFilter for smooth. Echo for escapes. Loop for time. Cut for impact.\n\nSave it for your next practice session. Send it to the friend who only knows one transition.\n\n#djtips #djing #beginnerdj #ddjflx4 #djtransitions #learntodj #djlife #mixingtips #rekordbox #serato",
+    "hypothesis": "Two tests in one post. Format: the first carousel since the 1-reach launch post, to check whether carousels can match reel reach (about 100+) now that the account has history. Content: a situation-based 'which transition when' cheat sheet, built to earn more saves than single-technique posts and the account's first shares through the 'send to a friend' angle. It keeps the proven pain-point hook and the short recap rule.",
+    "format": "carousel",
+    "slides": [
+      {
+        "title": "Doing the same transition every mix?",
+        "body": "Here are 4 you can learn tonight on a DDJ-FLX4 or any 2-channel controller. Each one fixes a different problem."
+      },
+      {
+        "title": "1. Filter fade",
+        "body": "Start the incoming track filtered low. Over 16 bars, open its filter while you high-pass the outgoing track. Smooth for long blends with busy basslines."
+      },
+      {
+        "title": "2. Echo out",
+        "body": "Set beat FX to Echo, 1 beat. Hit it on the last bar of the phrase, cut the outgoing fader, then drop the new track on the one. Clean escape hatch."
+      },
+      {
+        "title": "3. Loop and swap",
+        "body": "Outro too short? Loop the last 4 bars of the outgoing track. Bring the incoming track in under it, swap the bass, then release the loop and fade out."
+      },
+      {
+        "title": "4. The cut",
+        "body": "Cue the new track at its drop. On the one after a breakdown, move the crossfader across in a single motion. No blend. Works when energy and tempo match."
+      },
+      {
+        "title": "Pick by situation",
+        "body": "Busy basslines: filter fade. Key or BPM jump: echo out. Short outro: loop and swap. Big energy moment: the cut. Learn one a week."
+      },
+      {
+        "title": "Four exits, one rule",
+        "body": "Filter for smooth. Echo for escapes. Loop for time. Cut for impact. Whatever you pick, land it on the one."
+      }
+    ],
+    "images": [
+      "images/2026-12-17_9_1.jpg",
+      "images/2026-12-17_9_2.jpg",
+      "images/2026-12-17_9_3.jpg",
+      "images/2026-12-17_9_4.jpg",
+      "images/2026-12-17_9_5.jpg",
+      "images/2026-12-17_9_6.jpg",
+      "images/2026-12-17_9_7.jpg"
+    ]
+  }
 }
