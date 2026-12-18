@@ -562,6 +562,24 @@
       },
       "permalink": "https://www.instagram.com/reel/DhGcTQ0zA_o/",
       "score": 6.4
+    },
+    {
+      "date": "2026-12-18",
+      "slot": "2026-12-18#1",
+      "theme": "Sound fix: use key lock (Master Tempo) so pitching a track's tempo doesn't change its key or make vocals sound off",
+      "caption": "You nudged the tempo fader to match BPMs and suddenly the vocal sounds a little too high or too low. That's the pitch moving with the speed.\n\nFix: turn on key lock. In rekordbox it's called Master Tempo, and it's a toggle on each deck. Now the tempo fader only changes speed and the key stays where it was. That matters even more if you mix in key, because pitching a track moves it off its Camelot code.\n\nOne catch: stretch a track too far and it can start to sound smeared. Pick tracks with close BPMs and save the big tempo moves for breakdowns or cuts.\n\nChange the speed, never the key.\n\n#djtips #djing #beginnerdj #ddjflx4 #rekordbox #harmonicmixing #djlife #learntodj #mixingtips #controllerdj",
+      "hypothesis": "First test of the single format (30% exploration). The topic stays on what's working: a sound-quality fix tied to the top-scoring harmonic mixing theme, with an audio-focused pain-point hook. I'm checking whether one dense slide with a quotable rule ('change the speed, never the key') can match the reels' reach of about 105 and 2 saves, and whether the short rule earns the account's first share.",
+      "format": "single",
+      "slides": [
+        {
+          "title": "Sped a track up and it sounds wrong?",
+          "body": "Turn on key lock (Master Tempo in rekordbox). The tempo changes but the key stays put. Big BPM jumps can still sound stretched, so keep them small. Rule: change the speed, never the key."
+        }
+      ],
+      "images": [
+        "images/2026-12-18_12_1.jpg"
+      ],
+      "media_id": "17952055767365495"
     }
   ],
   "lessons": [
@@ -585,21 +603,5 @@
     "2026-12-17": 2,
     "2026-12-18": 2
   },
-  "pending": {
-    "date": "2026-12-18",
-    "slot": "2026-12-18#1",
-    "theme": "Sound fix: use key lock (Master Tempo) so pitching a track's tempo doesn't change its key or make vocals sound off",
-    "caption": "You nudged the tempo fader to match BPMs and suddenly the vocal sounds a little too high or too low. That's the pitch moving with the speed.\n\nFix: turn on key lock. In rekordbox it's called Master Tempo, and it's a toggle on each deck. Now the tempo fader only changes speed and the key stays where it was. That matters even more if you mix in key, because pitching a track moves it off its Camelot code.\n\nOne catch: stretch a track too far and it can start to sound smeared. Pick tracks with close BPMs and save the big tempo moves for breakdowns or cuts.\n\nChange the speed, never the key.\n\n#djtips #djing #beginnerdj #ddjflx4 #rekordbox #harmonicmixing #djlife #learntodj #mixingtips #controllerdj",
-    "hypothesis": "First test of the single format (30% exploration). The topic stays on what's working: a sound-quality fix tied to the top-scoring harmonic mixing theme, with an audio-focused pain-point hook. I'm checking whether one dense slide with a quotable rule ('change the speed, never the key') can match the reels' reach of about 105 and 2 saves, and whether the short rule earns the account's first share.",
-    "format": "single",
-    "slides": [
-      {
-        "title": "Sped a track up and it sounds wrong?",
-        "body": "Turn on key lock (Master Tempo in rekordbox). The tempo changes but the key stays put. Big BPM jumps can still sound stretched, so keep them small. Rule: change the speed, never the key."
-      }
-    ],
-    "images": [
-      "images/2026-12-18_12_1.jpg"
-    ]
-  }
+  "pending": null
 }
