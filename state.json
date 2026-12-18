@@ -517,6 +517,42 @@
       },
       "permalink": "https://www.instagram.com/p/DhFHejmIaNZ/",
       "score": 0.0
+    },
+    {
+      "date": "2026-12-18",
+      "slot": "2026-12-18#0",
+      "theme": "Mixing technique: avoiding vocal clashes. The rule is one vocal at a time. Bring the incoming track in on its intro, loop a beat-only bar to wait out a vocal, and cut the mids on the outgoing track when the new vocal starts.",
+      "caption": "Two singers at once is the fastest way to make a clean blend sound like a mess.\n\nOne vocal at a time:\n1. Bring the new track in on its intro\n2. Vocal coming on the old track? Loop a beat-only bar and hold it\n3. When the new vocal starts, pull the mids down on the old track\n\nOne vocal. Intro in. Mids down. Save this for your next practice session.\n\n#djtips #djing #beginnerdj #mixingtips #ddjflx4 #djlife #learntodj #djtutorial #rekordbox #djtransitions",
+      "hypothesis": "Builds on what's working: a pain-point hook about how the mix sounds, a concrete fix on the controller (intro, loop, mid EQ) and a compact recap. Tests a new theme, vocal clashes, phrased as a single quotable rule ('one vocal at a time'). I'm checking whether a rule this short earns the account's first shares while matching the top posts' saves (2 or more).",
+      "format": "reel",
+      "scenes": [
+        {
+          "text": "Messy blend? Two vocals are fighting",
+          "voice": "If your blend sounds messy, listen for two vocals playing at once."
+        },
+        {
+          "text": "The rule: one vocal at a time",
+          "voice": "Here's the rule. Only one vocal playing at any moment. That's it."
+        },
+        {
+          "text": "Bring the new track in on its intro",
+          "voice": "Start the new track on its intro, before its vocal kicks in."
+        },
+        {
+          "text": "Vocal coming? Loop a beat-only bar",
+          "voice": "Old track has a vocal coming up? Loop a beat-only bar before it hits, and hold it there."
+        },
+        {
+          "text": "New vocal starts = old mids down",
+          "voice": "When the new vocal starts, pull the mids down on the old track so its voice gets out of the way."
+        },
+        {
+          "text": "One vocal. Intro in. Mids down.",
+          "voice": "So it's one vocal, intro in, mids down. Try it on your next mix."
+        }
+      ],
+      "video": "images/2026-12-18_11.mp4",
+      "media_id": "18049762187833196"
     }
   ],
   "lessons": [
@@ -540,39 +576,5 @@
     "2026-12-17": 2,
     "2026-12-18": 2
   },
-  "pending": {
-    "date": "2026-12-18",
-    "slot": "2026-12-18#0",
-    "theme": "Mixing technique: avoiding vocal clashes. The rule is one vocal at a time. Bring the incoming track in on its intro, loop a beat-only bar to wait out a vocal, and cut the mids on the outgoing track when the new vocal starts.",
-    "caption": "Two singers at once is the fastest way to make a clean blend sound like a mess.\n\nOne vocal at a time:\n1. Bring the new track in on its intro\n2. Vocal coming on the old track? Loop a beat-only bar and hold it\n3. When the new vocal starts, pull the mids down on the old track\n\nOne vocal. Intro in. Mids down. Save this for your next practice session.\n\n#djtips #djing #beginnerdj #mixingtips #ddjflx4 #djlife #learntodj #djtutorial #rekordbox #djtransitions",
-    "hypothesis": "Builds on what's working: a pain-point hook about how the mix sounds, a concrete fix on the controller (intro, loop, mid EQ) and a compact recap. Tests a new theme, vocal clashes, phrased as a single quotable rule ('one vocal at a time'). I'm checking whether a rule this short earns the account's first shares while matching the top posts' saves (2 or more).",
-    "format": "reel",
-    "scenes": [
-      {
-        "text": "Messy blend? Two vocals are fighting",
-        "voice": "If your blend sounds messy, listen for two vocals playing at once."
-      },
-      {
-        "text": "The rule: one vocal at a time",
-        "voice": "Here's the rule. Only one vocal playing at any moment. That's it."
-      },
-      {
-        "text": "Bring the new track in on its intro",
-        "voice": "Start the new track on its intro, before its vocal kicks in."
-      },
-      {
-        "text": "Vocal coming? Loop a beat-only bar",
-        "voice": "Old track has a vocal coming up? Loop a beat-only bar before it hits, and hold it there."
-      },
-      {
-        "text": "New vocal starts = old mids down",
-        "voice": "When the new vocal starts, pull the mids down on the old track so its voice gets out of the way."
-      },
-      {
-        "text": "One vocal. Intro in. Mids down.",
-        "voice": "So it's one vocal, intro in, mids down. Try it on your next mix."
-      }
-    ],
-    "video": "images/2026-12-18_11.mp4"
-  }
+  "pending": null
 }
