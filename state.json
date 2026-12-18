@@ -490,6 +490,24 @@
       },
       "permalink": "https://www.instagram.com/p/DhEHdRTDzar/",
       "score": 0.0
+    },
+    {
+      "date": "2026-12-18",
+      "slot": "2026-12-17#2",
+      "theme": "Track selection: a 3-check rule for choosing the next track mid-set (tempo close enough to pitch cleanly, Camelot-compatible key, energy one step up or down)",
+      "caption": "Most clashing blends get decided before you touch a fader. You loaded the wrong track.\n\nBefore you load anything, run three quick checks:\n\nTempo: if you have to push the pitch fader a long way, vocals and kicks start sounding off. Pick something closer.\n\nKey: 8A works with 8A, 7A, 9A and 8B. Most library software shows the key next to every track.\n\nEnergy: go one notch up or down from what's playing. Jumping from chill straight to peak empties the floor.\n\nRecap: tempo close, key friendly, energy one step.\n\n#djtips #beginnerdj #djlife #djing #harmonicmixing #ddjflx4 #rekordbox #serato #learntodj #djpractice",
+      "hypothesis": "Building on the top performer: this extends track selection with a pain-point hook and a compact rule. New test: the single format, one dense cheat-sheet slide built to save and send. I'm checking whether a single matches reel-level reach (about 105) and earns 2+ saves. I'm also checking whether a three-rule decision guide about the music, rather than gig logistics, finally earns a share.",
+      "format": "single",
+      "slides": [
+        {
+          "title": "Next track clashing? Run the 3-check",
+          "body": "1. Tempo: close enough to pitch without warping it.\n2. Key: same Camelot number, one up or down, or swap the letter.\n3. Energy: one step, never a cliff.\nAll three pass? Load it."
+        }
+      ],
+      "images": [
+        "images/2026-12-18_10_1.jpg"
+      ],
+      "media_id": "18226018252344588"
     }
   ],
   "lessons": [
@@ -513,21 +531,5 @@
     "2026-12-17": 2,
     "2026-12-18": 2
   },
-  "pending": {
-    "date": "2026-12-18",
-    "slot": "2026-12-17#2",
-    "theme": "Track selection: a 3-check rule for choosing the next track mid-set (tempo close enough to pitch cleanly, Camelot-compatible key, energy one step up or down)",
-    "caption": "Most clashing blends get decided before you touch a fader. You loaded the wrong track.\n\nBefore you load anything, run three quick checks:\n\nTempo: if you have to push the pitch fader a long way, vocals and kicks start sounding off. Pick something closer.\n\nKey: 8A works with 8A, 7A, 9A and 8B. Most library software shows the key next to every track.\n\nEnergy: go one notch up or down from what's playing. Jumping from chill straight to peak empties the floor.\n\nRecap: tempo close, key friendly, energy one step.\n\n#djtips #beginnerdj #djlife #djing #harmonicmixing #ddjflx4 #rekordbox #serato #learntodj #djpractice",
-    "hypothesis": "Building on the top performer: this extends track selection with a pain-point hook and a compact rule. New test: the single format, one dense cheat-sheet slide built to save and send. I'm checking whether a single matches reel-level reach (about 105) and earns 2+ saves. I'm also checking whether a three-rule decision guide about the music, rather than gig logistics, finally earns a share.",
-    "format": "single",
-    "slides": [
-      {
-        "title": "Next track clashing? Run the 3-check",
-        "body": "1. Tempo: close enough to pitch without warping it.\n2. Key: same Camelot number, one up or down, or swap the letter.\n3. Energy: one step, never a cliff.\nAll three pass? Load it."
-      }
-    ],
-    "images": [
-      "images/2026-12-18_10_1.jpg"
-    ]
-  }
+  "pending": null
 }
