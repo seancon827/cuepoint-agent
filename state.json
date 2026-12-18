@@ -5,7 +5,7 @@
     "2026-12-15": 0.056216,
     "2026-12-16": 0.131852,
     "2026-12-17": 0.1995,
-    "2026-12-18": 0.137564
+    "2026-12-18": 0.198472
   },
   "posts": [
     {
@@ -552,21 +552,30 @@
         }
       ],
       "video": "images/2026-12-18_11.mp4",
-      "media_id": "18049762187833196"
+      "media_id": "18049762187833196",
+      "metrics": {
+        "likes": 1,
+        "comments": 0,
+        "reach": 8,
+        "saved": 1,
+        "shares": 0
+      },
+      "permalink": "https://www.instagram.com/reel/DhGcTQ0zA_o/",
+      "score": 6.4
     }
   ],
   "lessons": [
-    "Everything is still tentative. The account is 8 days old with 2 followers. Set building, mistake recovery, the transition toolkit carousel and the next-track 3-check have no scores yet. Reach comes from non-followers, so the hook has to land with strangers in the first 2 seconds.",
+    "Everything is still tentative. The account is 8 days old with 2 followers. Six posts are unscored: set prep, mistake recovery, the transition toolkit carousel, the next-track 3-check, vocal clash and today's single. Reach comes from non-followers, so the hook has to land with strangers in the first 2 seconds.",
     "Reach is flat across reels (102-114) whatever the topic, so saves and shares decide the score. Optimize for saves first.",
-    "Sound-quality fixes inside the mix win. Harmonic mixing scored 19.25 (2 saves), gain staging 15.3 (2 saves) and phrasing 11.1 (1 save). Keep posting fixes for what the mix sounds like.",
+    "Fixes for how the mix sounds win. Harmonic mixing scored 19.25 (2 saves), gain staging 15.3 (2 saves) and phrasing 11.1 (1 save). Keep posting fixes for what the mix sounds like.",
     "Gig logistics checklists flopped. CDJ checks scored 5.2 and gig packing 8.45, both with 0 saves. Deprioritize logistics and pre-gig lists.",
     "Habit advice underperforms concrete technique. The practice routine had the best reach (114) but 0 saves.",
-    "Track selection is the strongest theme so far. Harmonic mixing was the top post. The next-track 3-check is pending and will show whether decision rules keep winning.",
-    "Pain-point hooks that name how the mix sounds ('Beatmatched but it still sounds sour?') led the top posts. Keep hooks situational and audio-focused.",
-    "Short, memorable rules drive saves. End every post with a compact recap line.",
-    "No post has earned a share or comment yet. Shares (x6) are the biggest untapped lever. Next, try one-line rules about the music itself that are easy to quote to a friend.",
-    "Format test is open. The carousel retest (transition toolkit) is unscored. The single format has never been tested. Compare both against the reels' reach of about 105.",
-    "Don't repeat these yet: EQ bass swap, phrasing, gain staging, practice routine, harmonic mixing, CDJ checks, gig packing, set prep, mistake recovery, transition toolkit, next-track 3-check, vocal clash (today)."
+    "Track selection is the strongest theme so far (harmonic mixing was the top post). The next-track 3-check will show whether decision rules keep winning.",
+    "Pain-point hooks that describe what the listener hears ('Beatmatched but it still sounds sour?') led the top posts. Keep hooks situational and audio-focused.",
+    "Short, memorable rules drive saves. End every post with a compact one-line rule.",
+    "No post has earned a share or comment yet. Shares (x6) are the biggest untapped lever. Test one-line rules about the music that are easy to quote to a friend.",
+    "Format test is open. The carousel retest is unscored, and the single format is tested for the first time today. Compare both against the reels' reach of about 105 and their saves.",
+    "Don't repeat these yet: EQ bass swap, phrasing, gain staging, practice routine, harmonic mixing, CDJ checks, gig packing, set prep, mistake recovery, transition toolkit, next-track 3-check, vocal clash, key lock (today)."
   ],
   "followers": {
     "2026-12-11": 0,
@@ -576,5 +585,21 @@
     "2026-12-17": 2,
     "2026-12-18": 2
   },
-  "pending": null
+  "pending": {
+    "date": "2026-12-18",
+    "slot": "2026-12-18#1",
+    "theme": "Sound fix: use key lock (Master Tempo) so pitching a track's tempo doesn't change its key or make vocals sound off",
+    "caption": "You nudged the tempo fader to match BPMs and suddenly the vocal sounds a little too high or too low. That's the pitch moving with the speed.\n\nFix: turn on key lock. In rekordbox it's called Master Tempo, and it's a toggle on each deck. Now the tempo fader only changes speed and the key stays where it was. That matters even more if you mix in key, because pitching a track moves it off its Camelot code.\n\nOne catch: stretch a track too far and it can start to sound smeared. Pick tracks with close BPMs and save the big tempo moves for breakdowns or cuts.\n\nChange the speed, never the key.\n\n#djtips #djing #beginnerdj #ddjflx4 #rekordbox #harmonicmixing #djlife #learntodj #mixingtips #controllerdj",
+    "hypothesis": "First test of the single format (30% exploration). The topic stays on what's working: a sound-quality fix tied to the top-scoring harmonic mixing theme, with an audio-focused pain-point hook. I'm checking whether one dense slide with a quotable rule ('change the speed, never the key') can match the reels' reach of about 105 and 2 saves, and whether the short rule earns the account's first share.",
+    "format": "single",
+    "slides": [
+      {
+        "title": "Sped a track up and it sounds wrong?",
+        "body": "Turn on key lock (Master Tempo in rekordbox). The tempo changes but the key stays put. Big BPM jumps can still sound stretched, so keep them small. Rule: change the speed, never the key."
+      }
+    ],
+    "images": [
+      "images/2026-12-18_12_1.jpg"
+    ]
+  }
 }
