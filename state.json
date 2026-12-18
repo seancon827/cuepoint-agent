@@ -4,7 +4,8 @@
     "2026-12-13": 0.08766,
     "2026-12-15": 0.056216,
     "2026-12-16": 0.131852,
-    "2026-12-17": 0.1995
+    "2026-12-17": 0.1995,
+    "2026-12-18": 0.06438
   },
   "posts": [
     {
@@ -426,12 +427,12 @@
       "metrics": {
         "likes": 3,
         "comments": 0,
-        "reach": 31,
+        "reach": 44,
         "saved": 2,
         "shares": 0
       },
       "permalink": "https://www.instagram.com/reel/DhDnR8oByp0/",
-      "score": 14.55
+      "score": 15.2
     },
     {
       "date": "2026-12-17",
@@ -479,27 +480,54 @@
         "images/2026-12-17_9_6.jpg",
         "images/2026-12-17_9_7.jpg"
       ],
-      "media_id": "18112250512981468"
+      "media_id": "18112250512981468",
+      "metrics": {
+        "likes": 0,
+        "comments": 0,
+        "reach": 0,
+        "saved": 0,
+        "shares": 0
+      },
+      "permalink": "https://www.instagram.com/p/DhEHdRTDzar/",
+      "score": 0.0
     }
   ],
   "lessons": [
-    "Every lesson is still tentative. The account is 7 days old with 2 followers. Four posts have no scores yet: CDJ checks, gig packing, set building and mistake recovery. Reach comes from non-followers, so the hook has to land with strangers.",
-    "Format is now limited to single or carousel. The one carousel reached 1 account, but it was the very first post on a 0-follower account, so format and launch timing can't be separated. Today's carousel is a fair retest. Compare its reach with the reels' 102-114.",
-    "Across the reels, reach barely moved (102-114), so saves and shares decided the score. Optimize for saves first.",
-    "Reference content people come back to wins. Harmonic mixing scored 19.25 (2 saves), gain staging 15.3 (2 saves), phrasing 11.1 (1 save) and the practice routine 9.7 (0 saves). Concrete steps beat habit advice.",
-    "Pain-point hooks that name the viewer's exact moment ('Beatmatched but it still sounds sour?') score best. Keep hooks specific and situational.",
-    "Prep and track selection (harmonic mixing) beat pure technique so far. Set building and mistake recovery scores will confirm or contradict this.",
-    "No post has earned a share or comment yet. Shares (x6) are the biggest untapped lever. Test cheat-sheet style content people would send to a DJ friend.",
+    "Everything is still tentative. The account is 8 days old with 2 followers. Set building, mistake recovery and the transition toolkit carousel have no scores yet. Reach comes from non-followers, so the hook has to land with strangers.",
+    "Reach is flat across reels (102-114) whatever the topic, so saves and shares decide the score. Optimize for saves first.",
+    "Sound-quality fixes inside the mix win. Harmonic mixing scored 19.25 (2 saves), gain staging 15.3 (2 saves) and phrasing 11.1 (1 save).",
+    "Gig logistics checklists flopped. CDJ checks scored 5.2 and gig packing 8.45, both with 0 saves. The 'people will send this to a friend' theory for pre-gig lists is not supported. Deprioritize logistics.",
+    "Habit advice underperforms concrete technique. The practice routine had the best reach (114) but 0 saves.",
+    "Track selection is the strongest theme so far. Harmonic mixing was the top post, so decision rules for picking the next track are worth extending.",
+    "Pain-point hooks that name the viewer's exact moment ('Beatmatched but it still sounds sour?') led the top posts. Keep hooks situational and about how the mix sounds.",
     "Short, memorable rules drive saves. End every post with a compact recap line.",
-    "A 'which tool for which situation' cheat sheet is untested. It could beat single-technique posts on saves because it works as a decision guide.",
-    "Don't repeat these yet: EQ bass swap, phrasing, gain staging, practice routine, harmonic mixing, CDJ checks, gig packing, set prep, mistake recovery, transition toolkit (today)."
+    "No post has earned a share or comment yet. Shares (x6) are the biggest untapped lever. Gig checklists didn't unlock them, so next try compact decision rules about the music itself.",
+    "Format test is open. The carousel retest (transition toolkit) is unscored. The single format has never been tested. Compare both against the reels' reach of about 105.",
+    "Don't repeat these yet: EQ bass swap, phrasing, gain staging, practice routine, harmonic mixing, CDJ checks, gig packing, set prep, mistake recovery, transition toolkit, next-track 3-check (today)."
   ],
   "followers": {
     "2026-12-11": 0,
     "2026-12-13": 0,
     "2026-12-15": 0,
     "2026-12-16": 2,
-    "2026-12-17": 2
+    "2026-12-17": 2,
+    "2026-12-18": 2
   },
-  "pending": null
+  "pending": {
+    "date": "2026-12-18",
+    "slot": "2026-12-17#2",
+    "theme": "Track selection: a 3-check rule for choosing the next track mid-set (tempo close enough to pitch cleanly, Camelot-compatible key, energy one step up or down)",
+    "caption": "Most clashing blends get decided before you touch a fader. You loaded the wrong track.\n\nBefore you load anything, run three quick checks:\n\nTempo: if you have to push the pitch fader a long way, vocals and kicks start sounding off. Pick something closer.\n\nKey: 8A works with 8A, 7A, 9A and 8B. Most library software shows the key next to every track.\n\nEnergy: go one notch up or down from what's playing. Jumping from chill straight to peak empties the floor.\n\nRecap: tempo close, key friendly, energy one step.\n\n#djtips #beginnerdj #djlife #djing #harmonicmixing #ddjflx4 #rekordbox #serato #learntodj #djpractice",
+    "hypothesis": "Building on the top performer: this extends track selection with a pain-point hook and a compact rule. New test: the single format, one dense cheat-sheet slide built to save and send. I'm checking whether a single matches reel-level reach (about 105) and earns 2+ saves. I'm also checking whether a three-rule decision guide about the music, rather than gig logistics, finally earns a share.",
+    "format": "single",
+    "slides": [
+      {
+        "title": "Next track clashing? Run the 3-check",
+        "body": "1. Tempo: close enough to pitch without warping it.\n2. Key: same Camelot number, one up or down, or swap the letter.\n3. Energy: one step, never a cliff.\nAll three pass? Load it."
+      }
+    ],
+    "images": [
+      "images/2026-12-18_10_1.jpg"
+    ]
+  }
 }
