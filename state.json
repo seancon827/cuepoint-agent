@@ -5,7 +5,7 @@
     "2026-12-15": 0.056216,
     "2026-12-16": 0.131852,
     "2026-12-17": 0.1995,
-    "2026-12-18": 0.06438
+    "2026-12-18": 0.137564
   },
   "posts": [
     {
@@ -425,14 +425,14 @@
       "video": "images/2026-12-17_8.mp4",
       "media_id": "18114292877219376",
       "metrics": {
-        "likes": 3,
+        "likes": 5,
         "comments": 0,
-        "reach": 44,
+        "reach": 58,
         "saved": 2,
         "shares": 0
       },
       "permalink": "https://www.instagram.com/reel/DhDnR8oByp0/",
-      "score": 15.2
+      "score": 17.9
     },
     {
       "date": "2026-12-17",
@@ -507,21 +507,30 @@
       "images": [
         "images/2026-12-18_10_1.jpg"
       ],
-      "media_id": "18226018252344588"
+      "media_id": "18226018252344588",
+      "metrics": {
+        "likes": 0,
+        "comments": 0,
+        "reach": 0,
+        "saved": 0,
+        "shares": 0
+      },
+      "permalink": "https://www.instagram.com/p/DhFHejmIaNZ/",
+      "score": 0.0
     }
   ],
   "lessons": [
-    "Everything is still tentative. The account is 8 days old with 2 followers. Set building, mistake recovery and the transition toolkit carousel have no scores yet. Reach comes from non-followers, so the hook has to land with strangers.",
+    "Everything is still tentative. The account is 8 days old with 2 followers. Set building, mistake recovery, the transition toolkit carousel and the next-track 3-check have no scores yet. Reach comes from non-followers, so the hook has to land with strangers in the first 2 seconds.",
     "Reach is flat across reels (102-114) whatever the topic, so saves and shares decide the score. Optimize for saves first.",
-    "Sound-quality fixes inside the mix win. Harmonic mixing scored 19.25 (2 saves), gain staging 15.3 (2 saves) and phrasing 11.1 (1 save).",
-    "Gig logistics checklists flopped. CDJ checks scored 5.2 and gig packing 8.45, both with 0 saves. The 'people will send this to a friend' theory for pre-gig lists is not supported. Deprioritize logistics.",
+    "Sound-quality fixes inside the mix win. Harmonic mixing scored 19.25 (2 saves), gain staging 15.3 (2 saves) and phrasing 11.1 (1 save). Keep posting fixes for what the mix sounds like.",
+    "Gig logistics checklists flopped. CDJ checks scored 5.2 and gig packing 8.45, both with 0 saves. Deprioritize logistics and pre-gig lists.",
     "Habit advice underperforms concrete technique. The practice routine had the best reach (114) but 0 saves.",
-    "Track selection is the strongest theme so far. Harmonic mixing was the top post, so decision rules for picking the next track are worth extending.",
-    "Pain-point hooks that name the viewer's exact moment ('Beatmatched but it still sounds sour?') led the top posts. Keep hooks situational and about how the mix sounds.",
+    "Track selection is the strongest theme so far. Harmonic mixing was the top post. The next-track 3-check is pending and will show whether decision rules keep winning.",
+    "Pain-point hooks that name how the mix sounds ('Beatmatched but it still sounds sour?') led the top posts. Keep hooks situational and audio-focused.",
     "Short, memorable rules drive saves. End every post with a compact recap line.",
-    "No post has earned a share or comment yet. Shares (x6) are the biggest untapped lever. Gig checklists didn't unlock them, so next try compact decision rules about the music itself.",
+    "No post has earned a share or comment yet. Shares (x6) are the biggest untapped lever. Next, try one-line rules about the music itself that are easy to quote to a friend.",
     "Format test is open. The carousel retest (transition toolkit) is unscored. The single format has never been tested. Compare both against the reels' reach of about 105.",
-    "Don't repeat these yet: EQ bass swap, phrasing, gain staging, practice routine, harmonic mixing, CDJ checks, gig packing, set prep, mistake recovery, transition toolkit, next-track 3-check (today)."
+    "Don't repeat these yet: EQ bass swap, phrasing, gain staging, practice routine, harmonic mixing, CDJ checks, gig packing, set prep, mistake recovery, transition toolkit, next-track 3-check, vocal clash (today)."
   ],
   "followers": {
     "2026-12-11": 0,
@@ -531,5 +540,39 @@
     "2026-12-17": 2,
     "2026-12-18": 2
   },
-  "pending": null
+  "pending": {
+    "date": "2026-12-18",
+    "slot": "2026-12-18#0",
+    "theme": "Mixing technique: avoiding vocal clashes. The rule is one vocal at a time. Bring the incoming track in on its intro, loop a beat-only bar to wait out a vocal, and cut the mids on the outgoing track when the new vocal starts.",
+    "caption": "Two singers at once is the fastest way to make a clean blend sound like a mess.\n\nOne vocal at a time:\n1. Bring the new track in on its intro\n2. Vocal coming on the old track? Loop a beat-only bar and hold it\n3. When the new vocal starts, pull the mids down on the old track\n\nOne vocal. Intro in. Mids down. Save this for your next practice session.\n\n#djtips #djing #beginnerdj #mixingtips #ddjflx4 #djlife #learntodj #djtutorial #rekordbox #djtransitions",
+    "hypothesis": "Builds on what's working: a pain-point hook about how the mix sounds, a concrete fix on the controller (intro, loop, mid EQ) and a compact recap. Tests a new theme, vocal clashes, phrased as a single quotable rule ('one vocal at a time'). I'm checking whether a rule this short earns the account's first shares while matching the top posts' saves (2 or more).",
+    "format": "reel",
+    "scenes": [
+      {
+        "text": "Messy blend? Two vocals are fighting",
+        "voice": "If your blend sounds messy, listen for two vocals playing at once."
+      },
+      {
+        "text": "The rule: one vocal at a time",
+        "voice": "Here's the rule. Only one vocal playing at any moment. That's it."
+      },
+      {
+        "text": "Bring the new track in on its intro",
+        "voice": "Start the new track on its intro, before its vocal kicks in."
+      },
+      {
+        "text": "Vocal coming? Loop a beat-only bar",
+        "voice": "Old track has a vocal coming up? Loop a beat-only bar before it hits, and hold it there."
+      },
+      {
+        "text": "New vocal starts = old mids down",
+        "voice": "When the new vocal starts, pull the mids down on the old track so its voice gets out of the way."
+      },
+      {
+        "text": "One vocal. Intro in. Mids down.",
+        "voice": "So it's one vocal, intro in, mids down. Try it on your next mix."
+      }
+    ],
+    "video": "images/2026-12-18_11.mp4"
+  }
 }
