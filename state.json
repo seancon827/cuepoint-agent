@@ -662,6 +662,24 @@
       },
       "permalink": "https://www.instagram.com/reel/DhI9mSVRwe-/",
       "score": 6.0
+    },
+    {
+      "date": "2026-12-19",
+      "slot": "2026-12-19#1",
+      "theme": "Mistake recovery: the panic loop. When the playing track is about to end and the next one isn't ready, set an 8-beat loop on the outgoing track to buy time, then cue, beatmatch and mix out of the loop.",
+      "caption": "Every DJ hits this moment. The outro is running out and your next track isn't cued.\n\nDon't rush a messy blend. Buy time instead:\n1. Find the start of a bar (the one) on the playing track.\n2. Hit an 8-beat loop. A beat-only section works best. Avoid looping vocals.\n3. Load and cue your next track in your headphones and get it beatmatched.\n4. Mix it in over the loop on a phrase. Then release the loop or echo it out.\n\nThe crowd hears a groove holding, not a mistake.\n\nLoop first, panic later.\n\n#djtips #djing #beginnerdj #djlife #ddjflx4 #rekordbox #djtutorial #mixingtips #learntodj #djpractice",
+      "hypothesis": "Two tests. Format: the output only allows single or carousel, and carousels got 0-1 reach, so this tests whether a single graphic gets reel-like distribution. Content: this builds on the best save-rate theme, in-the-moment rescue tricks, with a new non-repeated trick (the panic loop). A panic-moment hook and a 4-word quotable rule ('Loop first, panic later') should earn 2+ saves if reach holds, and could earn the account's first shares.",
+      "format": "single",
+      "slides": [
+        {
+          "title": "Track ending, next one not ready?",
+          "body": "Hit an 8-beat loop on the outgoing track, on the one. Now you have time. Cue, beatmatch, then mix out of the loop. Rule: loop first, panic later."
+        }
+      ],
+      "images": [
+        "images/2026-12-19_15_1.jpg"
+      ],
+      "media_id": "18003413303822874"
     }
   ],
   "lessons": [
@@ -686,21 +704,5 @@
     "2026-12-18": 2,
     "2026-12-19": 2
   },
-  "pending": {
-    "date": "2026-12-19",
-    "slot": "2026-12-19#1",
-    "theme": "Mistake recovery: the panic loop. When the playing track is about to end and the next one isn't ready, set an 8-beat loop on the outgoing track to buy time, then cue, beatmatch and mix out of the loop.",
-    "caption": "Every DJ hits this moment. The outro is running out and your next track isn't cued.\n\nDon't rush a messy blend. Buy time instead:\n1. Find the start of a bar (the one) on the playing track.\n2. Hit an 8-beat loop. A beat-only section works best. Avoid looping vocals.\n3. Load and cue your next track in your headphones and get it beatmatched.\n4. Mix it in over the loop on a phrase. Then release the loop or echo it out.\n\nThe crowd hears a groove holding, not a mistake.\n\nLoop first, panic later.\n\n#djtips #djing #beginnerdj #djlife #ddjflx4 #rekordbox #djtutorial #mixingtips #learntodj #djpractice",
-    "hypothesis": "Two tests. Format: the output only allows single or carousel, and carousels got 0-1 reach, so this tests whether a single graphic gets reel-like distribution. Content: this builds on the best save-rate theme, in-the-moment rescue tricks, with a new non-repeated trick (the panic loop). A panic-moment hook and a 4-word quotable rule ('Loop first, panic later') should earn 2+ saves if reach holds, and could earn the account's first shares.",
-    "format": "single",
-    "slides": [
-      {
-        "title": "Track ending, next one not ready?",
-        "body": "Hit an 8-beat loop on the outgoing track, on the one. Now you have time. Cue, beatmatch, then mix out of the loop. Rule: loop first, panic later."
-      }
-    ],
-    "images": [
-      "images/2026-12-19_15_1.jpg"
-    ]
-  }
+  "pending": null
 }
