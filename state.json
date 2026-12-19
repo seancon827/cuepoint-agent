@@ -590,6 +590,24 @@
       },
       "permalink": "https://www.instagram.com/p/DhG2yXelgDl/",
       "score": 0.0
+    },
+    {
+      "date": "2026-12-19",
+      "slot": "2026-12-18#2",
+      "theme": "Beatmatching fix: hearing a double or galloping kick means the tracks are drifting. Nudge the jog edge to realign them, then adjust the pitch fader so they stay locked.",
+      "caption": "That 'ba-dum ba-dum' kick is the sound of two tracks slowly sliding apart.\n\nThe fix has two parts:\n1. Nudge. Touch the outer edge of the jog wheel, not the top, to pull the incoming track back in line. Not sure if it's ahead or behind? Nudge one way. If the flam gets worse, go the other way.\n2. Pitch. A nudge only fixes this moment. If it keeps drifting, the tempo is still slightly off, so move the pitch fader a tiny amount in the same direction you nudged.\n\nNudge fixes now. Pitch fixes it for good.\n\nPractice it with sync off and one ear in the headphones.\n\n#djtips #beatmatching #djlife #learntodj #ddjflx4 #beginnerdj #djpractice #mixingtips",
+      "hypothesis": "This builds on what works: an audio pain-point hook, a concrete in-the-moment fix and a quotable one-line rule ('Nudge now, pitch for good'). It's the format of the 2-save posts on a new sound-fix theme, beatmatch drift. Format test: a second single, because carousels keep getting 0 reach. The question is whether singles get reel-level reach (about 100) and 2+ saves. The short rule is also built to earn the account's first share.",
+      "format": "single",
+      "slides": [
+        {
+          "title": "Kicks galloping? Your beatmatch is drifting",
+          "body": "Hear a double kick? Tracks are drifting. Nudge the jog edge: back if incoming is ahead, forward if behind. Then move pitch a hair. Rule: nudge now, pitch for good."
+        }
+      ],
+      "images": [
+        "images/2026-12-19_13_1.jpg"
+      ],
+      "media_id": "18456255682178054"
     }
   ],
   "lessons": [
@@ -613,21 +631,5 @@
     "2026-12-18": 2,
     "2026-12-19": 2
   },
-  "pending": {
-    "date": "2026-12-19",
-    "slot": "2026-12-18#2",
-    "theme": "Beatmatching fix: hearing a double or galloping kick means the tracks are drifting. Nudge the jog edge to realign them, then adjust the pitch fader so they stay locked.",
-    "caption": "That 'ba-dum ba-dum' kick is the sound of two tracks slowly sliding apart.\n\nThe fix has two parts:\n1. Nudge. Touch the outer edge of the jog wheel, not the top, to pull the incoming track back in line. Not sure if it's ahead or behind? Nudge one way. If the flam gets worse, go the other way.\n2. Pitch. A nudge only fixes this moment. If it keeps drifting, the tempo is still slightly off, so move the pitch fader a tiny amount in the same direction you nudged.\n\nNudge fixes now. Pitch fixes it for good.\n\nPractice it with sync off and one ear in the headphones.\n\n#djtips #beatmatching #djlife #learntodj #ddjflx4 #beginnerdj #djpractice #mixingtips",
-    "hypothesis": "This builds on what works: an audio pain-point hook, a concrete in-the-moment fix and a quotable one-line rule ('Nudge now, pitch for good'). It's the format of the 2-save posts on a new sound-fix theme, beatmatch drift. Format test: a second single, because carousels keep getting 0 reach. The question is whether singles get reel-level reach (about 100) and 2+ saves. The short rule is also built to earn the account's first share.",
-    "format": "single",
-    "slides": [
-      {
-        "title": "Kicks galloping? Your beatmatch is drifting",
-        "body": "Hear a double kick? Tracks are drifting. Nudge the jog edge: back if incoming is ahead, forward if behind. Then move pitch a hair. Rule: nudge now, pitch for good."
-      }
-    ],
-    "images": [
-      "images/2026-12-19_13_1.jpg"
-    ]
-  }
+  "pending": null
 }
