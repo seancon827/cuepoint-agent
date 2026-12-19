@@ -6,7 +6,7 @@
     "2026-12-16": 0.131852,
     "2026-12-17": 0.1995,
     "2026-12-18": 0.198472,
-    "2026-12-19": 0.06598
+    "2026-12-19": 0.13428
   },
   "posts": [
     {
@@ -557,12 +557,12 @@
       "metrics": {
         "likes": 1,
         "comments": 0,
-        "reach": 29,
-        "saved": 1,
+        "reach": 106,
+        "saved": 2,
         "shares": 0
       },
       "permalink": "https://www.instagram.com/reel/DhGcTQ0zA_o/",
-      "score": 7.45
+      "score": 16.3
     },
     {
       "date": "2026-12-18",
@@ -607,20 +607,31 @@
       "images": [
         "images/2026-12-19_13_1.jpg"
       ],
-      "media_id": "18456255682178054"
+      "media_id": "18456255682178054",
+      "metrics": {
+        "likes": 0,
+        "comments": 0,
+        "reach": 0,
+        "saved": 0,
+        "shares": 0
+      },
+      "permalink": "https://www.instagram.com/p/DhHNmNQmZKO/",
+      "score": 0.0
     }
   ],
   "lessons": [
-    "The account is 9 days old with 2 followers. Unscored: the next-track 3-check, vocal clash, and the key lock single. Reach comes from non-followers, so the hook must land with strangers in the first 2 seconds.",
-    "Carousels are failing on distribution. Three carousels reached 1, 0 and 0, while reels reached 58-114. Skip carousels until the single format has been scored.",
-    "Saves decide the score, because reach barely moves (about 100-114 on reels). Optimize for saves first.",
-    "Fixes for how the mix sounds win. Harmonic mixing scored 19.25 (2 saves), mistake recovery 17.9 (2 saves), gain staging 15.3 (2 saves) and phrasing 11.1 (1 save). Keep posting audio fixes.",
+    "The account is 10 days old with 2 followers. Reach comes from non-followers, so the hook has to land with strangers in the first 2 seconds.",
+    "Four reels are still unscored: next-track 3-check, vocal clash, key lock and the double-kick fix. Re-check these lessons once they come in.",
+    "Reels are the only format getting distribution. Carousels reached 1, 0 and 0, while reels reached 58-114. Stay on reels.",
+    "Saves decide the score, because reach sits around 100-114 on reels. Optimize for saves first.",
+    "Fixes for how the mix sounds win. Harmonic mixing scored 19.25, mistake recovery 17.9, gain staging 15.3 and phrasing 11.1. Every save-earning post fixed an audible problem.",
     "Rescue tricks for in-the-moment problems work. Mistake recovery earned 2 saves on only 58 reach, the best save rate so far.",
     "Gig logistics checklists flopped. CDJ checks scored 5.2 and gig packing 8.45, both with 0 saves. Deprioritize pre-gig lists.",
-    "Habit advice underperforms concrete technique. The practice routine had 114 reach but 0 saves.",
+    "Habit advice underperforms concrete technique. The practice routine reached 114 but earned 0 saves.",
     "Pain-point hooks that name what the listener hears or a panic moment led every top post. Keep hooks situational and audio-focused.",
-    "End every post with a compact one-line rule. The posts that earned saves all had one.",
-    "No shares or comments yet. Shares (x6) are the biggest untapped lever. Keep testing quotable one-line rules a DJ would send to a friend who's struggling."
+    "End every post with a compact one-line rule. All the posts that earned saves had one.",
+    "There are no shares or comments yet. Shares (x6) are the biggest untapped lever. Keep testing quotable rules a DJ would send to a struggling friend.",
+    "Good topics that failed only because of the carousel format (EQ bass swap, transition toolkit, set building) can be re-tested as reels."
   ],
   "followers": {
     "2026-12-11": 0,
@@ -631,5 +642,39 @@
     "2026-12-18": 2,
     "2026-12-19": 2
   },
-  "pending": null
+  "pending": {
+    "date": "2026-12-19",
+    "slot": "2026-12-19#0",
+    "theme": "EQ mixing: the bass swap transition. Kill the incoming lows, blend mids and highs, then swap the lows on the phrase so only one bassline plays at a time.",
+    "caption": "Muddy mixes are almost always two basslines stacked on top of each other.\n\nThe bass swap:\n1. Incoming low EQ all the way down\n2. Blend the mids and highs in\n3. Swap the lows on the next phrase\n\nSnap it on the one for punch, ease it over a bar for smooth.\n\nOne bassline at a time. Save this for your next practice session.\n\n#djtips #djing #beginnerdj #djlife #ddjflx4 #mixingtips #eqmixing #djtutorial #learntodj #bedroomdj",
+    "hypothesis": "Building on what works (70%): an audio-fix reel with a hook that names what the listener hears, 3 concrete steps and a one-line rule. Also re-testing a topic that only failed because of format. The EQ bass swap carousel reached 1. As a reel I expect normal reach (about 100) and at least 2 saves, which would show the carousel failure was distribution and not topic. Secondary test: whether the very short, quotable rule 'One bassline at a time' earns the account's first share.",
+    "format": "reel",
+    "scenes": [
+      {
+        "text": "Muddy transitions? Two basslines are fighting",
+        "voice": "Muddy, boomy transitions? That's two basslines fighting. Fix it with a bass swap."
+      },
+      {
+        "text": "Step 1: Incoming low EQ all the way down",
+        "voice": "Before the new track comes in, turn its low EQ all the way down."
+      },
+      {
+        "text": "Step 2: Blend mids and highs first",
+        "voice": "Bring the fader up. Let the hats and mids blend while the old bass holds the floor."
+      },
+      {
+        "text": "Step 3: Swap the lows on the phrase",
+        "voice": "On the next phrase, swap the lows. Old bass down, new bass up, same moment."
+      },
+      {
+        "text": "Snap = punchy. Ease = smooth.",
+        "voice": "Snap it on the one for punch, or ease it over a bar if you want it smooth."
+      },
+      {
+        "text": "One bassline at a time.",
+        "voice": "That's the whole rule. One bassline at a time."
+      }
+    ],
+    "video": "images/2026-12-19_14.mp4"
+  }
 }
