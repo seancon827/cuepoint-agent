@@ -5,7 +5,8 @@
     "2026-12-15": 0.056216,
     "2026-12-16": 0.131852,
     "2026-12-17": 0.1995,
-    "2026-12-18": 0.198472
+    "2026-12-18": 0.198472,
+    "2026-12-19": 0.06598
   },
   "posts": [
     {
@@ -556,12 +557,12 @@
       "metrics": {
         "likes": 1,
         "comments": 0,
-        "reach": 8,
+        "reach": 29,
         "saved": 1,
         "shares": 0
       },
       "permalink": "https://www.instagram.com/reel/DhGcTQ0zA_o/",
-      "score": 6.4
+      "score": 7.45
     },
     {
       "date": "2026-12-18",
@@ -579,21 +580,29 @@
       "images": [
         "images/2026-12-18_12_1.jpg"
       ],
-      "media_id": "17952055767365495"
+      "media_id": "17952055767365495",
+      "metrics": {
+        "likes": 0,
+        "comments": 0,
+        "reach": 0,
+        "saved": 0,
+        "shares": 0
+      },
+      "permalink": "https://www.instagram.com/p/DhG2yXelgDl/",
+      "score": 0.0
     }
   ],
   "lessons": [
-    "Everything is still tentative. The account is 8 days old with 2 followers. Six posts are unscored: set prep, mistake recovery, the transition toolkit carousel, the next-track 3-check, vocal clash and today's single. Reach comes from non-followers, so the hook has to land with strangers in the first 2 seconds.",
-    "Reach is flat across reels (102-114) whatever the topic, so saves and shares decide the score. Optimize for saves first.",
-    "Fixes for how the mix sounds win. Harmonic mixing scored 19.25 (2 saves), gain staging 15.3 (2 saves) and phrasing 11.1 (1 save). Keep posting fixes for what the mix sounds like.",
-    "Gig logistics checklists flopped. CDJ checks scored 5.2 and gig packing 8.45, both with 0 saves. Deprioritize logistics and pre-gig lists.",
-    "Habit advice underperforms concrete technique. The practice routine had the best reach (114) but 0 saves.",
-    "Track selection is the strongest theme so far (harmonic mixing was the top post). The next-track 3-check will show whether decision rules keep winning.",
-    "Pain-point hooks that describe what the listener hears ('Beatmatched but it still sounds sour?') led the top posts. Keep hooks situational and audio-focused.",
-    "Short, memorable rules drive saves. End every post with a compact one-line rule.",
-    "No post has earned a share or comment yet. Shares (x6) are the biggest untapped lever. Test one-line rules about the music that are easy to quote to a friend.",
-    "Format test is open. The carousel retest is unscored, and the single format is tested for the first time today. Compare both against the reels' reach of about 105 and their saves.",
-    "Don't repeat these yet: EQ bass swap, phrasing, gain staging, practice routine, harmonic mixing, CDJ checks, gig packing, set prep, mistake recovery, transition toolkit, next-track 3-check, vocal clash, key lock (today)."
+    "The account is 9 days old with 2 followers. Unscored: the next-track 3-check, vocal clash, and the key lock single. Reach comes from non-followers, so the hook must land with strangers in the first 2 seconds.",
+    "Carousels are failing on distribution. Three carousels reached 1, 0 and 0, while reels reached 58-114. Skip carousels until the single format has been scored.",
+    "Saves decide the score, because reach barely moves (about 100-114 on reels). Optimize for saves first.",
+    "Fixes for how the mix sounds win. Harmonic mixing scored 19.25 (2 saves), mistake recovery 17.9 (2 saves), gain staging 15.3 (2 saves) and phrasing 11.1 (1 save). Keep posting audio fixes.",
+    "Rescue tricks for in-the-moment problems work. Mistake recovery earned 2 saves on only 58 reach, the best save rate so far.",
+    "Gig logistics checklists flopped. CDJ checks scored 5.2 and gig packing 8.45, both with 0 saves. Deprioritize pre-gig lists.",
+    "Habit advice underperforms concrete technique. The practice routine had 114 reach but 0 saves.",
+    "Pain-point hooks that name what the listener hears or a panic moment led every top post. Keep hooks situational and audio-focused.",
+    "End every post with a compact one-line rule. The posts that earned saves all had one.",
+    "No shares or comments yet. Shares (x6) are the biggest untapped lever. Keep testing quotable one-line rules a DJ would send to a friend who's struggling."
   ],
   "followers": {
     "2026-12-11": 0,
@@ -601,7 +610,24 @@
     "2026-12-15": 0,
     "2026-12-16": 2,
     "2026-12-17": 2,
-    "2026-12-18": 2
+    "2026-12-18": 2,
+    "2026-12-19": 2
   },
-  "pending": null
+  "pending": {
+    "date": "2026-12-19",
+    "slot": "2026-12-18#2",
+    "theme": "Beatmatching fix: hearing a double or galloping kick means the tracks are drifting. Nudge the jog edge to realign them, then adjust the pitch fader so they stay locked.",
+    "caption": "That 'ba-dum ba-dum' kick is the sound of two tracks slowly sliding apart.\n\nThe fix has two parts:\n1. Nudge. Touch the outer edge of the jog wheel, not the top, to pull the incoming track back in line. Not sure if it's ahead or behind? Nudge one way. If the flam gets worse, go the other way.\n2. Pitch. A nudge only fixes this moment. If it keeps drifting, the tempo is still slightly off, so move the pitch fader a tiny amount in the same direction you nudged.\n\nNudge fixes now. Pitch fixes it for good.\n\nPractice it with sync off and one ear in the headphones.\n\n#djtips #beatmatching #djlife #learntodj #ddjflx4 #beginnerdj #djpractice #mixingtips",
+    "hypothesis": "This builds on what works: an audio pain-point hook, a concrete in-the-moment fix and a quotable one-line rule ('Nudge now, pitch for good'). It's the format of the 2-save posts on a new sound-fix theme, beatmatch drift. Format test: a second single, because carousels keep getting 0 reach. The question is whether singles get reel-level reach (about 100) and 2+ saves. The short rule is also built to earn the account's first share.",
+    "format": "single",
+    "slides": [
+      {
+        "title": "Kicks galloping? Your beatmatch is drifting",
+        "body": "Hear a double kick? Tracks are drifting. Nudge the jog edge: back if incoming is ahead, forward if behind. Then move pitch a hair. Rule: nudge now, pitch for good."
+      }
+    ],
+    "images": [
+      "images/2026-12-19_13_1.jpg"
+    ]
+  }
 }
