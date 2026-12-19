@@ -617,6 +617,42 @@
       },
       "permalink": "https://www.instagram.com/p/DhHNmNQmZKO/",
       "score": 0.0
+    },
+    {
+      "date": "2026-12-19",
+      "slot": "2026-12-19#0",
+      "theme": "EQ mixing: the bass swap transition. Kill the incoming lows, blend mids and highs, then swap the lows on the phrase so only one bassline plays at a time.",
+      "caption": "Muddy mixes are almost always two basslines stacked on top of each other.\n\nThe bass swap:\n1. Incoming low EQ all the way down\n2. Blend the mids and highs in\n3. Swap the lows on the next phrase\n\nSnap it on the one for punch, ease it over a bar for smooth.\n\nOne bassline at a time. Save this for your next practice session.\n\n#djtips #djing #beginnerdj #djlife #ddjflx4 #mixingtips #eqmixing #djtutorial #learntodj #bedroomdj",
+      "hypothesis": "Building on what works (70%): an audio-fix reel with a hook that names what the listener hears, 3 concrete steps and a one-line rule. Also re-testing a topic that only failed because of format. The EQ bass swap carousel reached 1. As a reel I expect normal reach (about 100) and at least 2 saves, which would show the carousel failure was distribution and not topic. Secondary test: whether the very short, quotable rule 'One bassline at a time' earns the account's first share.",
+      "format": "reel",
+      "scenes": [
+        {
+          "text": "Muddy transitions? Two basslines are fighting",
+          "voice": "Muddy, boomy transitions? That's two basslines fighting. Fix it with a bass swap."
+        },
+        {
+          "text": "Step 1: Incoming low EQ all the way down",
+          "voice": "Before the new track comes in, turn its low EQ all the way down."
+        },
+        {
+          "text": "Step 2: Blend mids and highs first",
+          "voice": "Bring the fader up. Let the hats and mids blend while the old bass holds the floor."
+        },
+        {
+          "text": "Step 3: Swap the lows on the phrase",
+          "voice": "On the next phrase, swap the lows. Old bass down, new bass up, same moment."
+        },
+        {
+          "text": "Snap = punchy. Ease = smooth.",
+          "voice": "Snap it on the one for punch, or ease it over a bar if you want it smooth."
+        },
+        {
+          "text": "One bassline at a time.",
+          "voice": "That's the whole rule. One bassline at a time."
+        }
+      ],
+      "video": "images/2026-12-19_14.mp4",
+      "media_id": "18106963133552942"
     }
   ],
   "lessons": [
@@ -642,39 +678,5 @@
     "2026-12-18": 2,
     "2026-12-19": 2
   },
-  "pending": {
-    "date": "2026-12-19",
-    "slot": "2026-12-19#0",
-    "theme": "EQ mixing: the bass swap transition. Kill the incoming lows, blend mids and highs, then swap the lows on the phrase so only one bassline plays at a time.",
-    "caption": "Muddy mixes are almost always two basslines stacked on top of each other.\n\nThe bass swap:\n1. Incoming low EQ all the way down\n2. Blend the mids and highs in\n3. Swap the lows on the next phrase\n\nSnap it on the one for punch, ease it over a bar for smooth.\n\nOne bassline at a time. Save this for your next practice session.\n\n#djtips #djing #beginnerdj #djlife #ddjflx4 #mixingtips #eqmixing #djtutorial #learntodj #bedroomdj",
-    "hypothesis": "Building on what works (70%): an audio-fix reel with a hook that names what the listener hears, 3 concrete steps and a one-line rule. Also re-testing a topic that only failed because of format. The EQ bass swap carousel reached 1. As a reel I expect normal reach (about 100) and at least 2 saves, which would show the carousel failure was distribution and not topic. Secondary test: whether the very short, quotable rule 'One bassline at a time' earns the account's first share.",
-    "format": "reel",
-    "scenes": [
-      {
-        "text": "Muddy transitions? Two basslines are fighting",
-        "voice": "Muddy, boomy transitions? That's two basslines fighting. Fix it with a bass swap."
-      },
-      {
-        "text": "Step 1: Incoming low EQ all the way down",
-        "voice": "Before the new track comes in, turn its low EQ all the way down."
-      },
-      {
-        "text": "Step 2: Blend mids and highs first",
-        "voice": "Bring the fader up. Let the hats and mids blend while the old bass holds the floor."
-      },
-      {
-        "text": "Step 3: Swap the lows on the phrase",
-        "voice": "On the next phrase, swap the lows. Old bass down, new bass up, same moment."
-      },
-      {
-        "text": "Snap = punchy. Ease = smooth.",
-        "voice": "Snap it on the one for punch, or ease it over a bar if you want it smooth."
-      },
-      {
-        "text": "One bassline at a time.",
-        "voice": "That's the whole rule. One bassline at a time."
-      }
-    ],
-    "video": "images/2026-12-19_14.mp4"
-  }
+  "pending": null
 }
