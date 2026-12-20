@@ -737,6 +737,38 @@
       },
       "permalink": "https://www.instagram.com/p/DhKPEpzoeir/",
       "score": 0.0
+    },
+    {
+      "date": "2026-12-20",
+      "slot": "2026-12-20#0",
+      "theme": "Mixing technique: hi-hat clash. Two sets of hats stacking makes a blend sound harsh and busy. Bring the incoming track in with its highs cut to about 10 o'clock, start on the phrase, then trade the highs over 8 bars. The recap rule is one bass, one vocal, one set of hats.",
+      "caption": "Bass and vocals get all the attention, but stacked hi-hats are why a lot of blends sound harsh and crowded. Cut the incoming highs, start on the phrase, then trade the highs over 8 bars. One bass. One vocal. One set of hats. Save this for your next practice session.\n\n#djtips #djing #beginnerdj #djlife #mixingtips #ddjflx4 #djpractice #eqmixing #learntodj #djtutorial",
+      "hypothesis": "Builds on what works: an audio pain-point hook, a concrete EQ fix and a compact recap rule, in the clash-fix family that earned 2 saves for both key and vocal clashes. The new test is the recap, which bundles three clash rules into one quotable line ('One bass. One vocal. One set of hats.'). I'm checking whether a complete rule set earns 2+ saves and the account's first share.",
+      "format": "reel",
+      "scenes": [
+        {
+          "text": "Blend sounds harsh? Your hi-hats are fighting",
+          "voice": "Blend sounding harsh and busy? It's probably two sets of hi-hats fighting each other."
+        },
+        {
+          "text": "Incoming highs down to 10 o'clock",
+          "voice": "Before you bring the new track in, turn its high EQ down to about ten o'clock."
+        },
+        {
+          "text": "Start the blend on a new phrase",
+          "voice": "Push the fader up on a new phrase. The new hats sit quietly underneath while the groove locks in."
+        },
+        {
+          "text": "Trade the highs over 8 bars",
+          "voice": "Then swap them. Ease the old track's highs down while you bring the new one's up."
+        },
+        {
+          "text": "One bass. One vocal. One set of hats.",
+          "voice": "That's the rule for every blend. One bassline, one vocal, one set of hats at a time."
+        }
+      ],
+      "video": "images/2026-12-20_17.mp4",
+      "media_id": "18444845131195387"
     }
   ],
   "lessons": [
@@ -763,35 +795,5 @@
     "2026-12-19": 2,
     "2026-12-20": 2
   },
-  "pending": {
-    "date": "2026-12-20",
-    "slot": "2026-12-20#0",
-    "theme": "Mixing technique: hi-hat clash. Two sets of hats stacking makes a blend sound harsh and busy. Bring the incoming track in with its highs cut to about 10 o'clock, start on the phrase, then trade the highs over 8 bars. The recap rule is one bass, one vocal, one set of hats.",
-    "caption": "Bass and vocals get all the attention, but stacked hi-hats are why a lot of blends sound harsh and crowded. Cut the incoming highs, start on the phrase, then trade the highs over 8 bars. One bass. One vocal. One set of hats. Save this for your next practice session.\n\n#djtips #djing #beginnerdj #djlife #mixingtips #ddjflx4 #djpractice #eqmixing #learntodj #djtutorial",
-    "hypothesis": "Builds on what works: an audio pain-point hook, a concrete EQ fix and a compact recap rule, in the clash-fix family that earned 2 saves for both key and vocal clashes. The new test is the recap, which bundles three clash rules into one quotable line ('One bass. One vocal. One set of hats.'). I'm checking whether a complete rule set earns 2+ saves and the account's first share.",
-    "format": "reel",
-    "scenes": [
-      {
-        "text": "Blend sounds harsh? Your hi-hats are fighting",
-        "voice": "Blend sounding harsh and busy? It's probably two sets of hi-hats fighting each other."
-      },
-      {
-        "text": "Incoming highs down to 10 o'clock",
-        "voice": "Before you bring the new track in, turn its high EQ down to about ten o'clock."
-      },
-      {
-        "text": "Start the blend on a new phrase",
-        "voice": "Push the fader up on a new phrase. The new hats sit quietly underneath while the groove locks in."
-      },
-      {
-        "text": "Trade the highs over 8 bars",
-        "voice": "Then swap them. Ease the old track's highs down while you bring the new one's up."
-      },
-      {
-        "text": "One bass. One vocal. One set of hats.",
-        "voice": "That's the rule for every blend. One bassline, one vocal, one set of hats at a time."
-      }
-    ],
-    "video": "images/2026-12-20_17.mp4"
-  }
+  "pending": null
 }
