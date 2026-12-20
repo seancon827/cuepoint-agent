@@ -7,7 +7,7 @@
     "2026-12-17": 0.1995,
     "2026-12-18": 0.198472,
     "2026-12-19": 0.201968,
-    "2026-12-20": 0.066056
+    "2026-12-20": 0.138932
   },
   "posts": [
     {
@@ -657,12 +657,12 @@
       "metrics": {
         "likes": 0,
         "comments": 0,
-        "reach": 42,
+        "reach": 70,
         "saved": 1,
         "shares": 0
       },
       "permalink": "https://www.instagram.com/reel/DhI9mSVRwe-/",
-      "score": 7.1
+      "score": 8.5
     },
     {
       "date": "2026-12-19",
@@ -727,16 +727,25 @@
         "images/2026-12-20_16_4.jpg",
         "images/2026-12-20_16_5.jpg"
       ],
-      "media_id": "18157636006537035"
+      "media_id": "18157636006537035",
+      "metrics": {
+        "likes": 0,
+        "comments": 0,
+        "reach": 0,
+        "saved": 0,
+        "shares": 0
+      },
+      "permalink": "https://www.instagram.com/p/DhKPEpzoeir/",
+      "score": 0.0
     }
   ],
   "lessons": [
     "The account is 10 days old with 2 followers. Reach comes from non-followers, so the hook has to land with strangers in the first 2 seconds.",
-    "Format is the biggest problem. Reels reached 58-114. Carousels reached 1, 0, 0 and 0. Singles reached 0 twice (next-track 3-check, key lock). Only single and carousel are allowed now, so every post is a format test until one gets distribution.",
-    "Singles are 0 for 2 on reach, even with strong reel-style topics. Deprioritize them. Carousel is the only allowed format that has ever registered reach, so retest it with tighter, shorter decks.",
-    "Double-kick fix, bass swap re-test and panic loop are still unscored. Re-check the lessons once they come in.",
+    "Reels are the only format that gets distribution. Every reel reached 58-114. Carousels reached 1, 0, 0 and 0, and singles reached 0 and 0. When the format isn't fixed, choose reels, then carousels. Singles come last.",
+    "Double-kick fix, bass swap re-test, panic loop and mid-blend volume bump are still unscored. Re-check the lessons once they come in.",
     "Saves decide the score when reach is around 100. Optimize for saves first.",
     "Fixes for how the mix sounds win. Harmonic mixing scored 19.25, mistake recovery 17.9, vocal clash 16.3, gain staging 15.3 and phrasing 11.1. Every save-earning post fixed an audible problem.",
+    "Clash fixes (two things fighting in the blend) are a reliable save earner. Vocal clash and key clash both earned 2 saves. Extend this family.",
     "Rescue tricks for in-the-moment problems work. Mistake recovery earned 2 saves on only 58 reach, the best save rate so far.",
     "Gig logistics checklists flopped. CDJ checks scored 5.2 and gig packing 8.45, both with 0 saves. Deprioritize pre-gig lists.",
     "Habit advice underperforms concrete technique. The practice routine reached 114 but earned 0 saves.",
@@ -754,5 +763,35 @@
     "2026-12-19": 2,
     "2026-12-20": 2
   },
-  "pending": null
+  "pending": {
+    "date": "2026-12-20",
+    "slot": "2026-12-20#0",
+    "theme": "Mixing technique: hi-hat clash. Two sets of hats stacking makes a blend sound harsh and busy. Bring the incoming track in with its highs cut to about 10 o'clock, start on the phrase, then trade the highs over 8 bars. The recap rule is one bass, one vocal, one set of hats.",
+    "caption": "Bass and vocals get all the attention, but stacked hi-hats are why a lot of blends sound harsh and crowded. Cut the incoming highs, start on the phrase, then trade the highs over 8 bars. One bass. One vocal. One set of hats. Save this for your next practice session.\n\n#djtips #djing #beginnerdj #djlife #mixingtips #ddjflx4 #djpractice #eqmixing #learntodj #djtutorial",
+    "hypothesis": "Builds on what works: an audio pain-point hook, a concrete EQ fix and a compact recap rule, in the clash-fix family that earned 2 saves for both key and vocal clashes. The new test is the recap, which bundles three clash rules into one quotable line ('One bass. One vocal. One set of hats.'). I'm checking whether a complete rule set earns 2+ saves and the account's first share.",
+    "format": "reel",
+    "scenes": [
+      {
+        "text": "Blend sounds harsh? Your hi-hats are fighting",
+        "voice": "Blend sounding harsh and busy? It's probably two sets of hi-hats fighting each other."
+      },
+      {
+        "text": "Incoming highs down to 10 o'clock",
+        "voice": "Before you bring the new track in, turn its high EQ down to about ten o'clock."
+      },
+      {
+        "text": "Start the blend on a new phrase",
+        "voice": "Push the fader up on a new phrase. The new hats sit quietly underneath while the groove locks in."
+      },
+      {
+        "text": "Trade the highs over 8 bars",
+        "voice": "Then swap them. Ease the old track's highs down while you bring the new one's up."
+      },
+      {
+        "text": "One bass. One vocal. One set of hats.",
+        "voice": "That's the rule for every blend. One bassline, one vocal, one set of hats at a time."
+      }
+    ],
+    "video": "images/2026-12-20_17.mp4"
+  }
 }
