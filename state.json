@@ -690,6 +690,44 @@
       },
       "permalink": "https://www.instagram.com/p/DhJW_vpjfQm/",
       "score": 0.0
+    },
+    {
+      "date": "2026-12-20",
+      "slot": "2026-12-19#2",
+      "theme": "Mixing technique: the mid-blend volume bump. When two tracks overlap, their energy stacks and the mix gets louder and muddier. Fix it by keeping the master meter steady with the incoming fader and the low EQ.",
+      "caption": "Your transition shouldn't be the loudest part of the set. Keep the master meter steady through the blend: ride the incoming fader in, and give the lows to one track at a time. Save this for your next practice session.\n\n#djtips #djing #beginnerdj #djlife #ddjflx4 #mixingtips #djpractice #learntodj",
+      "hypothesis": "Format test: carousels and singles have both earned close to zero reach, and carousel is the only allowed format that ever registered any. This is a tighter 5-slide carousel with the proven formula: an audio pain-point hook, a concrete controller fix and a quotable closing rule. I'm checking whether it earns any distribution at all (reach above 0), and if it does, whether it matches the reels' 2 saves. The rule 'two tracks in, same loudness out' also tests for the account's first share.",
+      "format": "carousel",
+      "slides": [
+        {
+          "title": "Mix gets louder and muddier mid-blend?",
+          "body": "Two tracks playing at full volume stack up. The middle of your transition jumps in level and the low end turns to mush. Here's the fix."
+        },
+        {
+          "title": "Watch the master meter, not the faders",
+          "body": "Before the blend, note where the master meter sits. During the blend it should sit in the same spot. If it climbs, you're stacking."
+        },
+        {
+          "title": "Bring the new track in lower",
+          "body": "Don't push the incoming fader to the top straight away. Ride it in to about three quarters and only finish the push once the old track starts leaving."
+        },
+        {
+          "title": "Only one track gets the lows",
+          "body": "Keep the bass cut on the incoming track while both tracks play. The low end is where stacking turns to mud first."
+        },
+        {
+          "title": "The rule",
+          "body": "Two tracks in, same loudness out. If the meter jumps mid-blend, the crowd hears it too."
+        }
+      ],
+      "images": [
+        "images/2026-12-20_16_1.jpg",
+        "images/2026-12-20_16_2.jpg",
+        "images/2026-12-20_16_3.jpg",
+        "images/2026-12-20_16_4.jpg",
+        "images/2026-12-20_16_5.jpg"
+      ],
+      "media_id": "18157636006537035"
     }
   ],
   "lessons": [
@@ -716,41 +754,5 @@
     "2026-12-19": 2,
     "2026-12-20": 2
   },
-  "pending": {
-    "date": "2026-12-20",
-    "slot": "2026-12-19#2",
-    "theme": "Mixing technique: the mid-blend volume bump. When two tracks overlap, their energy stacks and the mix gets louder and muddier. Fix it by keeping the master meter steady with the incoming fader and the low EQ.",
-    "caption": "Your transition shouldn't be the loudest part of the set. Keep the master meter steady through the blend: ride the incoming fader in, and give the lows to one track at a time. Save this for your next practice session.\n\n#djtips #djing #beginnerdj #djlife #ddjflx4 #mixingtips #djpractice #learntodj",
-    "hypothesis": "Format test: carousels and singles have both earned close to zero reach, and carousel is the only allowed format that ever registered any. This is a tighter 5-slide carousel with the proven formula: an audio pain-point hook, a concrete controller fix and a quotable closing rule. I'm checking whether it earns any distribution at all (reach above 0), and if it does, whether it matches the reels' 2 saves. The rule 'two tracks in, same loudness out' also tests for the account's first share.",
-    "format": "carousel",
-    "slides": [
-      {
-        "title": "Mix gets louder and muddier mid-blend?",
-        "body": "Two tracks playing at full volume stack up. The middle of your transition jumps in level and the low end turns to mush. Here's the fix."
-      },
-      {
-        "title": "Watch the master meter, not the faders",
-        "body": "Before the blend, note where the master meter sits. During the blend it should sit in the same spot. If it climbs, you're stacking."
-      },
-      {
-        "title": "Bring the new track in lower",
-        "body": "Don't push the incoming fader to the top straight away. Ride it in to about three quarters and only finish the push once the old track starts leaving."
-      },
-      {
-        "title": "Only one track gets the lows",
-        "body": "Keep the bass cut on the incoming track while both tracks play. The low end is where stacking turns to mud first."
-      },
-      {
-        "title": "The rule",
-        "body": "Two tracks in, same loudness out. If the meter jumps mid-blend, the crowd hears it too."
-      }
-    ],
-    "images": [
-      "images/2026-12-20_16_1.jpg",
-      "images/2026-12-20_16_2.jpg",
-      "images/2026-12-20_16_3.jpg",
-      "images/2026-12-20_16_4.jpg",
-      "images/2026-12-20_16_5.jpg"
-    ]
-  }
+  "pending": null
 }
