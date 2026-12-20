@@ -6,7 +6,8 @@
     "2026-12-16": 0.131852,
     "2026-12-17": 0.1995,
     "2026-12-18": 0.198472,
-    "2026-12-19": 0.201968
+    "2026-12-19": 0.201968,
+    "2026-12-20": 0.066056
   },
   "posts": [
     {
@@ -656,12 +657,12 @@
       "metrics": {
         "likes": 0,
         "comments": 0,
-        "reach": 20,
+        "reach": 42,
         "saved": 1,
         "shares": 0
       },
       "permalink": "https://www.instagram.com/reel/DhI9mSVRwe-/",
-      "score": 6.0
+      "score": 7.1
     },
     {
       "date": "2026-12-19",
@@ -679,21 +680,31 @@
       "images": [
         "images/2026-12-19_15_1.jpg"
       ],
-      "media_id": "18003413303822874"
+      "media_id": "18003413303822874",
+      "metrics": {
+        "likes": 0,
+        "comments": 0,
+        "reach": 0,
+        "saved": 0,
+        "shares": 0
+      },
+      "permalink": "https://www.instagram.com/p/DhJW_vpjfQm/",
+      "score": 0.0
     }
   ],
   "lessons": [
     "The account is 10 days old with 2 followers. Reach comes from non-followers, so the hook has to land with strangers in the first 2 seconds.",
-    "Five posts are still unscored: next-track 3-check, vocal clash, key lock, double-kick fix and the bass swap re-test. Re-check these lessons once they come in.",
-    "Reels are the only format proven to get distribution. Carousels reached 1, 0, 0 and 0, while reels reached 58-114. The output now only allows single or carousel, so a single graphic is an untested format and needs testing.",
-    "Saves decide the score, because reach sits around 100-114 on reels. Optimize for saves first.",
-    "Fixes for how the mix sounds win. Harmonic mixing scored 19.25, mistake recovery 17.9, gain staging 15.3 and phrasing 11.1. Every save-earning post fixed an audible problem.",
+    "Format is the biggest problem. Reels reached 58-114. Carousels reached 1, 0, 0 and 0. Singles reached 0 twice (next-track 3-check, key lock). Only single and carousel are allowed now, so every post is a format test until one gets distribution.",
+    "Singles are 0 for 2 on reach, even with strong reel-style topics. Deprioritize them. Carousel is the only allowed format that has ever registered reach, so retest it with tighter, shorter decks.",
+    "Double-kick fix, bass swap re-test and panic loop are still unscored. Re-check the lessons once they come in.",
+    "Saves decide the score when reach is around 100. Optimize for saves first.",
+    "Fixes for how the mix sounds win. Harmonic mixing scored 19.25, mistake recovery 17.9, vocal clash 16.3, gain staging 15.3 and phrasing 11.1. Every save-earning post fixed an audible problem.",
     "Rescue tricks for in-the-moment problems work. Mistake recovery earned 2 saves on only 58 reach, the best save rate so far.",
     "Gig logistics checklists flopped. CDJ checks scored 5.2 and gig packing 8.45, both with 0 saves. Deprioritize pre-gig lists.",
     "Habit advice underperforms concrete technique. The practice routine reached 114 but earned 0 saves.",
-    "Pain-point hooks that name what the listener hears or a panic moment led every top post. Keep hooks situational and audio-focused.",
-    "End every post with a compact one-line rule. All the posts that earned saves had one.",
-    "There are no shares or comments yet. Shares (x6) are the biggest untapped lever. Keep testing quotable rules a DJ would send to a struggling friend."
+    "Pain-point hooks that name what the listener hears led every top post (sour, messy, volume jumps, two vocals fighting). Keep hooks situational and audio-focused.",
+    "End every post with a compact one-line rule. All the posts that earned saves had one, and 'one vocal at a time' matched the top save count.",
+    "There are no shares or comments yet. Shares (x6) are the biggest untapped lever. Keep testing short, quotable rules a DJ would send to a struggling friend."
   ],
   "followers": {
     "2026-12-11": 0,
@@ -702,7 +713,44 @@
     "2026-12-16": 2,
     "2026-12-17": 2,
     "2026-12-18": 2,
-    "2026-12-19": 2
+    "2026-12-19": 2,
+    "2026-12-20": 2
   },
-  "pending": null
+  "pending": {
+    "date": "2026-12-20",
+    "slot": "2026-12-19#2",
+    "theme": "Mixing technique: the mid-blend volume bump. When two tracks overlap, their energy stacks and the mix gets louder and muddier. Fix it by keeping the master meter steady with the incoming fader and the low EQ.",
+    "caption": "Your transition shouldn't be the loudest part of the set. Keep the master meter steady through the blend: ride the incoming fader in, and give the lows to one track at a time. Save this for your next practice session.\n\n#djtips #djing #beginnerdj #djlife #ddjflx4 #mixingtips #djpractice #learntodj",
+    "hypothesis": "Format test: carousels and singles have both earned close to zero reach, and carousel is the only allowed format that ever registered any. This is a tighter 5-slide carousel with the proven formula: an audio pain-point hook, a concrete controller fix and a quotable closing rule. I'm checking whether it earns any distribution at all (reach above 0), and if it does, whether it matches the reels' 2 saves. The rule 'two tracks in, same loudness out' also tests for the account's first share.",
+    "format": "carousel",
+    "slides": [
+      {
+        "title": "Mix gets louder and muddier mid-blend?",
+        "body": "Two tracks playing at full volume stack up. The middle of your transition jumps in level and the low end turns to mush. Here's the fix."
+      },
+      {
+        "title": "Watch the master meter, not the faders",
+        "body": "Before the blend, note where the master meter sits. During the blend it should sit in the same spot. If it climbs, you're stacking."
+      },
+      {
+        "title": "Bring the new track in lower",
+        "body": "Don't push the incoming fader to the top straight away. Ride it in to about three quarters and only finish the push once the old track starts leaving."
+      },
+      {
+        "title": "Only one track gets the lows",
+        "body": "Keep the bass cut on the incoming track while both tracks play. The low end is where stacking turns to mud first."
+      },
+      {
+        "title": "The rule",
+        "body": "Two tracks in, same loudness out. If the meter jumps mid-blend, the crowd hears it too."
+      }
+    ],
+    "images": [
+      "images/2026-12-20_16_1.jpg",
+      "images/2026-12-20_16_2.jpg",
+      "images/2026-12-20_16_3.jpg",
+      "images/2026-12-20_16_4.jpg",
+      "images/2026-12-20_16_5.jpg"
+    ]
+  }
 }
