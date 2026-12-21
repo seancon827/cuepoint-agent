@@ -7,7 +7,8 @@
     "2026-12-17": 0.1995,
     "2026-12-18": 0.198472,
     "2026-12-19": 0.201968,
-    "2026-12-20": 0.138932
+    "2026-12-20": 0.138932,
+    "2026-12-21": 0.068908
   },
   "posts": [
     {
@@ -657,12 +658,12 @@
       "metrics": {
         "likes": 0,
         "comments": 0,
-        "reach": 70,
+        "reach": 71,
         "saved": 1,
         "shares": 0
       },
       "permalink": "https://www.instagram.com/reel/DhI9mSVRwe-/",
-      "score": 8.5
+      "score": 8.55
     },
     {
       "date": "2026-12-19",
@@ -768,21 +769,30 @@
         }
       ],
       "video": "images/2026-12-20_17.mp4",
-      "media_id": "18444845131195387"
+      "media_id": "18444845131195387",
+      "metrics": {
+        "likes": 0,
+        "comments": 0,
+        "reach": 17,
+        "saved": 0,
+        "shares": 0
+      },
+      "permalink": "https://www.instagram.com/reel/DhLeJ9BTewC/",
+      "score": 0.85
     }
   ],
   "lessons": [
-    "The account is 10 days old with 2 followers. Reach comes from non-followers, so the hook has to land with strangers in the first 2 seconds.",
-    "Reels are the only format that gets distribution. Every reel reached 58-114. Carousels reached 1, 0, 0 and 0, and singles reached 0 and 0. When the format isn't fixed, choose reels, then carousels. Singles come last.",
-    "Double-kick fix, bass swap re-test, panic loop and mid-blend volume bump are still unscored. Re-check the lessons once they come in.",
+    "The account is 11 days old with 2 followers. Reach comes from non-followers, so the hook has to land with strangers in the first 2 seconds.",
+    "Reels are the only format that has earned distribution, reaching 58-114 every time. Singles reached 0 on all 4 tries (3-check, key lock, double kick, panic loop), so stop using singles. Carousels reached 1, 0, 0 and 0, which is bad but they are the only other option. When reels aren't available, use a carousel built like a reel: hook, steps, rule.",
+    "Mid-blend volume bump and hi-hat clash are still unscored. Re-check the clash-family lesson once they come in.",
     "Saves decide the score when reach is around 100. Optimize for saves first.",
-    "Fixes for how the mix sounds win. Harmonic mixing scored 19.25, mistake recovery 17.9, vocal clash 16.3, gain staging 15.3 and phrasing 11.1. Every save-earning post fixed an audible problem.",
-    "Clash fixes (two things fighting in the blend) are a reliable save earner. Vocal clash and key clash both earned 2 saves. Extend this family.",
+    "Fixes for how the mix sounds win. Harmonic mixing scored 19.25, mistake recovery 17.9, vocal clash 16.3 and gain staging 15.3. Every save-earning post fixed an audible problem.",
+    "Clash fixes earn saves, but not equally. Vocal clash and key clash got 2 saves each. Bass swap got 1 save and a score of 8.55 on 71 reach. Don't assume every clash topic earns 2 saves.",
     "Rescue tricks for in-the-moment problems work. Mistake recovery earned 2 saves on only 58 reach, the best save rate so far.",
     "Gig logistics checklists flopped. CDJ checks scored 5.2 and gig packing 8.45, both with 0 saves. Deprioritize pre-gig lists.",
     "Habit advice underperforms concrete technique. The practice routine reached 114 but earned 0 saves.",
     "Pain-point hooks that name what the listener hears led every top post (sour, messy, volume jumps, two vocals fighting). Keep hooks situational and audio-focused.",
-    "End every post with a compact one-line rule. All the posts that earned saves had one, and 'one vocal at a time' matched the top save count.",
+    "End every post with a compact one-line rule. All the posts that earned saves had one.",
     "There are no shares or comments yet. Shares (x6) are the biggest untapped lever. Keep testing short, quotable rules a DJ would send to a struggling friend."
   ],
   "followers": {
@@ -793,7 +803,49 @@
     "2026-12-17": 2,
     "2026-12-18": 2,
     "2026-12-19": 2,
-    "2026-12-20": 2
+    "2026-12-20": 2,
+    "2026-12-21": 2
   },
-  "pending": null
+  "pending": {
+    "date": "2026-12-21",
+    "slot": "2026-12-20#2",
+    "theme": "Headphone cueing fix: when you can't hear the incoming track in your headphones, set the cue/mix knob fully to cue, raise headphone level instead of master, use one ear on and one ear off, and check that the cue button is on the right channel.",
+    "caption": "Most beatmatching struggles are really listening problems. If the incoming kick is buried under the room sound, no amount of jog nudging will save you. Set up your headphones first, then mix.\n\n#djtips #beginnerdj #ddjflx4 #djlife #beatmatching #learntodj #djpractice #controllerdj",
+    "hypothesis": "Format test: singles got 0 reach on all 4 tries and reels aren't available, so this checks whether a carousel built exactly like the top reels (audio pain-point hook, 4 concrete controller steps, quotable rule) can break past ~1 reach. Content test (new theme): headphone cueing as an in-the-moment rescue fix for an audible problem, aiming for 2+ saves if reach is normal. The short rule 'Cue loud, master steady' is built to earn the first share.",
+    "format": "carousel",
+    "slides": [
+      {
+        "title": "Can't hear the next track in your headphones?",
+        "body": "You're beatmatching blind. Here's the 4-step fix before you touch the master."
+      },
+      {
+        "title": "1. Turn the cue/mix knob to cue",
+        "body": "On a FLX4 it's the Headphones Mix knob. Turn it fully left and you hear only the cued track. Blend it toward master once you're locked in."
+      },
+      {
+        "title": "2. Raise headphones, not the master",
+        "body": "Turning the speakers down makes the room weaker. Bring the headphone level up until the cued track cuts through clearly."
+      },
+      {
+        "title": "3. One ear on, one ear off",
+        "body": "Cued track in one ear, room sound in the other. Your brain compares the two kicks far easier than with both ears covered."
+      },
+      {
+        "title": "4. Check the cue button",
+        "body": "Hearing the wrong track? The headphone cue is lit on the playing deck. Only the incoming channel should be cued."
+      },
+      {
+        "title": "The rule",
+        "body": "Cue loud, master steady. If you can't hear it, you can't mix it."
+      }
+    ],
+    "images": [
+      "images/2026-12-21_18_1.jpg",
+      "images/2026-12-21_18_2.jpg",
+      "images/2026-12-21_18_3.jpg",
+      "images/2026-12-21_18_4.jpg",
+      "images/2026-12-21_18_5.jpg",
+      "images/2026-12-21_18_6.jpg"
+    ]
+  }
 }
