@@ -8,7 +8,7 @@
     "2026-12-18": 0.198472,
     "2026-12-19": 0.201968,
     "2026-12-20": 0.138932,
-    "2026-12-21": 0.068908
+    "2026-12-21": 0.147052
   },
   "posts": [
     {
@@ -773,12 +773,12 @@
       "metrics": {
         "likes": 0,
         "comments": 0,
-        "reach": 17,
+        "reach": 38,
         "saved": 0,
         "shares": 0
       },
       "permalink": "https://www.instagram.com/reel/DhLeJ9BTewC/",
-      "score": 0.85
+      "score": 1.9
     },
     {
       "date": "2026-12-21",
@@ -821,22 +821,31 @@
         "images/2026-12-21_18_5.jpg",
         "images/2026-12-21_18_6.jpg"
       ],
-      "media_id": "18083090492423324"
+      "media_id": "18083090492423324",
+      "metrics": {
+        "likes": 0,
+        "comments": 0,
+        "reach": 0,
+        "saved": 0,
+        "shares": 0
+      },
+      "permalink": "https://www.instagram.com/p/DhMRimqEc1Z/",
+      "score": 0.0
     }
   ],
   "lessons": [
     "The account is 11 days old with 2 followers. Reach comes from non-followers, so the hook has to land with strangers in the first 2 seconds.",
-    "Reels are the only format that has earned distribution, reaching 58-114 every time. Singles reached 0 on all 4 tries (3-check, key lock, double kick, panic loop), so stop using singles. Carousels reached 1, 0, 0 and 0, which is bad but they are the only other option. When reels aren't available, use a carousel built like a reel: hook, steps, rule.",
-    "Mid-blend volume bump and hi-hat clash are still unscored. Re-check the clash-family lesson once they come in.",
+    "Reels are the only format that earns distribution, reaching 58-114 every time. Singles reached 0 on all 4 tries and carousels reached 0-1. Use reels whenever possible. If forced, use a carousel built like a reel: hook, steps, rule. Never use singles.",
+    "Mid-blend volume bump, hi-hat clash and headphone cueing are still unscored. Re-check the clash-family and setup-fix lessons once they come in.",
     "Saves decide the score when reach is around 100. Optimize for saves first.",
     "Fixes for how the mix sounds win. Harmonic mixing scored 19.25, mistake recovery 17.9, vocal clash 16.3 and gain staging 15.3. Every save-earning post fixed an audible problem.",
-    "Clash fixes earn saves, but not equally. Vocal clash and key clash got 2 saves each. Bass swap got 1 save and a score of 8.55 on 71 reach. Don't assume every clash topic earns 2 saves.",
+    "Clash fixes earn saves, but not equally. Vocal clash and key clash got 2 saves each. Bass swap got 1 save and 8.55 on 71 reach. Don't assume every clash topic earns 2 saves.",
     "Rescue tricks for in-the-moment problems work. Mistake recovery earned 2 saves on only 58 reach, the best save rate so far.",
     "Gig logistics checklists flopped. CDJ checks scored 5.2 and gig packing 8.45, both with 0 saves. Deprioritize pre-gig lists.",
     "Habit advice underperforms concrete technique. The practice routine reached 114 but earned 0 saves.",
     "Pain-point hooks that name what the listener hears led every top post (sour, messy, volume jumps, two vocals fighting). Keep hooks situational and audio-focused.",
-    "End every post with a compact one-line rule. All the posts that earned saves had one.",
-    "There are no shares or comments yet. Shares (x6) are the biggest untapped lever. Keep testing short, quotable rules a DJ would send to a struggling friend."
+    "End every post with a compact one-line rule. Every post that earned saves had one.",
+    "No shares or comments after 16 posts. Shares (x6) are the biggest untapped lever. Keep testing short, quotable either/or rules a DJ would send to a struggling friend."
   ],
   "followers": {
     "2026-12-11": 0,
@@ -849,5 +858,39 @@
     "2026-12-20": 2,
     "2026-12-21": 2
   },
-  "pending": null
+  "pending": {
+    "date": "2026-12-21",
+    "slot": "2026-12-21#0",
+    "theme": "Set building and mixing technique: changing tempo mid-set without it sounding jarring. Turn key lock on. For small jumps, ride the pitch fader up slowly while one track plays alone. For big jumps, echo out and drop the new track fresh on the one.",
+    "caption": "Tempo changes don't have to sound like a gear change.\n\nSmall jump: key lock on, ride the pitch fader up slowly while one track plays solo, then mix in at the new speed.\nBig jump: skip the slow drag. Echo out on the phrase and drop the next track clean on the one.\n\nSmall jump, ride it. Big jump, reset it. Save this for your next set build.\n\n#djtips #djlife #beginnerdj #ddjflx4 #djing #mixingtips #rekordbox #serato #learntodj #djpractice",
+    "hypothesis": "Builds on what works (70%): an audio pain-point hook ('sounds jarring'), concrete controller steps and a compact recap rule. New theme test (30%): tempo changes mid-set, which hasn't been posted yet. Expect around 100 reach and 2+ saves. Secondary test: whether an either/or rule ('Small jump, ride it. Big jump, reset it.') is quotable enough to earn the account's first share.",
+    "format": "reel",
+    "scenes": [
+      {
+        "text": "Tempo jump sounds jarring? Do this",
+        "voice": "Going from 124 to 128 and it sounds rushed? Here's the clean way."
+      },
+      {
+        "text": "Step 1: Key lock on",
+        "voice": "Turn key lock on first, so speeding up doesn't pitch the vocals."
+      },
+      {
+        "text": "Small jump: ride the pitch fader slowly",
+        "voice": "Small jump? Nudge the tempo up slowly while one track plays alone. Around one BPM per phrase."
+      },
+      {
+        "text": "Then blend at the new tempo",
+        "voice": "Then beatmatch the next track at the new speed and blend like normal."
+      },
+      {
+        "text": "Big jump: echo out, drop it fresh",
+        "voice": "Big jump? Don't drag it. Echo out on the phrase and drop the new track on the one."
+      },
+      {
+        "text": "Small jump, ride it. Big jump, reset it.",
+        "voice": "Small jump, ride it. Big jump, reset it."
+      }
+    ],
+    "video": "images/2026-12-21_19.mp4"
+  }
 }
