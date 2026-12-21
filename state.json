@@ -831,6 +831,42 @@
       },
       "permalink": "https://www.instagram.com/p/DhMRimqEc1Z/",
       "score": 0.0
+    },
+    {
+      "date": "2026-12-21",
+      "slot": "2026-12-21#0",
+      "theme": "Set building and mixing technique: changing tempo mid-set without it sounding jarring. Turn key lock on. For small jumps, ride the pitch fader up slowly while one track plays alone. For big jumps, echo out and drop the new track fresh on the one.",
+      "caption": "Tempo changes don't have to sound like a gear change.\n\nSmall jump: key lock on, ride the pitch fader up slowly while one track plays solo, then mix in at the new speed.\nBig jump: skip the slow drag. Echo out on the phrase and drop the next track clean on the one.\n\nSmall jump, ride it. Big jump, reset it. Save this for your next set build.\n\n#djtips #djlife #beginnerdj #ddjflx4 #djing #mixingtips #rekordbox #serato #learntodj #djpractice",
+      "hypothesis": "Builds on what works (70%): an audio pain-point hook ('sounds jarring'), concrete controller steps and a compact recap rule. New theme test (30%): tempo changes mid-set, which hasn't been posted yet. Expect around 100 reach and 2+ saves. Secondary test: whether an either/or rule ('Small jump, ride it. Big jump, reset it.') is quotable enough to earn the account's first share.",
+      "format": "reel",
+      "scenes": [
+        {
+          "text": "Tempo jump sounds jarring? Do this",
+          "voice": "Going from 124 to 128 and it sounds rushed? Here's the clean way."
+        },
+        {
+          "text": "Step 1: Key lock on",
+          "voice": "Turn key lock on first, so speeding up doesn't pitch the vocals."
+        },
+        {
+          "text": "Small jump: ride the pitch fader slowly",
+          "voice": "Small jump? Nudge the tempo up slowly while one track plays alone. Around one BPM per phrase."
+        },
+        {
+          "text": "Then blend at the new tempo",
+          "voice": "Then beatmatch the next track at the new speed and blend like normal."
+        },
+        {
+          "text": "Big jump: echo out, drop it fresh",
+          "voice": "Big jump? Don't drag it. Echo out on the phrase and drop the new track on the one."
+        },
+        {
+          "text": "Small jump, ride it. Big jump, reset it.",
+          "voice": "Small jump, ride it. Big jump, reset it."
+        }
+      ],
+      "video": "images/2026-12-21_19.mp4",
+      "media_id": "18096748910692043"
     }
   ],
   "lessons": [
@@ -858,39 +894,5 @@
     "2026-12-20": 2,
     "2026-12-21": 2
   },
-  "pending": {
-    "date": "2026-12-21",
-    "slot": "2026-12-21#0",
-    "theme": "Set building and mixing technique: changing tempo mid-set without it sounding jarring. Turn key lock on. For small jumps, ride the pitch fader up slowly while one track plays alone. For big jumps, echo out and drop the new track fresh on the one.",
-    "caption": "Tempo changes don't have to sound like a gear change.\n\nSmall jump: key lock on, ride the pitch fader up slowly while one track plays solo, then mix in at the new speed.\nBig jump: skip the slow drag. Echo out on the phrase and drop the next track clean on the one.\n\nSmall jump, ride it. Big jump, reset it. Save this for your next set build.\n\n#djtips #djlife #beginnerdj #ddjflx4 #djing #mixingtips #rekordbox #serato #learntodj #djpractice",
-    "hypothesis": "Builds on what works (70%): an audio pain-point hook ('sounds jarring'), concrete controller steps and a compact recap rule. New theme test (30%): tempo changes mid-set, which hasn't been posted yet. Expect around 100 reach and 2+ saves. Secondary test: whether an either/or rule ('Small jump, ride it. Big jump, reset it.') is quotable enough to earn the account's first share.",
-    "format": "reel",
-    "scenes": [
-      {
-        "text": "Tempo jump sounds jarring? Do this",
-        "voice": "Going from 124 to 128 and it sounds rushed? Here's the clean way."
-      },
-      {
-        "text": "Step 1: Key lock on",
-        "voice": "Turn key lock on first, so speeding up doesn't pitch the vocals."
-      },
-      {
-        "text": "Small jump: ride the pitch fader slowly",
-        "voice": "Small jump? Nudge the tempo up slowly while one track plays alone. Around one BPM per phrase."
-      },
-      {
-        "text": "Then blend at the new tempo",
-        "voice": "Then beatmatch the next track at the new speed and blend like normal."
-      },
-      {
-        "text": "Big jump: echo out, drop it fresh",
-        "voice": "Big jump? Don't drag it. Echo out on the phrase and drop the new track on the one."
-      },
-      {
-        "text": "Small jump, ride it. Big jump, reset it.",
-        "voice": "Small jump, ride it. Big jump, reset it."
-      }
-    ],
-    "video": "images/2026-12-21_19.mp4"
-  }
+  "pending": null
 }
