@@ -929,6 +929,38 @@
       },
       "permalink": "https://www.instagram.com/p/DhOxGr3jNAz/",
       "score": 0.05
+    },
+    {
+      "date": "2026-12-22",
+      "slot": "2026-12-22#1",
+      "theme": "Mistake recovery / in-the-moment rescue: skipping a breakdown that's dragging on and killing the floor's energy. Set the pads to beat jump at 32 beats, press it at the start of a phrase, and the track jumps forward in time so the drop lands on the one.",
+      "caption": "Long breakdowns are great at home and brutal when the floor's cooling off. Beat jump lets you cut one live without breaking the beatmatch. Set the pads to beat jump, pick 32 beats, and press it right as a new phrase starts. Practice it on a track you know well before you need it at a gig.\n\nJump on the phrase, land on the one.\n\n#djtips #djing #beginnerdj #ddjflx4 #rekordbox #djlife #mixingtips #djpractice #learntodj #controllerdj",
+      "hypothesis": "This builds on the best save-rate theme, in-the-moment rescue tricks, but as a reel, the only format that gets reach. The panic loop flopped only because it ran as a single. New test: a dancefloor-energy problem ('floor's losing it') instead of a pure audio clash, with a one-button fix. I expect reel reach around 100 and 2+ saves. The 7-word rule 'jump on the phrase, land on the one' tests again for the account's first share.",
+      "format": "reel",
+      "scenes": [
+        {
+          "text": "Breakdown dragging? Skip it in one press",
+          "voice": "Breakdown going on forever and the floor's losing it? You can skip it with one button."
+        },
+        {
+          "text": "Pads to Beat Jump, size 32",
+          "voice": "Switch your pads to beat jump and set the size to 32 beats. That's one full phrase."
+        },
+        {
+          "text": "Hit it on the phrase",
+          "voice": "Wait for a new phrase to start in the breakdown, then hit jump forward. You're straight back to the drop."
+        },
+        {
+          "text": "Stays in time, sounds like an edit",
+          "voice": "The track stays on beat, so nothing drifts. To the crowd it just sounds like a tighter edit."
+        },
+        {
+          "text": "Jump on the phrase, land on the one",
+          "voice": "So don't wait out a dead breakdown. Jump on the phrase, land on the one."
+        }
+      ],
+      "video": "images/2026-12-22_21.mp4",
+      "media_id": "17939738262146378"
     }
   ],
   "lessons": [
@@ -957,35 +989,5 @@
     "2026-12-21": 2,
     "2026-12-22": 2
   },
-  "pending": {
-    "date": "2026-12-22",
-    "slot": "2026-12-22#1",
-    "theme": "Mistake recovery / in-the-moment rescue: skipping a breakdown that's dragging on and killing the floor's energy. Set the pads to beat jump at 32 beats, press it at the start of a phrase, and the track jumps forward in time so the drop lands on the one.",
-    "caption": "Long breakdowns are great at home and brutal when the floor's cooling off. Beat jump lets you cut one live without breaking the beatmatch. Set the pads to beat jump, pick 32 beats, and press it right as a new phrase starts. Practice it on a track you know well before you need it at a gig.\n\nJump on the phrase, land on the one.\n\n#djtips #djing #beginnerdj #ddjflx4 #rekordbox #djlife #mixingtips #djpractice #learntodj #controllerdj",
-    "hypothesis": "This builds on the best save-rate theme, in-the-moment rescue tricks, but as a reel, the only format that gets reach. The panic loop flopped only because it ran as a single. New test: a dancefloor-energy problem ('floor's losing it') instead of a pure audio clash, with a one-button fix. I expect reel reach around 100 and 2+ saves. The 7-word rule 'jump on the phrase, land on the one' tests again for the account's first share.",
-    "format": "reel",
-    "scenes": [
-      {
-        "text": "Breakdown dragging? Skip it in one press",
-        "voice": "Breakdown going on forever and the floor's losing it? You can skip it with one button."
-      },
-      {
-        "text": "Pads to Beat Jump, size 32",
-        "voice": "Switch your pads to beat jump and set the size to 32 beats. That's one full phrase."
-      },
-      {
-        "text": "Hit it on the phrase",
-        "voice": "Wait for a new phrase to start in the breakdown, then hit jump forward. You're straight back to the drop."
-      },
-      {
-        "text": "Stays in time, sounds like an edit",
-        "voice": "The track stays on beat, so nothing drifts. To the crowd it just sounds like a tighter edit."
-      },
-      {
-        "text": "Jump on the phrase, land on the one",
-        "voice": "So don't wait out a dead breakdown. Jump on the phrase, land on the one."
-      }
-    ],
-    "video": "images/2026-12-22_21.mp4"
-  }
+  "pending": null
 }
