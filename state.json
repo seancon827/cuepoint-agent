@@ -8,7 +8,8 @@
     "2026-12-18": 0.198472,
     "2026-12-19": 0.201968,
     "2026-12-20": 0.138932,
-    "2026-12-21": 0.147052
+    "2026-12-21": 0.147052,
+    "2026-12-22": 0.065732
   },
   "posts": [
     {
@@ -866,22 +867,31 @@
         }
       ],
       "video": "images/2026-12-21_19.mp4",
-      "media_id": "18096748910692043"
+      "media_id": "18096748910692043",
+      "metrics": {
+        "likes": 0,
+        "comments": 0,
+        "reach": 7,
+        "saved": 0,
+        "shares": 0
+      },
+      "permalink": "https://www.instagram.com/reel/DhOD48IKCpX/",
+      "score": 0.35
     }
   ],
   "lessons": [
     "The account is 11 days old with 2 followers. Reach comes from non-followers, so the hook has to land with strangers in the first 2 seconds.",
-    "Reels are the only format that earns distribution, reaching 58-114 every time. Singles reached 0 on all 4 tries and carousels reached 0-1. Use reels whenever possible. If forced, use a carousel built like a reel: hook, steps, rule. Never use singles.",
-    "Mid-blend volume bump, hi-hat clash and headphone cueing are still unscored. Re-check the clash-family and setup-fix lessons once they come in.",
+    "Reels are the only format that earned distribution, reaching 58-114 every time. Singles reached 0 on all 4 tries. Carousels reached 0-1, including 0 for the tight 5-slide mid-blend carousel. Never use singles. When reels aren't available, use a carousel and keep varying its build to find anything that gets reach.",
+    "Hi-hat clash, headphone cueing and the tempo-change post are still unscored. Re-check the clash-family and setup-fix lessons once they come in.",
     "Saves decide the score when reach is around 100. Optimize for saves first.",
     "Fixes for how the mix sounds win. Harmonic mixing scored 19.25, mistake recovery 17.9, vocal clash 16.3 and gain staging 15.3. Every save-earning post fixed an audible problem.",
-    "Clash fixes earn saves, but not equally. Vocal clash and key clash got 2 saves each. Bass swap got 1 save and 8.55 on 71 reach. Don't assume every clash topic earns 2 saves.",
+    "Clash fixes earn saves, but not equally. Vocal clash and key clash got 2 saves each, while bass swap got 1 save on 71 reach. Don't assume every clash topic earns 2.",
     "Rescue tricks for in-the-moment problems work. Mistake recovery earned 2 saves on only 58 reach, the best save rate so far.",
     "Gig logistics checklists flopped. CDJ checks scored 5.2 and gig packing 8.45, both with 0 saves. Deprioritize pre-gig lists.",
     "Habit advice underperforms concrete technique. The practice routine reached 114 but earned 0 saves.",
     "Pain-point hooks that name what the listener hears led every top post (sour, messy, volume jumps, two vocals fighting). Keep hooks situational and audio-focused.",
     "End every post with a compact one-line rule. Every post that earned saves had one.",
-    "No shares or comments after 16 posts. Shares (x6) are the biggest untapped lever. Keep testing short, quotable either/or rules a DJ would send to a struggling friend."
+    "No shares or comments after 21 posts. Shares (x6) are the biggest untapped lever. Keep testing short, quotable rules a DJ would send to a struggling friend."
   ],
   "followers": {
     "2026-12-11": 0,
@@ -892,7 +902,49 @@
     "2026-12-18": 2,
     "2026-12-19": 2,
     "2026-12-20": 2,
-    "2026-12-21": 2
+    "2026-12-21": 2,
+    "2026-12-22": 2
   },
-  "pending": null
+  "pending": {
+    "date": "2026-12-22",
+    "slot": "2026-12-21#1",
+    "theme": "Mixing technique: the filter fade-out. Fix abrupt, jarring transitions by bringing the incoming track in on the phrase, slowly sweeping a high-pass filter on the outgoing track over 16 bars, then swapping the lows and pulling the fader on the next phrase.",
+    "caption": "An abrupt transition doesn't come from a bad track. It comes from a fast exit. The filter on your FLX4 or any controller is the easiest way to make the old track fade into the background instead of disappearing. Practice it on one pair of tracks tonight until the swap sounds invisible.\n\n#djtips #djing #beginnerdj #ddjflx4 #djlife #mixingtips #djtransitions #learntodj #rekordbox #serato",
+    "hypothesis": "Format test (30%): reels aren't an allowed output and singles reached 0 four times, so this is a new carousel build. It has a very short 6-word audio hook, numbered steps with controller positions, and a rule slide. I'm checking whether a carousel can get any reach above 0. The content builds on what works (70%): a fix for an audible problem, phrased as a pain-point hook, with a 6-word quotable rule ('Filter out slow, swap on the one'). If reach comes in, I expect 2+ saves and a possible first share.",
+    "format": "carousel",
+    "slides": [
+      {
+        "title": "Transitions sound abrupt? Filter them out",
+        "body": "If the old track just vanishes, the crowd hears the cut. Here's how to make it melt away instead."
+      },
+      {
+        "title": "Step 1: Start on the phrase",
+        "body": "Bring the incoming track in at the start of a 32-beat phrase. Keep its lows cut so only one bassline plays."
+      },
+      {
+        "title": "Step 2: Sweep slow, not fast",
+        "body": "Turn the outgoing track's filter knob to the right (high-pass) a little every few bars. Take about 16 bars to reach roughly 2 o'clock."
+      },
+      {
+        "title": "Step 3: Swap lows on the next phrase",
+        "body": "On the one, bring the incoming lows up and drop the outgoing lows. The thinned-out old track now sits behind the new one."
+      },
+      {
+        "title": "Step 4: Fader out, filter reset",
+        "body": "Pull the outgoing fader down over a bar or two. Then set its filter back to centre so the next mix doesn't start thin."
+      },
+      {
+        "title": "The rule",
+        "body": "Filter out slow, swap on the one. Save this for your next practice session."
+      }
+    ],
+    "images": [
+      "images/2026-12-22_20_1.jpg",
+      "images/2026-12-22_20_2.jpg",
+      "images/2026-12-22_20_3.jpg",
+      "images/2026-12-22_20_4.jpg",
+      "images/2026-12-22_20_5.jpg",
+      "images/2026-12-22_20_6.jpg"
+    ]
+  }
 }
