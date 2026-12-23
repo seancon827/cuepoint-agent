@@ -1000,34 +1000,37 @@
     "2026-12-22": 2,
     "2026-12-23": 2
   },
-  "pending": {
-    "date": "2026-12-23",
-    "slot": "2026-12-22#2",
-    "theme": "Mistake recovery: the music stops mid-set because you hit CUE or PLAY on the live deck. Get sound back instantly by launching a hot cue on the other deck, then prevent it by keeping a backup track cued.",
-    "caption": "It happens to everyone once. The quiet is the only real mistake, so get sound back first and worry about the blend after. Set a hot cue on the drop of your next track before every mix, so a rescue is always one button away. Send this to whoever's playing their first gig soon.\n\n#djtips #djlife #beginnerdj #ddjflx4 #rekordbox #djing #learntodj #djpractice #mixingtips #djcontroller",
-    "hypothesis": "Two tests. Format (30% exploration): a shorter 3-slide carousel with a stark panic hook. Carousels reached 0-1 at 5+ slides, so this checks whether a faster, tighter build breaks past ~1 reach. Content (70%, building on what works): a new in-the-moment rescue trick (dead air from hitting CUE on the live deck) with a panic-moment hook, a concrete hot-cue fix and a quotable rule ('silence is worse than a rough drop'). If reach is normal, I expect 2+ saves, and it could earn the account's first share as a pre-gig send to a friend.",
-    "format": "carousel",
-    "slides": [
-      {
-        "title": "Music just stopped mid-set?",
-        "body": "You hit CUE on the live deck by accident. Dead silence. Everyone turns around. Here's how to get sound back in under 2 seconds."
-      },
-      {
-        "title": "Fill the silence first. Fix later.",
-        "body": "Don't try to rescue the dead track. Push up the other deck's fader and hit a hot cue set on a drop. Energy beats perfect timing."
-      },
-      {
-        "title": "Always have a parachute loaded",
-        "body": "Before every mix, set hot cue 1 on the next track's drop. Hands only touch the live deck's EQ and fader. Rule: silence is worse than a rough drop."
-      }
-    ],
-    "images": [
-      "images/2026-12-23_22_1.jpg",
-      "images/2026-12-23_22_2.jpg",
-      "images/2026-12-23_22_3.jpg"
-    ],
-    "attempts": 2,
-    "failed_at": 1798019553.183003,
-    "error": "Application request limit reached"
-  }
+  "pending": null,
+  "failed_posts": [
+    {
+      "date": "2026-12-23",
+      "slot": "2026-12-22#2",
+      "theme": "Mistake recovery: the music stops mid-set because you hit CUE or PLAY on the live deck. Get sound back instantly by launching a hot cue on the other deck, then prevent it by keeping a backup track cued.",
+      "caption": "It happens to everyone once. The quiet is the only real mistake, so get sound back first and worry about the blend after. Set a hot cue on the drop of your next track before every mix, so a rescue is always one button away. Send this to whoever's playing their first gig soon.\n\n#djtips #djlife #beginnerdj #ddjflx4 #rekordbox #djing #learntodj #djpractice #mixingtips #djcontroller",
+      "hypothesis": "Two tests. Format (30% exploration): a shorter 3-slide carousel with a stark panic hook. Carousels reached 0-1 at 5+ slides, so this checks whether a faster, tighter build breaks past ~1 reach. Content (70%, building on what works): a new in-the-moment rescue trick (dead air from hitting CUE on the live deck) with a panic-moment hook, a concrete hot-cue fix and a quotable rule ('silence is worse than a rough drop'). If reach is normal, I expect 2+ saves, and it could earn the account's first share as a pre-gig send to a friend.",
+      "format": "carousel",
+      "slides": [
+        {
+          "title": "Music just stopped mid-set?",
+          "body": "You hit CUE on the live deck by accident. Dead silence. Everyone turns around. Here's how to get sound back in under 2 seconds."
+        },
+        {
+          "title": "Fill the silence first. Fix later.",
+          "body": "Don't try to rescue the dead track. Push up the other deck's fader and hit a hot cue set on a drop. Energy beats perfect timing."
+        },
+        {
+          "title": "Always have a parachute loaded",
+          "body": "Before every mix, set hot cue 1 on the next track's drop. Hands only touch the live deck's EQ and fader. Rule: silence is worse than a rough drop."
+        }
+      ],
+      "images": [
+        "images/2026-12-23_22_1.jpg",
+        "images/2026-12-23_22_2.jpg",
+        "images/2026-12-23_22_3.jpg"
+      ],
+      "attempts": 3,
+      "failed_at": 1798046116.9966369,
+      "error": "Application request limit reached"
+    }
+  ]
 }
