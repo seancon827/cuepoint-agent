@@ -9,7 +9,8 @@
     "2026-12-19": 0.201968,
     "2026-12-20": 0.138932,
     "2026-12-21": 0.147052,
-    "2026-12-22": 0.143076
+    "2026-12-22": 0.143076,
+    "2026-12-23": 0.076848
   },
   "posts": [
     {
@@ -960,22 +961,31 @@
         }
       ],
       "video": "images/2026-12-22_21.mp4",
-      "media_id": "17939738262146378"
+      "media_id": "17939738262146378",
+      "metrics": {
+        "likes": 1,
+        "comments": 0,
+        "reach": 101,
+        "saved": 0,
+        "shares": 0
+      },
+      "permalink": "https://www.instagram.com/reel/DhRBR_NBkTb/",
+      "score": 6.05
     }
   ],
   "lessons": [
-    "The account is 11 days old with 2 followers. Reach comes from non-followers, so the hook has to land with strangers in the first 2 seconds.",
-    "Reels are the only format that earned distribution, reaching 58-114 every time. Singles reached 0-1 on all 4 tries, and carousels reached 0-1, including the tight 5-slide mid-blend carousel. Never use singles. When reels aren't available, use a carousel and keep varying its build.",
-    "Hi-hat clash, headphone cueing, tempo change and filter fade-out are still unscored. Re-check the clash-family and setup-fix lessons once they come in.",
+    "The account is 12 days old with 2 followers. Reach comes from non-followers, so the hook has to land with strangers in the first 2 seconds.",
+    "Reels are the only format that has earned distribution, reaching 58-114 every time. Singles reached 0-1 on all 4 tries, and carousels reached 0-1 on every build so far: the 5-slide mid-blend and the multi-step headphone cueing post. Never use singles. When reels aren't available, use a carousel and keep varying its build (slide count, hook style) to find anything that breaks past ~1 reach.",
     "Saves decide the score when reach is around 100. Optimize for saves first.",
-    "Fixes for how the mix sounds win. Harmonic mixing scored 19.25, mistake recovery 17.9, vocal clash 16.3 and gain staging 15.3. Every save-earning post fixed an audible problem.",
-    "Clash fixes earn saves, but not equally. Vocal clash and key clash got 2 saves each, while bass swap got 1 save on 72 reach. Don't assume every clash topic earns 2.",
-    "Rescue tricks for in-the-moment problems work. Mistake recovery earned 2 saves on only 59 reach, the best save rate so far. Keep exploring new rescue tricks, but only as reels.",
+    "Fixes for how the mix sounds win. Harmonic mixing scored 19.3, mistake recovery 17.95, vocal clash 16.35, gain staging 15.3 and tempo change 14.95. Every save-earning post fixed an audible problem.",
+    "The tempo change reel (2 saves on 99 reach) confirms that fixes for transitions that sound jarring earn saves. Either/or rules ('small jump, ride it; big jump, reset it') didn't earn shares on their own.",
+    "Clash fixes earn saves, but not equally. Vocal clash and key clash got 2 saves each, while bass swap got 1 save on 72 reach. Hi-hat clash, filter fade-out and beat jump are still unscored. Re-check once they come in.",
+    "Rescue tricks for in-the-moment problems have the best save rate: mistake recovery earned 2 saves on 59 reach. Keep exploring new rescue tricks with panic-moment hooks.",
     "Gig logistics checklists flopped. CDJ checks scored 5.2 and gig packing 8.45, both with 0 saves. Deprioritize pre-gig lists.",
     "Habit advice underperforms concrete technique. The practice routine reached 114 but earned 0 saves.",
-    "Pain-point hooks that name what the listener hears or sees led every top post (sour, messy, volume jumps, two vocals fighting, mix falling apart). Keep hooks situational and focused on the audio or the dancefloor.",
+    "Pain-point hooks that name what the listener hears or sees led every top post. Keep hooks situational and focused on the audio or the dancefloor.",
     "End every post with a compact one-line rule. Every post that earned saves had one.",
-    "No shares or comments after 22+ posts. Shares (x6) are the biggest untapped lever. Keep testing short, quotable rules a DJ would send to a struggling friend."
+    "No shares or comments after 30+ posts. Shares (x6) are the biggest untapped lever. Keep testing short, quotable rules a DJ would send to a friend before their first gig."
   ],
   "followers": {
     "2026-12-11": 0,
@@ -987,7 +997,34 @@
     "2026-12-19": 2,
     "2026-12-20": 2,
     "2026-12-21": 2,
-    "2026-12-22": 2
+    "2026-12-22": 2,
+    "2026-12-23": 2
   },
-  "pending": null
+  "pending": {
+    "date": "2026-12-23",
+    "slot": "2026-12-22#2",
+    "theme": "Mistake recovery: the music stops mid-set because you hit CUE or PLAY on the live deck. Get sound back instantly by launching a hot cue on the other deck, then prevent it by keeping a backup track cued.",
+    "caption": "It happens to everyone once. The quiet is the only real mistake, so get sound back first and worry about the blend after. Set a hot cue on the drop of your next track before every mix, so a rescue is always one button away. Send this to whoever's playing their first gig soon.\n\n#djtips #djlife #beginnerdj #ddjflx4 #rekordbox #djing #learntodj #djpractice #mixingtips #djcontroller",
+    "hypothesis": "Two tests. Format (30% exploration): a shorter 3-slide carousel with a stark panic hook. Carousels reached 0-1 at 5+ slides, so this checks whether a faster, tighter build breaks past ~1 reach. Content (70%, building on what works): a new in-the-moment rescue trick (dead air from hitting CUE on the live deck) with a panic-moment hook, a concrete hot-cue fix and a quotable rule ('silence is worse than a rough drop'). If reach is normal, I expect 2+ saves, and it could earn the account's first share as a pre-gig send to a friend.",
+    "format": "carousel",
+    "slides": [
+      {
+        "title": "Music just stopped mid-set?",
+        "body": "You hit CUE on the live deck by accident. Dead silence. Everyone turns around. Here's how to get sound back in under 2 seconds."
+      },
+      {
+        "title": "Fill the silence first. Fix later.",
+        "body": "Don't try to rescue the dead track. Push up the other deck's fader and hit a hot cue set on a drop. Energy beats perfect timing."
+      },
+      {
+        "title": "Always have a parachute loaded",
+        "body": "Before every mix, set hot cue 1 on the next track's drop. Hands only touch the live deck's EQ and fader. Rule: silence is worse than a rough drop."
+      }
+    ],
+    "images": [
+      "images/2026-12-23_22_1.jpg",
+      "images/2026-12-23_22_2.jpg",
+      "images/2026-12-23_22_3.jpg"
+    ]
+  }
 }
