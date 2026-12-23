@@ -1025,6 +1025,9 @@
       "images/2026-12-23_22_1.jpg",
       "images/2026-12-23_22_2.jpg",
       "images/2026-12-23_22_3.jpg"
-    ]
+    ],
+    "attempts": 1,
+    "failed_at": 1797992190.9111106,
+    "error": "Application request limit reached"
   }
 }
