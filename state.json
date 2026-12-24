@@ -11,7 +11,7 @@
     "2026-12-21": 0.147052,
     "2026-12-22": 0.143076,
     "2026-12-23": 0.076848,
-    "2026-12-24": 0.082184
+    "2026-12-24": 0.156944
   },
   "posts": [
     {
@@ -966,12 +966,12 @@
       "metrics": {
         "likes": 1,
         "comments": 0,
-        "reach": 102,
+        "reach": 103,
         "saved": 0,
         "shares": 0
       },
       "permalink": "https://www.instagram.com/reel/DhRBR_NBkTb/",
-      "score": 6.1
+      "score": 6.15
     },
     {
       "date": "2026-12-24",
@@ -1007,22 +1007,31 @@
         }
       ],
       "video": "images/2026-12-24_22.mp4",
-      "media_id": "17968749252246338"
+      "media_id": "17968749252246338",
+      "metrics": {
+        "likes": 3,
+        "comments": 0,
+        "reach": 53,
+        "saved": 2,
+        "shares": 0
+      },
+      "permalink": "https://www.instagram.com/reel/DhVuEYpqpRZ/",
+      "score": 15.65
     }
   ],
   "lessons": [
-    "The account is 13 days old with 3 followers. Reach comes from non-followers, so the hook has to land with strangers in the first 2 seconds.",
-    "Reels are the only format that gets distribution, reaching 58-114 every time. Singles reached 0-1 on 4 tries. Carousels reached 0-1 on 3 different builds (5-slide, multi-step, short-hook numbered). Never use singles. When reels aren't available, use a carousel but expect about 1 reach.",
+    "The account is 13 days old with 5 followers. Reach comes from non-followers, so the hook has to land with strangers in the first 2 seconds.",
+    "Reels are the only format that gets distribution, reaching 58-114 every time. Singles reached 0-1 on 4 tries and are retired. Carousels reached 1 on 4 different builds. When reels aren't available, use a carousel, expect about 1 reach and use it to test hooks and angles.",
     "Saves decide the score when reach is around 100. Optimize for saves first.",
-    "Fixes for how the mix sounds win. Harmonic mixing scored 19.3, mistake recovery 17.95, vocal clash 16.35, gain staging 15.3 and tempo change 15.0. Every save-earning post fixed an audible problem.",
-    "Rescue tricks for in-the-moment problems have the best save rate: mistake recovery earned 2 saves on 59 reach. Keep using panic-moment hooks that name what the listener hears.",
-    "Clash fixes earn saves, but not equally. Vocal clash and key clash got 2 saves each. Bass swap got only 1 save on 72 reach. Hi-hat clash, key lock and beat jump reels are still unscored. Re-check them when they come in.",
-    "Fixes for jarring transitions earn saves: the tempo change reel got 2 saves on 100 reach. Either/or rules didn't earn shares on their own.",
-    "Gig logistics checklists flopped. CDJ checks scored 5.2 and gig packing 8.45, both with 0 saves. Deprioritize pre-gig lists.",
+    "Fixes for how the mix sounds win: harmonic mixing 19.3, mistake recovery 17.95, vocal clash 16.35, gain staging 15.3 and tempo change 15.0. Every save-earning post fixed an audible problem.",
+    "Rescue tricks for in-the-moment problems have the best save rate (2 saves on 59 reach). Use panic-moment hooks that name what the listener hears.",
+    "Clash fixes earn saves, but not equally. Vocal and key clash got 2 saves each. Bass swap got 1 save on 72 reach. Hi-hat clash, beat jump and no-intro posts are still unscored. Re-check them when they come in.",
+    "Fixes for jarring transitions earn saves: the tempo change reel got 2 saves on 100 reach.",
+    "Gig logistics checklists flopped (5.2 and 8.45, 0 saves). Deprioritize pre-gig lists.",
     "Habit advice underperforms concrete technique. The practice routine had the top reach (114) but 0 saves.",
-    "The best reel structure is a pain-point hook, then 3-4 controller steps naming exact buttons and knobs (loop, hot cue, EQ, echo), then a recap rule.",
+    "The best structure is a pain-point hook, then 3-4 controller steps naming exact buttons and knobs, then a recap rule.",
     "End every post with a compact one-line rule. Every post that earned saves had one.",
-    "No shares or comments after 30+ posts. Shares (x6) are the biggest untapped lever. Keep testing short, quotable rules a DJ would send to a friend."
+    "No shares or comments after 30+ posts. Shares (x6) are the biggest untapped lever. Test angles people would send to a specific friend, not just quotable rules."
   ],
   "followers": {
     "2026-12-11": 0,
@@ -1036,9 +1045,55 @@
     "2026-12-21": 2,
     "2026-12-22": 2,
     "2026-12-23": 2,
-    "2026-12-24": 3
+    "2026-12-24": 5
   },
-  "pending": null,
+  "pending": {
+    "date": "2026-12-24",
+    "slot": "2026-12-24#1",
+    "theme": "Timely beginner starter kit: the first 5 concrete moves on a new DJ controller (gain, centered EQs, phrasing, one bassline, the echo-out panic button). The angle is the moment someone unwraps a controller.",
+    "caption": "Got a controller this week, or know someone who did? Skip the month of muddy, clipping, off-time mixes. Gain first, EQs centered, mix on the phrase, one bassline at a time, and know how to echo out when it goes wrong. Save it for your first session.\n\n#djtips #learntodj #ddjflx4 #djcontroller #beginnerdj #djlife #mixingtips #rekordbox #djpractice #newdj",
+    "hypothesis": "New test (30%): a seasonal, identity-based hook ('New controller?') aimed at a moment strangers are in right now, plus a closing line that names a specific person to send it to. I'm checking whether a timely angle and a 'send to a friend' framing can break the carousel's ~1 reach and earn the account's first share. It builds on what works (70%): every step is a concrete audio fix with exact knobs, and it ends on a 5-word rule. If reach stays at 1, that's more evidence the carousel limit is about distribution, not the hook.",
+    "format": "carousel",
+    "slides": [
+      {
+        "title": "New controller? Make your first mix sound good",
+        "body": "Unwrapping a DDJ-FLX4 or similar? Do these 5 things first and your first blend sounds like a mix, not a mess."
+      },
+      {
+        "title": "1. Set gain before anything",
+        "body": "Play the loudest part of the track. Turn trim until the channel meter sits in the upper green. Do it on both decks. Keep the master out of the red."
+      },
+      {
+        "title": "2. Every EQ starts at 12 o'clock",
+        "body": "Center the lows, mids, highs and filter. During a blend, move one knob at a time so you can hear exactly what changed."
+      },
+      {
+        "title": "3. Mix on the 32-beat phrase",
+        "body": "Tracks move in 32-beat phrases. Start the new track on beat 1 of a phrase and the blend lands where your ear expects it."
+      },
+      {
+        "title": "4. One bassline at a time",
+        "body": "Kill the incoming lows. Blend in the mids and highs. Swap the lows on the next phrase. Two basslines at once is where the mud comes from."
+      },
+      {
+        "title": "5. Learn your panic button",
+        "body": "Blend falling apart? Pull the incoming fader down. Hit echo on the outgoing track. Drop the new track fresh on the one. Clean reset."
+      },
+      {
+        "title": "Gain. Phrase. One bassline.",
+        "body": "Get those three right and everything else is style. Send this to whoever just got a controller."
+      }
+    ],
+    "images": [
+      "images/2026-12-24_23_1.jpg",
+      "images/2026-12-24_23_2.jpg",
+      "images/2026-12-24_23_3.jpg",
+      "images/2026-12-24_23_4.jpg",
+      "images/2026-12-24_23_5.jpg",
+      "images/2026-12-24_23_6.jpg",
+      "images/2026-12-24_23_7.jpg"
+    ]
+  },
   "failed_posts": [
     {
       "date": "2026-12-23",
