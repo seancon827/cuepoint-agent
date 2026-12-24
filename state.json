@@ -10,7 +10,8 @@
     "2026-12-20": 0.138932,
     "2026-12-21": 0.147052,
     "2026-12-22": 0.143076,
-    "2026-12-23": 0.076848
+    "2026-12-23": 0.076848,
+    "2026-12-24": 0.082184
   },
   "posts": [
     {
@@ -872,12 +873,12 @@
       "metrics": {
         "likes": 0,
         "comments": 0,
-        "reach": 99,
+        "reach": 100,
         "saved": 2,
         "shares": 0
       },
       "permalink": "https://www.instagram.com/reel/DhOD48IKCpX/",
-      "score": 14.95
+      "score": 15.0
     },
     {
       "date": "2026-12-22",
@@ -965,27 +966,27 @@
       "metrics": {
         "likes": 1,
         "comments": 0,
-        "reach": 101,
+        "reach": 102,
         "saved": 0,
         "shares": 0
       },
       "permalink": "https://www.instagram.com/reel/DhRBR_NBkTb/",
-      "score": 6.05
+      "score": 6.1
     }
   ],
   "lessons": [
-    "The account is 12 days old with 2 followers. Reach comes from non-followers, so the hook has to land with strangers in the first 2 seconds.",
-    "Reels are the only format that has earned distribution, reaching 58-114 every time. Singles reached 0-1 on all 4 tries, and carousels reached 0-1 on every build so far: the 5-slide mid-blend and the multi-step headphone cueing post. Never use singles. When reels aren't available, use a carousel and keep varying its build (slide count, hook style) to find anything that breaks past ~1 reach.",
+    "The account is 13 days old with 3 followers. Reach comes from non-followers, so the hook has to land with strangers in the first 2 seconds.",
+    "Reels are the only format that gets distribution, reaching 58-114 every time. Singles reached 0-1 on 4 tries. Carousels reached 0-1 on 3 different builds (5-slide, multi-step, short-hook numbered). Never use singles. When reels aren't available, use a carousel but expect about 1 reach.",
     "Saves decide the score when reach is around 100. Optimize for saves first.",
-    "Fixes for how the mix sounds win. Harmonic mixing scored 19.3, mistake recovery 17.95, vocal clash 16.35, gain staging 15.3 and tempo change 14.95. Every save-earning post fixed an audible problem.",
-    "The tempo change reel (2 saves on 99 reach) confirms that fixes for transitions that sound jarring earn saves. Either/or rules ('small jump, ride it; big jump, reset it') didn't earn shares on their own.",
-    "Clash fixes earn saves, but not equally. Vocal clash and key clash got 2 saves each, while bass swap got 1 save on 72 reach. Hi-hat clash, filter fade-out and beat jump are still unscored. Re-check once they come in.",
-    "Rescue tricks for in-the-moment problems have the best save rate: mistake recovery earned 2 saves on 59 reach. Keep exploring new rescue tricks with panic-moment hooks.",
+    "Fixes for how the mix sounds win. Harmonic mixing scored 19.3, mistake recovery 17.95, vocal clash 16.35, gain staging 15.3 and tempo change 15.0. Every save-earning post fixed an audible problem.",
+    "Rescue tricks for in-the-moment problems have the best save rate: mistake recovery earned 2 saves on 59 reach. Keep using panic-moment hooks that name what the listener hears.",
+    "Clash fixes earn saves, but not equally. Vocal clash and key clash got 2 saves each. Bass swap got only 1 save on 72 reach. Hi-hat clash, key lock and beat jump reels are still unscored. Re-check them when they come in.",
+    "Fixes for jarring transitions earn saves: the tempo change reel got 2 saves on 100 reach. Either/or rules didn't earn shares on their own.",
     "Gig logistics checklists flopped. CDJ checks scored 5.2 and gig packing 8.45, both with 0 saves. Deprioritize pre-gig lists.",
-    "Habit advice underperforms concrete technique. The practice routine reached 114 but earned 0 saves.",
-    "Pain-point hooks that name what the listener hears or sees led every top post. Keep hooks situational and focused on the audio or the dancefloor.",
+    "Habit advice underperforms concrete technique. The practice routine had the top reach (114) but 0 saves.",
+    "The best reel structure is a pain-point hook, then 3-4 controller steps naming exact buttons and knobs (loop, hot cue, EQ, echo), then a recap rule.",
     "End every post with a compact one-line rule. Every post that earned saves had one.",
-    "No shares or comments after 30+ posts. Shares (x6) are the biggest untapped lever. Keep testing short, quotable rules a DJ would send to a friend before their first gig."
+    "No shares or comments after 30+ posts. Shares (x6) are the biggest untapped lever. Keep testing short, quotable rules a DJ would send to a friend."
   ],
   "followers": {
     "2026-12-11": 0,
@@ -998,9 +999,44 @@
     "2026-12-20": 2,
     "2026-12-21": 2,
     "2026-12-22": 2,
-    "2026-12-23": 2
+    "2026-12-23": 2,
+    "2026-12-24": 3
   },
-  "pending": null,
+  "pending": {
+    "date": "2026-12-24",
+    "slot": "2026-12-24#0",
+    "theme": "Mixing technique and rescue trick: mixing in a track that has no intro (starts straight on the vocal or the full drop). Hot cue the first drums-only bar, loop 4 beats with the lows cut, bring it in on the phrase, swap the bass and exit the loop on the one. If there are no clean drums, echo out the old track and drop the new one fresh.",
+    "caption": "Some of the best tracks start straight on the vocal or the drop, and those are the ones that wreck a blend. Don't skip them. Give them an intro yourself.\n\n1. Hot cue the first bar that's just drums.\n2. Loop 4 beats with the lows cut and bring it in on the phrase.\n3. Swap the bass on the next phrase and exit the loop on the one.\n4. No clean drums anywhere? Echo out and drop it fresh.\n\nLoop it in or drop it clean. Save this for the next track that fights you.\n\n#djtips #djing #beginnerdj #ddjflx4 #djlife #mixingtips #djtutorial #rekordbox #serato #learntodj",
+    "hypothesis": "Builds on what works (70%): a reel with an audio pain-point hook, a rescue-style fix for a jarring transition, exact controller steps and a one-line rule. New theme test (30%): tracks with no intro, a problem every beginner hits. The fix is a loop-built intro with a fallback. I expect about 100 reach and 2+ saves. Secondary test: whether a 6-word either/or rule ('Loop it in or drop it clean') that offers a fix plus a fallback is quotable enough to earn the account's first share.",
+    "format": "reel",
+    "scenes": [
+      {
+        "text": "Track has no intro? Make one.",
+        "voice": "Next track starts right on the vocal? Don't force a long blend. Build your own intro."
+      },
+      {
+        "text": "Hot cue the first drums-only bar",
+        "voice": "Find the first bar that's just drums. Set a hot cue right on beat one."
+      },
+      {
+        "text": "Loop 4 beats. Kill the lows.",
+        "voice": "Loop those four beats, kill the lows, and bring it in on the phrase."
+      },
+      {
+        "text": "Swap bass, exit loop on the one",
+        "voice": "Next phrase, swap the bass and hit loop exit right on the one."
+      },
+      {
+        "text": "No clean drums? Echo out, drop it",
+        "voice": "No clean drums at all? Echo out the old track and drop the new one fresh."
+      },
+      {
+        "text": "Loop it in or drop it clean.",
+        "voice": "So, no intro? Loop it in or drop it clean."
+      }
+    ],
+    "video": "images/2026-12-24_22.mp4"
+  },
   "failed_posts": [
     {
       "date": "2026-12-23",
