@@ -1093,8 +1093,8 @@
       "images/2026-12-24_23_6.jpg",
       "images/2026-12-24_23_7.jpg"
     ],
-    "attempts": 1,
-    "failed_at": 1798152590.3127732,
+    "attempts": 2,
+    "failed_at": 1798167828.4061348,
     "error": "Application request limit reached"
   },
   "failed_posts": [
