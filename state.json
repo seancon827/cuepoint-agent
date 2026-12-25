@@ -1018,6 +1018,42 @@
       },
       "permalink": "https://www.instagram.com/reel/DhVuEYpqpRZ/",
       "score": 26.55
+    },
+    {
+      "date": "2026-12-25",
+      "slot": "2026-12-25#0",
+      "theme": "EQ technique: stop boosting, start cutting. Beginners crank EQ knobs past 12 o'clock, which makes the mix louder, harsher and pushes meters into the red. Reset every EQ to 12, make room by cutting the other track's lows instead of boosting, and tame sharp hats with a small highs cut.",
+      "caption": "Every DJ has that one friend with all their EQ knobs turned right.\n\nBoosting feels like it adds energy, but it mostly adds volume and harshness, and it pushes your meters into the red. The cleaner move is to start flat at 12 and cut whatever's in the way.\n\nTry it next session: reset every channel to 12, then only turn knobs left.\n\nCut to make room. Never boost to compete.\n\n#djtips #djing #beginnerdj #ddjflx4 #djlife #mixingtips #eqmixing #djtutorial #learntodj #rekordbox #serato #cuepoint",
+      "hypothesis": "Builds on what works (70%): an audio pain-point hook ('mix sounds harsh'), concrete knob positions and a compact rule. It should hold around 100 reach and 2+ saves. New test (30%): an EQ-boosting theme framed as a recognizable beginner habit ('that one friend with every knob turned right'), checking whether calling out a habit people spot in their friends earns the account's first share.",
+      "format": "reel",
+      "scenes": [
+        {
+          "text": "Mix sounds harsh? Stop boosting your EQ",
+          "voice": "If your mix sounds harsh and loud, you're probably boosting your EQs. Cut instead."
+        },
+        {
+          "text": "Past 12 o'clock = louder, harsher, into the red",
+          "voice": "Every knob past twelve adds volume. Your meters jump and everything gets brittle."
+        },
+        {
+          "text": "Reset lows, mids, highs to 12",
+          "voice": "Start every channel flat. Lows, mids and highs, all at twelve."
+        },
+        {
+          "text": "Need more bass? Cut the other track",
+          "voice": "Want the new bassline to hit harder? Turn the old track's lows down, not the new one's up."
+        },
+        {
+          "text": "Hats too sharp? Highs to 10 o'clock",
+          "voice": "Hats stabbing your ears? Ease the highs back to about ten. Small cuts, not big moves."
+        },
+        {
+          "text": "Cut to make room. Never boost to compete.",
+          "voice": "So that's the rule. Cut to make room, don't boost to compete."
+        }
+      ],
+      "video": "images/2026-12-25_23.mp4",
+      "media_id": "18509613412104265"
     }
   ],
   "lessons": [
@@ -1049,41 +1085,7 @@
     "2026-12-24": 5,
     "2026-12-25": 5
   },
-  "pending": {
-    "date": "2026-12-25",
-    "slot": "2026-12-25#0",
-    "theme": "EQ technique: stop boosting, start cutting. Beginners crank EQ knobs past 12 o'clock, which makes the mix louder, harsher and pushes meters into the red. Reset every EQ to 12, make room by cutting the other track's lows instead of boosting, and tame sharp hats with a small highs cut.",
-    "caption": "Every DJ has that one friend with all their EQ knobs turned right.\n\nBoosting feels like it adds energy, but it mostly adds volume and harshness, and it pushes your meters into the red. The cleaner move is to start flat at 12 and cut whatever's in the way.\n\nTry it next session: reset every channel to 12, then only turn knobs left.\n\nCut to make room. Never boost to compete.\n\n#djtips #djing #beginnerdj #ddjflx4 #djlife #mixingtips #eqmixing #djtutorial #learntodj #rekordbox #serato #cuepoint",
-    "hypothesis": "Builds on what works (70%): an audio pain-point hook ('mix sounds harsh'), concrete knob positions and a compact rule. It should hold around 100 reach and 2+ saves. New test (30%): an EQ-boosting theme framed as a recognizable beginner habit ('that one friend with every knob turned right'), checking whether calling out a habit people spot in their friends earns the account's first share.",
-    "format": "reel",
-    "scenes": [
-      {
-        "text": "Mix sounds harsh? Stop boosting your EQ",
-        "voice": "If your mix sounds harsh and loud, you're probably boosting your EQs. Cut instead."
-      },
-      {
-        "text": "Past 12 o'clock = louder, harsher, into the red",
-        "voice": "Every knob past twelve adds volume. Your meters jump and everything gets brittle."
-      },
-      {
-        "text": "Reset lows, mids, highs to 12",
-        "voice": "Start every channel flat. Lows, mids and highs, all at twelve."
-      },
-      {
-        "text": "Need more bass? Cut the other track",
-        "voice": "Want the new bassline to hit harder? Turn the old track's lows down, not the new one's up."
-      },
-      {
-        "text": "Hats too sharp? Highs to 10 o'clock",
-        "voice": "Hats stabbing your ears? Ease the highs back to about ten. Small cuts, not big moves."
-      },
-      {
-        "text": "Cut to make room. Never boost to compete.",
-        "voice": "So that's the rule. Cut to make room, don't boost to compete."
-      }
-    ],
-    "video": "images/2026-12-25_23.mp4"
-  },
+  "pending": null,
   "failed_posts": [
     {
       "date": "2026-12-23",
