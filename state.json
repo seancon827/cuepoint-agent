@@ -11,7 +11,8 @@
     "2026-12-21": 0.147052,
     "2026-12-22": 0.143076,
     "2026-12-23": 0.076848,
-    "2026-12-24": 0.156944
+    "2026-12-24": 0.156944,
+    "2026-12-25": 0.076976
   },
   "posts": [
     {
@@ -192,12 +193,12 @@
       "metrics": {
         "likes": 4,
         "comments": 0,
-        "reach": 114,
+        "reach": 115,
         "saved": 0,
         "shares": 0
       },
       "permalink": "https://www.instagram.com/reel/Dg5bGZHMrJK/",
-      "score": 9.7
+      "score": 9.75
     },
     {
       "date": "2026-12-15",
@@ -1011,27 +1012,27 @@
       "metrics": {
         "likes": 3,
         "comments": 0,
-        "reach": 53,
-        "saved": 2,
+        "reach": 171,
+        "saved": 3,
         "shares": 0
       },
       "permalink": "https://www.instagram.com/reel/DhVuEYpqpRZ/",
-      "score": 15.65
+      "score": 26.55
     }
   ],
   "lessons": [
-    "The account is 13 days old with 5 followers. Reach comes from non-followers, so the hook has to land with strangers in the first 2 seconds.",
-    "Reels are the only format that gets distribution, reaching 58-114 every time. Singles reached 0-1 on 4 tries and are retired. Carousels reached 1 on 4 different builds. When reels aren't available, use a carousel, expect about 1 reach and use it to test hooks and angles.",
+    "The account is 14 days old with 5 followers. Reach comes from non-followers, so the hook has to land with strangers in the first 2 seconds.",
+    "Reels are the only format that gets distribution, reaching 58-115 every time. Singles (0-1 reach on 4 tries) and carousels (1 reach on 4 different builds) are retired. If reels aren't available, a carousel is only useful for testing hooks.",
     "Saves decide the score when reach is around 100. Optimize for saves first.",
     "Fixes for how the mix sounds win: harmonic mixing 19.3, mistake recovery 17.95, vocal clash 16.35, gain staging 15.3 and tempo change 15.0. Every save-earning post fixed an audible problem.",
-    "Rescue tricks for in-the-moment problems have the best save rate (2 saves on 59 reach). Use panic-moment hooks that name what the listener hears.",
-    "Clash fixes earn saves, but not equally. Vocal and key clash got 2 saves each. Bass swap got 1 save on 72 reach. Hi-hat clash, beat jump and no-intro posts are still unscored. Re-check them when they come in.",
-    "Fixes for jarring transitions earn saves: the tempo change reel got 2 saves on 100 reach.",
+    "Hooks that name what the listener hears ('sounds sour', 'messy blend', 'sounds jarring', 'volume jumps') earn saves. Pair the sound with the cause in under 8 words.",
+    "Rescue tricks for in-the-moment problems have the best save rate (2 saves on 59 reach).",
+    "Clash fixes earn saves, but not equally. Vocal and key clash got 2 saves each. Bass swap got 1 save on 72 reach. Hi-hat clash, beat jump and no-intro reels are still unscored. Re-check them when they come in.",
     "Gig logistics checklists flopped (5.2 and 8.45, 0 saves). Deprioritize pre-gig lists.",
-    "Habit advice underperforms concrete technique. The practice routine had the top reach (114) but 0 saves.",
-    "The best structure is a pain-point hook, then 3-4 controller steps naming exact buttons and knobs, then a recap rule.",
+    "Habit advice underperforms concrete technique. The practice routine had the top reach (115) but 0 saves.",
+    "The best structure is a pain-point hook, then 3-4 controller steps naming exact knobs and positions, then a recap rule.",
     "End every post with a compact one-line rule. Every post that earned saves had one.",
-    "No shares or comments after 30+ posts. Shares (x6) are the biggest untapped lever. Test angles people would send to a specific friend, not just quotable rules."
+    "No shares or comments after 30+ posts. Shares (x6) are the biggest untapped lever. Test angles that call out a recognizable beginner habit, so viewers send them to a specific friend."
   ],
   "followers": {
     "2026-12-11": 0,
@@ -1045,9 +1046,44 @@
     "2026-12-21": 2,
     "2026-12-22": 2,
     "2026-12-23": 2,
-    "2026-12-24": 5
+    "2026-12-24": 5,
+    "2026-12-25": 5
   },
-  "pending": null,
+  "pending": {
+    "date": "2026-12-25",
+    "slot": "2026-12-25#0",
+    "theme": "EQ technique: stop boosting, start cutting. Beginners crank EQ knobs past 12 o'clock, which makes the mix louder, harsher and pushes meters into the red. Reset every EQ to 12, make room by cutting the other track's lows instead of boosting, and tame sharp hats with a small highs cut.",
+    "caption": "Every DJ has that one friend with all their EQ knobs turned right.\n\nBoosting feels like it adds energy, but it mostly adds volume and harshness, and it pushes your meters into the red. The cleaner move is to start flat at 12 and cut whatever's in the way.\n\nTry it next session: reset every channel to 12, then only turn knobs left.\n\nCut to make room. Never boost to compete.\n\n#djtips #djing #beginnerdj #ddjflx4 #djlife #mixingtips #eqmixing #djtutorial #learntodj #rekordbox #serato #cuepoint",
+    "hypothesis": "Builds on what works (70%): an audio pain-point hook ('mix sounds harsh'), concrete knob positions and a compact rule. It should hold around 100 reach and 2+ saves. New test (30%): an EQ-boosting theme framed as a recognizable beginner habit ('that one friend with every knob turned right'), checking whether calling out a habit people spot in their friends earns the account's first share.",
+    "format": "reel",
+    "scenes": [
+      {
+        "text": "Mix sounds harsh? Stop boosting your EQ",
+        "voice": "If your mix sounds harsh and loud, you're probably boosting your EQs. Cut instead."
+      },
+      {
+        "text": "Past 12 o'clock = louder, harsher, into the red",
+        "voice": "Every knob past twelve adds volume. Your meters jump and everything gets brittle."
+      },
+      {
+        "text": "Reset lows, mids, highs to 12",
+        "voice": "Start every channel flat. Lows, mids and highs, all at twelve."
+      },
+      {
+        "text": "Need more bass? Cut the other track",
+        "voice": "Want the new bassline to hit harder? Turn the old track's lows down, not the new one's up."
+      },
+      {
+        "text": "Hats too sharp? Highs to 10 o'clock",
+        "voice": "Hats stabbing your ears? Ease the highs back to about ten. Small cuts, not big moves."
+      },
+      {
+        "text": "Cut to make room. Never boost to compete.",
+        "voice": "So that's the rule. Cut to make room, don't boost to compete."
+      }
+    ],
+    "video": "images/2026-12-25_23.mp4"
+  },
   "failed_posts": [
     {
       "date": "2026-12-23",
