@@ -12,7 +12,7 @@
     "2026-12-22": 0.143076,
     "2026-12-23": 0.076848,
     "2026-12-24": 0.156944,
-    "2026-12-25": 0.076976
+    "2026-12-25": 0.15086
   },
   "posts": [
     {
@@ -1053,22 +1053,30 @@
         }
       ],
       "video": "images/2026-12-25_23.mp4",
-      "media_id": "18509613412104265"
+      "media_id": "18509613412104265",
+      "metrics": {
+        "likes": 0,
+        "comments": 0,
+        "reach": 85,
+        "saved": 0,
+        "shares": 0
+      },
+      "permalink": "https://www.instagram.com/reel/DhYV0RhpX71/",
+      "score": 4.25
     }
   ],
   "lessons": [
     "The account is 14 days old with 5 followers. Reach comes from non-followers, so the hook has to land with strangers in the first 2 seconds.",
-    "Reels are the only format that gets distribution, reaching 58-115 every time. Singles (0-1 reach on 4 tries) and carousels (1 reach on 4 different builds) are retired. If reels aren't available, a carousel is only useful for testing hooks.",
+    "Reels are the only format that gets distribution, reaching 58-115 every time. The output here only allows single or carousel, and all 9 of those posts reached 0-1, whatever the hook or slide count. Use carousels for content and hook tests, and don't expect reach.",
     "Saves decide the score when reach is around 100. Optimize for saves first.",
     "Fixes for how the mix sounds win: harmonic mixing 19.3, mistake recovery 17.95, vocal clash 16.35, gain staging 15.3 and tempo change 15.0. Every save-earning post fixed an audible problem.",
     "Hooks that name what the listener hears ('sounds sour', 'messy blend', 'sounds jarring', 'volume jumps') earn saves. Pair the sound with the cause in under 8 words.",
     "Rescue tricks for in-the-moment problems have the best save rate (2 saves on 59 reach).",
-    "Clash fixes earn saves, but not equally. Vocal and key clash got 2 saves each. Bass swap got 1 save on 72 reach. Hi-hat clash, beat jump and no-intro reels are still unscored. Re-check them when they come in.",
-    "Gig logistics checklists flopped (5.2 and 8.45, 0 saves). Deprioritize pre-gig lists.",
-    "Habit advice underperforms concrete technique. The practice routine had the top reach (115) but 0 saves.",
+    "Clash fixes earn saves, but not equally. Vocal and key clash got 2 saves each. Bass swap got 1 save on 72 reach. Hi-hat clash, beat jump, no-intro and EQ-cutting are still unscored. Re-check them when they come in.",
+    "Gig logistics checklists flopped (5.2 and 8.45, 0 saves). Habit advice also underperforms concrete technique: the practice routine had the top reach (115) but 0 saves.",
     "The best structure is a pain-point hook, then 3-4 controller steps naming exact knobs and positions, then a recap rule.",
     "End every post with a compact one-line rule. Every post that earned saves had one.",
-    "No shares or comments after 30+ posts. Shares (x6) are the biggest untapped lever. Test angles that call out a recognizable beginner habit, so viewers send them to a specific friend."
+    "No shares or comments after 30+ posts. Shares (x6) are the biggest untapped lever. Test angles that call out a recognizable beginner habit in a friendly 'we all did this' way, so viewers send them to a specific friend."
   ],
   "followers": {
     "2026-12-11": 0,
@@ -1085,7 +1093,48 @@
     "2026-12-24": 5,
     "2026-12-25": 5
   },
-  "pending": null,
+  "pending": {
+    "date": "2026-12-25",
+    "slot": "2026-12-25#1",
+    "theme": "Mixing technique: dead air and gaps between tracks. Beginners wait until the playing track's outro is almost over before starting the next one, so the mix drops to silence or a bare beat. Fix it by cueing the outro early, having the next track ready by the last drop, and starting the incoming track on the first beat of the outro phrase.",
+    "caption": "If your mix ever drops to silence between songs, you're starting the next track too late. Flag the outro, be ready by the last drop, and press play on the one. Save this for your next practice session, and send it to the friend whose transitions have a gap in the middle.\n\n#djtips #djing #beginnerdj #djlife #ddjflx4 #djmixing #rekordbox #seratodj #djpractice #learntodj",
+    "hypothesis": "Content test: a new audible-problem theme (gaps or dead air between tracks), framed as a recognizable beginner habit with a friendly 'we all did it' line. This checks whether calling out a habit people spot in their friends earns the account's first share, using the proven structure (sound + cause hook, 4 controller steps, one-line rule). Format note: carousels have reached 1 every time. Any reach above 1 means this hook or theme earned distribution, and any save or share on near-zero reach is a strong content signal.",
+    "format": "carousel",
+    "slides": [
+      {
+        "title": "Silence between tracks? You're mixing too late",
+        "body": "That awkward gap when one song ends and the next hasn't kicked in. We all did it. Here's the fix."
+      },
+      {
+        "title": "1. Mark where the outro starts",
+        "body": "Find the first beat of the last 32-beat phrase. Set a hot cue or memory cue there. That's your 'start mixing now' flag."
+      },
+      {
+        "title": "2. Be ready by the last drop",
+        "body": "Load and cue the next track during the current track's final drop. Beatmatch it in your headphones before the outro arrives."
+      },
+      {
+        "title": "3. Press play on the one",
+        "body": "When the playing track hits your outro cue, start the incoming track on the first beat. Lows cut to 9 o'clock, fader up slowly."
+      },
+      {
+        "title": "4. Swap and exit early",
+        "body": "On the next phrase, swap the lows. Pull the old track's fader down before its last beat, not after."
+      },
+      {
+        "title": "The rule",
+        "body": "Next track in before the last one's out."
+      }
+    ],
+    "images": [
+      "images/2026-12-25_24_1.jpg",
+      "images/2026-12-25_24_2.jpg",
+      "images/2026-12-25_24_3.jpg",
+      "images/2026-12-25_24_4.jpg",
+      "images/2026-12-25_24_5.jpg",
+      "images/2026-12-25_24_6.jpg"
+    ]
+  },
   "failed_posts": [
     {
       "date": "2026-12-23",
