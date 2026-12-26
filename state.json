@@ -1199,6 +1199,60 @@
       "permalink": "https://www.instagram.com/reel/DhaxHoCBCgf/",
       "score": 18.05,
       "scored_at": 1798318206.3116183
+    },
+    {
+      "date": "2026-12-26",
+      "slot": "2026-12-26#1",
+      "theme": "Mistake recovery / in-the-moment rescue: the panic loop. When the playing track is about to end and the next one isn't ready, hit a 4-beat loop on the outro drums to buy time, cue and beatmatch the next track in headphones, start it on the one, swap the bass, then filter and fade the loop out.",
+      "caption": "Track running out and the next one isn't cued? Don't freeze.\n\n1. Hit a 4-beat loop on the outro drums\n2. Cue and beatmatch the next track in your headphones\n3. Start it on the one, fader up\n4. Swap the bass on the phrase\n5. Filter the loop out and pull the fader\n\nThe loop buys you as long as you need. Loop first. Panic later.\n\n#djtips #beginnerdj #learntodj #djtutorial #ddjflx4 #djmixing #djtransitions",
+      "hypothesis": "Builds on what works (70%): an in-the-moment rescue trick, the account's most reliable save-earner, with the shortest hook formula from the best post (problem as a question plus a two-word command: 'Track ending? Loop it.'), exact controller steps and a one-line rule. Test (30%): the panic loop theme only ran as a single that got 1 reach, so this is its first real test, now as a 3D reel. I expect 100+ reach and 2+ saves. If it matches the no-intro reel (3 saves), rescue tricks with a short imperative hook are the core lane. Secondary test: whether the four-word rule 'Loop first. Panic later.' earns the first share.",
+      "format": "reel",
+      "scenes": [
+        {
+          "text": "Track ending? *Loop it.*",
+          "voice": "Track's about to end and the next one isn't ready? Loop it.",
+          "action": "loop",
+          "label": "4 BEAT LOOP"
+        },
+        {
+          "text": "Hit a *4-beat loop* on the outro drums",
+          "voice": "Hit the four-beat loop on the outro drums. Now the track can't run out.",
+          "action": "loop",
+          "label": "4 BEAT LOOP"
+        },
+        {
+          "text": "Cue the next track in *headphones*",
+          "voice": "Breathe. Cue the next track in your headphones and match the beat.",
+          "action": "headphone_cue",
+          "label": "HEADPHONE CUE"
+        },
+        {
+          "text": "Start it *on the one*",
+          "voice": "Start it on the one and bring the fader up.",
+          "action": "play_cue",
+          "label": "PLAY"
+        },
+        {
+          "text": "*Swap the bass* on the phrase",
+          "voice": "Swap the bass on the phrase.",
+          "action": "eq_low",
+          "label": "LOW EQ"
+        },
+        {
+          "text": "*Filter* the loop out. Sounds planned.",
+          "voice": "Then sweep the filter on the loop and pull its fader. Sounds planned.",
+          "action": "filter",
+          "label": "FILTER"
+        },
+        {
+          "text": "*Loop first.* Panic later.",
+          "voice": "Loop first. Panic later.",
+          "action": "overview",
+          "label": ""
+        }
+      ],
+      "video": "images/2026-12-26_26.mp4",
+      "media_id": "18197718229406017"
     }
   ],
   "lessons": [
@@ -1230,59 +1284,7 @@
     "2026-12-25": 5,
     "2026-12-26": 9
   },
-  "pending": {
-    "date": "2026-12-26",
-    "slot": "2026-12-26#1",
-    "theme": "Mistake recovery / in-the-moment rescue: the panic loop. When the playing track is about to end and the next one isn't ready, hit a 4-beat loop on the outro drums to buy time, cue and beatmatch the next track in headphones, start it on the one, swap the bass, then filter and fade the loop out.",
-    "caption": "Track running out and the next one isn't cued? Don't freeze.\n\n1. Hit a 4-beat loop on the outro drums\n2. Cue and beatmatch the next track in your headphones\n3. Start it on the one, fader up\n4. Swap the bass on the phrase\n5. Filter the loop out and pull the fader\n\nThe loop buys you as long as you need. Loop first. Panic later.\n\n#djtips #beginnerdj #learntodj #djtutorial #ddjflx4 #djmixing #djtransitions",
-    "hypothesis": "Builds on what works (70%): an in-the-moment rescue trick, the account's most reliable save-earner, with the shortest hook formula from the best post (problem as a question plus a two-word command: 'Track ending? Loop it.'), exact controller steps and a one-line rule. Test (30%): the panic loop theme only ran as a single that got 1 reach, so this is its first real test, now as a 3D reel. I expect 100+ reach and 2+ saves. If it matches the no-intro reel (3 saves), rescue tricks with a short imperative hook are the core lane. Secondary test: whether the four-word rule 'Loop first. Panic later.' earns the first share.",
-    "format": "reel",
-    "scenes": [
-      {
-        "text": "Track ending? *Loop it.*",
-        "voice": "Track's about to end and the next one isn't ready? Loop it.",
-        "action": "loop",
-        "label": "4 BEAT LOOP"
-      },
-      {
-        "text": "Hit a *4-beat loop* on the outro drums",
-        "voice": "Hit the four-beat loop on the outro drums. Now the track can't run out.",
-        "action": "loop",
-        "label": "4 BEAT LOOP"
-      },
-      {
-        "text": "Cue the next track in *headphones*",
-        "voice": "Breathe. Cue the next track in your headphones and match the beat.",
-        "action": "headphone_cue",
-        "label": "HEADPHONE CUE"
-      },
-      {
-        "text": "Start it *on the one*",
-        "voice": "Start it on the one and bring the fader up.",
-        "action": "play_cue",
-        "label": "PLAY"
-      },
-      {
-        "text": "*Swap the bass* on the phrase",
-        "voice": "Swap the bass on the phrase.",
-        "action": "eq_low",
-        "label": "LOW EQ"
-      },
-      {
-        "text": "*Filter* the loop out. Sounds planned.",
-        "voice": "Then sweep the filter on the loop and pull its fader. Sounds planned.",
-        "action": "filter",
-        "label": "FILTER"
-      },
-      {
-        "text": "*Loop first.* Panic later.",
-        "voice": "Loop first. Panic later.",
-        "action": "overview",
-        "label": ""
-      }
-    ],
-    "video": "images/2026-12-26_26.mp4"
-  },
+  "pending": null,
   "failed_posts": [
     {
       "date": "2026-12-23",
