@@ -12,7 +12,8 @@
     "2026-12-22": 0.143076,
     "2026-12-23": 0.076848,
     "2026-12-24": 0.156944,
-    "2026-12-25": 0.15086
+    "2026-12-25": 0.15086,
+    "2026-12-26": 0.194312
   },
   "posts": [
     {
@@ -1129,21 +1130,31 @@
         }
       ],
       "video": "images/2026-12-26_24.mp4",
-      "media_id": "18175371136480581"
+      "media_id": "18175371136480581",
+      "metrics": {
+        "likes": 16,
+        "comments": 0,
+        "reach": 1357,
+        "saved": 20,
+        "shares": 1
+      },
+      "permalink": "https://www.instagram.com/reel/DhZZxZrhW8H/",
+      "score": 189.85,
+      "scored_at": 1798301885.8325555
     }
   ],
   "lessons": [
-    "The account is 14 days old with 5 followers. Reach comes from non-followers, so the hook has to land with strangers in the first 2 seconds.",
-    "Reels are the only format that gets distribution, reaching 58-115 every time. The output here only allows single or carousel, and all 9 of those posts reached 0-1, whatever the hook or slide count. Use carousels for content and hook tests, and don't expect reach.",
-    "Saves decide the score when reach is around 100. Optimize for saves first.",
-    "Fixes for how the mix sounds win: harmonic mixing 19.3, mistake recovery 17.95, vocal clash 16.35, gain staging 15.3 and tempo change 15.0. Every save-earning post fixed an audible problem.",
+    "The account is 15 days old with 7 followers. Reach comes from non-followers, so the hook has to land with strangers in the first 2 seconds.",
+    "Every post is now a Reel with 3D controller animation. Reels reached 59-171 as plain text on black; singles and carousels reached 0-1 and are history. The first 3D reels (EQ cutting 12-25, three beginner habits 12-26) are unscored, so check whether the visuals lift reach or saves.",
+    "Saves decide the score when reach is 100-170. Optimize for saves first.",
+    "Fixes for how the mix sounds win: no-intro 26.55, harmonic mixing 19.3, mistake recovery 17.95, vocal clash 16.35, gain staging 15.3, tempo change 15.0. Every save-earning post fixed an audible problem.",
+    "The best post (no-intro, 3 saves, 171 reach) had the shortest hook: the problem as a question plus a two-word command ('Track has no intro? Make one.'). Keep hooks that short and imperative.",
     "Hooks that name what the listener hears ('sounds sour', 'messy blend', 'sounds jarring', 'volume jumps') earn saves. Pair the sound with the cause in under 8 words.",
-    "Rescue tricks for in-the-moment problems have the best save rate (2 saves on 59 reach).",
-    "Clash fixes earn saves, but not equally. Vocal and key clash got 2 saves each. Bass swap got 1 save on 72 reach. Hi-hat clash, beat jump, no-intro and EQ-cutting are still unscored. Re-check them when they come in.",
-    "Gig logistics checklists flopped (5.2 and 8.45, 0 saves). Habit advice also underperforms concrete technique: the practice routine had the top reach (115) but 0 saves.",
-    "The best structure is a pain-point hook, then 3-4 controller steps naming exact knobs and positions, then a recap rule.",
-    "End every post with a compact one-line rule. Every post that earned saves had one.",
-    "No shares or comments after 30+ posts. Shares (x6) are the biggest untapped lever. Test angles that call out a recognizable beginner habit in a friendly 'we all did this' way, so viewers send them to a specific friend."
+    "Rescue tricks for in-the-moment problems earn saves reliably (mix falling apart: 2 saves on 59 reach; no-intro: 3 on 171). A fix plus a fallback worked well.",
+    "Themes that only ran as singles or carousels (beatmatch drift, panic loop, mid-blend volume bump, headphone cueing, filter fade) never got reach, so they are untested. They are fair to re-run as reels once they are out of the last 10.",
+    "Gig logistics checklists flopped (5.2 and 8.45, 0 saves). Habit advice also underperforms concrete technique: the practice routine got 115 reach but 0 saves.",
+    "The best structure is a pain-point hook, then 3-4 controller steps naming exact knobs and positions, then a compact one-line rule. Every post that earned saves ended on a rule.",
+    "Still no shares or comments on any post. Quotable either/or rules have not earned a share yet. Keep testing shareable angles, but don't trade away saves for them."
   ],
   "followers": {
     "2026-12-11": 0,
@@ -1159,9 +1170,55 @@
     "2026-12-23": 2,
     "2026-12-24": 5,
     "2026-12-25": 5,
-    "2026-12-26": 5
+    "2026-12-26": 7
   },
-  "pending": null,
+  "pending": {
+    "date": "2026-12-26",
+    "slot": "2026-12-26#0",
+    "theme": "Beatmatching fix: a galloping double kick means the two tracks are drifting apart. Correct the incoming track by nudging the jog edge until the kicks sound like one, then move the tempo slider slightly so they stay locked.",
+    "caption": "That galloping double kick means your tracks are drifting. Nudge the jog edge on the incoming track until the kicks sound like one, then move the tempo slider a hair so it stays locked. Nudge for now, tempo for good.\n\n#djtips #beatmatching #beginnerdj #djlessons #learntodj #ddjflx4 #djtechnique",
+    "hypothesis": "Builds on what works (70%): an audio pain-point hook ('kicks galloping'), an in-the-moment fix with exact controls (jog edge, tempo slider) and a short two-part rule. The theme only ran as a single that reached 1, so it has never been tested with distribution. New test (30%): whether the 3D beatgrid animation, which shows the kicks drifting and then locking, makes a 'hear it, see it' fix more saveable than the plain-text reels. I expect 100+ reach and 2+ saves. Secondary test: whether 'Nudge for now. Tempo for good.' earns the account's first share.",
+    "format": "reel",
+    "scenes": [
+      {
+        "text": "Kicks *galloping*? Your beatmatch is drifting",
+        "voice": "Hear that galloping double kick? Your tracks are drifting apart. Here's the fix.",
+        "action": "beatgrid",
+        "label": "KICKS DRIFTING"
+      },
+      {
+        "text": "Fix the *incoming* track only",
+        "voice": "Fix the incoming track, not the one the room's already hearing.",
+        "action": "headphone_cue",
+        "label": "HEADPHONE CUE"
+      },
+      {
+        "text": "*Nudge* the jog edge forward",
+        "voice": "Nudge the jog edge forward. Gallop tightens, keep going. Gets worse, nudge back.",
+        "action": "jog",
+        "label": "JOG EDGE"
+      },
+      {
+        "text": "Stop when two kicks sound like *one*",
+        "voice": "Stop when the two kicks sound like one.",
+        "action": "beatgrid",
+        "label": "LOCKED"
+      },
+      {
+        "text": "Kept pushing forward? Go a hair *faster*",
+        "voice": "Now fix the cause. If you kept pushing it forward, that track's too slow. Move the tempo slider a hair faster.",
+        "action": "tempo",
+        "label": "TEMPO SLIDER"
+      },
+      {
+        "text": "*Nudge* for now. *Tempo* for good.",
+        "voice": "Nudge fixes it now. Tempo fixes it for good.",
+        "action": "overview",
+        "label": ""
+      }
+    ],
+    "video": "images/2026-12-26_25.mp4"
+  },
   "failed_posts": [
     {
       "date": "2026-12-23",
