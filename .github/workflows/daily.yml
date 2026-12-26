@@ -2,11 +2,11 @@ name: instagram-agent
 
 on:
   schedule:
-    - cron: "13 * * * *"   # check every hour; the agent only posts at 8am, 12pm and 6pm Denver time
+    - cron: "13 * * * *"   # check every hour; Reels go out at 8am, 12pm and 6pm Denver time, a carousel at 3pm every other day
   workflow_dispatch:         # run by hand from the Actions tab
   push:                      # run right away when the agent's code changes
     branches: [main]
-    paths: [agent.py, reel.py, config.json, queue.json, .github/workflows/daily.yml]
+    paths: [agent.py, reel.py, carousel.py, config.json, queue.json, .github/workflows/daily.yml]
 
 permissions:
   contents: write

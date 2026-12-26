@@ -15,7 +15,6 @@
   "daily_budget_usd": 2.0,
   "monthly_budget_usd": 62.0,
   "max_output_tokens": 16000,
-  "max_slides": 7,
   "reward_weights": {
     "likes": 1,
     "comments": 3,
@@ -42,5 +41,12 @@
     "08:00",
     "12:00",
     "18:00"
-  ]
+  ],
+  "carousels": {
+    "enabled": true,
+    "time_local": "15:00",
+    "until_local": "21:00",
+    "every_days": 2,
+    "max_slides": 8
+  }
 }

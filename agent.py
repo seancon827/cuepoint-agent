@@ -25,6 +25,7 @@ import wave
 import requests
 from PIL import Image, ImageDraw, ImageFont
 
+import carousel
 import reel
 
 ROOT = pathlib.Path(__file__).parent
@@ -211,14 +212,60 @@ def reel_schema():
             "properties": {"lessons": {"type": "array", "items": {"type": "string"}}, "post": post}}
 
 
-IMAGE_FORMAT = """THE FORMAT: text-on-image graphics, either "single" (1 slide) or "carousel" (2-{n} slides).
-Slide titles: max ~8 words. Slide body: max ~30 words. The first slide's title is the hook.
+CAROUSEL_CONCEPTS = [
+    "Copy these settings: the exact knob and fader positions for one move, slide by slide",
+    "Spot the mistake: the cover asks what's wrong, the next slides circle it, then show the fix",
+    "One transition, slide by slide: each slide is one move in a real blend and when to do it (bar 1, bar 9...)",
+    "Myth vs truth: a common beginner belief and what actually works (compare slides)",
+    "The 60-second fix: one common problem (muddy, clipping, drifting, a key clash) and how to fix it fast",
+    "Before your first gig: a short checklist people will want to save",
+    "Controller anatomy: one section beginners ignore and what each part is for",
+]
+
+
+def carousel_format():
+    visuals = "\n".join(f"    {k}: {v}" for k, v in carousel.VISUALS.items())
+    concepts = "\n".join(f"  - {c}" for c in CAROUSEL_CONCEPTS)
+    n = CONFIG.get("carousels", {}).get("max_slides", 8)
+    return f"""THE FORMAT: a carousel of 5-{n} swipeable 4:5 slides drawn over 3D renders of the Cue Point controller.
+Carousels get SAVED and SENT, so make it something a DJ would keep: concrete settings, counts and moves, not
+general advice. Pick one concept you haven't used lately (or a better one of your own):
+{concepts}
+Slide kinds:
+  cover    slide 1, the hook. "title" max ~8 words; wrap the payoff word in *asterisks* to make it yellow.
+           "label" = a 1-3 word tag shown above it, like "COPY THIS" or "60-SECOND FIX". "body" = optional
+           one-line promise.
+  step     one move per slide (numbered for you). "title" max ~7 words with one *highlight*. "body" max ~28
+           words with the exact how: which control, how far, on which bar. "label" names the circled control
+           in 1-3 words, like "LOW EQ" ("" on a diagram).
+  compare  "title" max ~6 words. "wrong" and "right" max ~12 words each: what people do vs what to do instead.
+  rule     the LAST slide: "title" = the one-line rule, max ~10 words, no asterisks. "body" optional, one line.
+Every slide picks a "visual": a 3D shot (its control gets circled in yellow) or a 2D diagram:
+{visuals}
+Match the visual to what the slide is about and vary it from slide to slide. Fill unused fields with "".
 Return ONLY a JSON object, no other text:
 {{"lessons": ["..."],
-  "post": {{"theme": "...", "format": "single" or "carousel",
-           "slides": [{{"title": "...", "body": "..."}}],
-           "caption": "...", "hashtags": ["#..."],
-           "hypothesis": "what this post tests"}}}}"""
+  "post": {{"theme": "...", "concept": "...",
+           "slides": [{{"kind": "...", "title": "...", "body": "...", "visual": "...", "label": "...",
+                       "wrong": "...", "right": "..."}}],
+           "caption": "...", "hashtags": ["#..."], "hypothesis": "what this post tests"}}}}"""
+
+
+def carousel_schema():
+    text = {"type": "string"}
+    slide = {"type": "object", "additionalProperties": False,
+             "required": ["kind", "title", "body", "visual", "label", "wrong", "right"],
+             "properties": {"kind": {"type": "string", "enum": list(carousel.KINDS)},
+                            "title": text, "body": text,
+                            "visual": {"type": "string", "enum": list(carousel.VISUALS)},
+                            "label": text, "wrong": text, "right": text}}
+    post = {"type": "object", "additionalProperties": False,
+            "required": ["theme", "concept", "slides", "caption", "hashtags", "hypothesis"],
+            "properties": {"theme": text, "concept": text, "slides": {"type": "array", "items": slide},
+                           "caption": text, "hashtags": {"type": "array", "items": text},
+                           "hypothesis": text}}
+    return {"type": "object", "additionalProperties": False, "required": ["lessons", "post"],
+            "properties": {"lessons": {"type": "array", "items": text}, "post": post}}
 
 
 def call_claude(system, user, schema):
@@ -260,7 +307,7 @@ def usage_cost(resp):
     return cost_of(resp.usage.input_tokens, resp.usage.output_tokens)
 
 
-def think(s, want_reel=False):
+def think(s, kind="reel"):
     a = CONFIG["account"]
     system = f"""You are an autonomous agent that fully runs one Instagram account and is trying to grow it.
 Your reward is engagement on your posts: score = {json.dumps(CONFIG['reward_weights'])} (metric x weight, summed).
@@ -278,17 +325,23 @@ HOW YOU WORK
 - About 70% of the time, build on what's working. About 30% of the time, test something new. Say what you're testing.
 - Never invent fake stats, quotes or claims. No engagement bait like "comment YES".
 
-{reel_format() if want_reel else IMAGE_FORMAT.format(n=CONFIG['max_slides'])}"""
+{reel_format() if kind == "reel" else carousel_format()}"""
 
     user = f"Today is {today()}.\n\nYOUR CURRENT LESSONS:\n" + \
            ("\n".join(f"- {l}" for l in s["lessons"]) or "(none yet)") + \
            f"\n\n{scoreboard(s)}\n\n"
-    if want_reel and CONFIG.get("reels", {}).get("every_slot"):
-        user += ("Note: every post is now a Reel with 3D controller animation, so lessons about the old "
-                 "image format are history. Reels before this change were plain text on black.\n\n")
+    if kind == "reel":
+        user += ("Note: every Reel now has 3D controller animation, so lessons about the old plain formats "
+                 "are history. Reels before 2026-12-25 were plain text on black.\n\n")
+    else:
+        recent = [p["concept"] for p in s["posts"] if p.get("concept")][-5:]
+        user += ("Note: this slot is a CAROUSEL in the new 3D design. Reels still go out three times a day "
+                 "separately. The old carousels and single images were plain white text on black and reached "
+                 "about 1 account each, so judge this format fresh rather than by those.\n"
+                 f"Recent carousel concepts (pick a different one): {'; '.join(recent) or 'none yet'}\n\n")
     user += "Update your lessons, then design today's post."
 
-    schema = reel_schema() if want_reel else None
+    schema = reel_schema() if kind == "reel" else carousel_schema()
     for attempt in (1, 2):
         # Hard spending limit: refuse to make a call that could push past today's budget.
         worst_case = cost_of((len(system) + len(user)) / 3, CONFIG["max_output_tokens"])
@@ -458,6 +511,20 @@ def clean_scenes(scenes):
     return [sc for sc in out if sc["voice"].strip()]
 
 
+def make_carousel(slides, stem):
+    """The 3D carousel; if that fails for any reason, plain text slides so the post still goes out."""
+    if carousel.stills_ready():
+        try:
+            return [p.relative_to(ROOT).as_posix() for p in carousel.render(slides, stem, IMG_DIR)]
+        except Exception as e:
+            print(f"3D carousel failed, falling back to plain slides: {e}")
+    plain = []
+    for x in slides:
+        body = x["body"] or (f"Instead of: {x['wrong']}  Do this: {x['right']}" if x["right"] else "")
+        plain.append({"title": x["title"].replace("*", ""), "body": body})
+    return render(plain, stem)
+
+
 def make_reel(scenes, stem):
     """The 3D + animated reel; if that fails for any reason, the plain text reel so the post still goes out."""
     if reel.clips_ready():
@@ -494,6 +561,42 @@ def current_slot():
     return f"{now.date().isoformat()}#{passed[-1]}" if passed else None
 
 
+def slot_free(s, slot):
+    return not any(x.get("slot") == slot for x in s["posts"]) and slot not in s.get("skipped_slots", [])
+
+
+def carousel_slot(s):
+    """'2026-12-26#carousel' once the carousel time has passed on a carousel day (every N days), else None.
+    Carousels are extra posts: the Reel slots stay as they are."""
+    c = CONFIG.get("carousels", {})
+    if not c.get("enabled"):
+        return None
+    now = local_now()
+    start = datetime.time.fromisoformat(c.get("time_local", "15:00"))
+    until = datetime.time.fromisoformat(c.get("until_local", "21:00"))   # too late tonight? wait for its next day
+    if not start <= now.time() < until:
+        return None
+    slot = f"{now.date().isoformat()}#carousel"
+    if not slot_free(s, slot):
+        return None
+    days = [str(p.get("slot") or p.get("date") or "")[:10] for p in s["posts"] if p.get("format") == "carousel"]
+    last = max((d for d in days if len(d) == 10), default=None)
+    if last and (now.date() - datetime.date.fromisoformat(last)).days < c.get("every_days", 2):
+        return None
+    return slot
+
+
+def next_slot(s):
+    """(slot, kind) of the post that's due now, or (None, None). Reel times first, then the carousel."""
+    slot = current_slot()
+    if slot and slot_free(s, slot):
+        return slot, ("reel" if reel_due(s) else "carousel")
+    slot = carousel_slot(s)
+    if slot:
+        return slot, "carousel"
+    return None, None
+
+
 def due():
     """Exit 10 if this run should post (a posting time passed with no post yet, or a retry is due)."""
     s = load_state()
@@ -507,9 +610,9 @@ def due():
     if load_queue():
         print("A queued post is waiting.")
         sys.exit(10)
-    slot = current_slot()
-    if slot and not any(x.get("slot") == slot for x in s["posts"]) and slot not in s.get("skipped_slots", []):
-        print(f"Post due for slot {slot}.")
+    slot, kind = next_slot(s)
+    if slot:
+        print(f"A {kind} is due for slot {slot}.")
         sys.exit(10)
     print("Nothing due right now.")
 
@@ -543,44 +646,50 @@ def plan():
         else:
             QUEUE_PATH.unlink()
         print(f"Using a queued post: {post.get('theme')}")
-        data, want_reel = {"lessons": s["lessons"], "post": post}, True
+        data, kind = {"lessons": s["lessons"], "post": post}, ("carousel" if post.get("slides") else "reel")
+        slot = current_slot()
+        if not slot or not slot_free(s, slot):   # a queued post outside the schedule
+            slot = f"{local_now().date().isoformat()}#extra{len(s['posts'])}"
     elif not alive(s):
         save_state(s)
         return
     else:
         update_scores(s)
-        want_reel = reel_due(s)
-        data = think(s, want_reel)
-    if data is None:
+        slot, kind = next_slot(s)
+        if not slot:
+            print("Nothing due right now.")
+            save_state(s)
+            return
+        data = think(s, kind)
+
+    def skip(why):
         # Don't come back every hour for the same slot (each try can cost money); wait for the next one.
-        slot = current_slot()
-        if slot:
-            s["skipped_slots"] = (s.get("skipped_slots", []) + [slot])[-30:]
+        print(why)
+        s["skipped_slots"] = (s.get("skipped_slots", []) + [slot])[-30:]
         save_state(s)
-        return
+
+    if data is None:
+        return skip(f"No post for slot {slot}.")
     s["lessons"] = data.get("lessons", s["lessons"])[:12]
     post = data["post"]
     tags = post.get("hashtags", [])
     caption = post.get("caption", "") + ("\n\n" + " ".join(tags) if tags else "")
     stem = f"{today()}_{len(s['posts'])}"
-    slot = current_slot()
-    if not slot or any(x.get("slot") == slot for x in s["posts"]):   # a queued post outside the schedule
-        slot = f"{local_now().date().isoformat()}#extra{len(s['posts'])}"
     pending = {"date": today(), "slot": slot, "theme": post.get("theme"), "caption": caption[:2200],
                "hypothesis": post.get("hypothesis")}
-    scenes = clean_scenes(post.get("scenes") or [])
-    if want_reel and not post.get("slides") and len(scenes) < 2:
-        print("The answer had no usable scenes; skipping this slot.")
-        s["skipped_slots"] = (s.get("skipped_slots", []) + [current_slot()])[-30:]
-        save_state(s)
-        return
-    if want_reel and scenes:
+    if kind == "reel":
+        scenes = clean_scenes(post.get("scenes") or [])
+        if len(scenes) < 2:
+            return skip("The answer had no usable scenes; skipping this slot.")
         pending.update(format="reel", scenes=scenes, video=make_reel(scenes, stem))
         what = f"reel, {len(scenes)} scenes: " + ", ".join(sc["action"] for sc in scenes)
     else:
-        slides = post["slides"][: CONFIG["max_slides"]]
-        pending.update(format=post.get("format"), slides=slides, images=render(slides, stem))
-        what = f"{len(slides)} slide(s)"
+        slides = carousel.clean(post.get("slides") or [], CONFIG.get("carousels", {}).get("max_slides", 8))
+        if len(slides) < 3:
+            return skip("The answer had too few usable slides; skipping this slot.")
+        pending.update(format="carousel", concept=post.get("concept"), slides=slides,
+                       images=make_carousel(slides, stem))
+        what = f"carousel, {len(slides)} slides: " + ", ".join(f"{x['kind']}/{x['visual']}" for x in slides)
     s["pending"] = pending
     save_state(s)
     print(f"Planned: {post.get('theme')} ({what}). Testing: {post.get('hypothesis')}")
@@ -609,12 +718,13 @@ def publish():
     if len(urls) == 1:
         container = graph_post(f"{IG_USER_ID}/media", image_url=urls[0], caption=p["caption"])["id"]
     else:
+        # Instagram caps API calls per hour, so check on each item slowly instead of every few seconds.
         kids = [graph_post(f"{IG_USER_ID}/media", image_url=u, is_carousel_item="true")["id"] for u in urls]
         for k in kids:
-            wait_until_ready(k)
+            wait_until_ready(k, tries=12, every=10)
         container = graph_post(f"{IG_USER_ID}/media", media_type="CAROUSEL",
                                children=",".join(kids), caption=p["caption"])["id"]
-    wait_until_ready(container)
+    wait_until_ready(container, tries=12, every=10)
     p["media_id"] = graph_post(f"{IG_USER_ID}/media_publish", creation_id=container)["id"]
     s["posts"].append(p)
     s["pending"] = None

@@ -38,6 +38,10 @@ ONLY = set(ONLY.split(",")) if ONLY else None
 SINGLE_FRAME = arg("--frames")          # render only this frame (for framing checks)
 SCALE = float(arg("--scale", "1"))      # resolution scale for quick tests
 SAMPLES = int(arg("--samples", "32"))
+STILLS = "--stills" in argv             # carousel stills: two frames per clip + where the focus controls are
+WIDTH = int(arg("--width", "1080"))
+HEIGHT = int(arg("--height", "1920"))
+LENS_MUL = float(arg("--lens-mul", "1"))  # >1 zooms in (stills are less tall than the 9:16 clips)
 
 # ---------------------------------------------------------------- helpers
 
@@ -730,8 +734,8 @@ def setup_render():
             break
         except TypeError:
             continue
-    s.render.resolution_x = int(1080 * SCALE)
-    s.render.resolution_y = int(1920 * SCALE)
+    s.render.resolution_x = int(WIDTH * SCALE)
+    s.render.resolution_y = int(HEIGHT * SCALE)
     s.render.resolution_percentage = 100
     s.render.fps = FPS
     s.frame_start, s.frame_end = 1, N
@@ -757,12 +761,89 @@ def setup_render():
         pass
 
 
+# ---------------------------------------------------------------- carousel stills
+
+# Two frames per clip: "a" near the start (one camera angle, the starting state) and "b" on the action.
+STILL_FRAMES = {
+    "overview": (12, 150), "eq_low": (20, 112), "eq_high": (20, 165), "eq_mid": (20, 110),
+    "trim": (20, 98), "filter": (20, 160), "channel_fader": (20, 125), "crossfader": (20, 130),
+    "hot_cue": (20, 128), "loop": (20, 70), "jog": (20, 60), "tempo": (20, 160),
+    "fx_echo": (20, 80), "play_cue": (40, 100), "headphone_cue": (20, 70),
+}
+
+
+def focus_parts(c):
+    """For each clip, the controls a callout ring should circle: (objects, extra radius in metres)."""
+    A, B = c.decks["A"], c.decks["B"]
+    return {
+        "overview": [],
+        "eq_low": [([c.ch[1]["low"]["pivot"]], 0.017), ([c.ch[2]["low"]["pivot"]], 0.017)],
+        "eq_high": [([c.ch[1]["high"]["pivot"]], 0.017), ([c.ch[2]["high"]["pivot"]], 0.017)],
+        "eq_mid": [([c.ch[1]["mid"]["pivot"]], 0.017)],
+        "trim": [([c.ch[1]["trim"]["pivot"]], 0.017)],
+        "filter": [([c.ch[1]["filter"]["pivot"]], 0.019)],
+        "channel_fader": [([c.ch[1]["fader"]["obj"]], 0.016), ([c.ch[2]["fader"]["obj"]], 0.016)],
+        "crossfader": [([c.xf["obj"]], 0.018)],
+        "hot_cue": [([p["obj"] for p in B["pads"][:4]], 0.011)],
+        "loop": [([A["pads"][4]["obj"]], 0.015)],
+        "jog": [([A["platter"]], 0.075)],
+        "tempo": [([B["tempo"]["obj"]], 0.016)],
+        "fx_echo": [([A["fx"][1]["obj"]], 0.014)],
+        "play_cue": [([B["cue"]["obj"]], 0.015), ([B["play"]["obj"]], 0.015)],
+        "headphone_cue": [([c.ch[2]["hp"]["obj"]], 0.014)],
+    }
+
+
+def project_focus(cam, parts):
+    """World-space controls -> groups of [x_px, y_px, radius_px] in the rendered still.
+    A group of one gets a ring; a bigger group (a row of pads) gets one pill around all of it."""
+    from bpy_extras.object_utils import world_to_camera_view
+    from mathutils import Vector
+    s = bpy.context.scene
+    w, h = s.render.resolution_x, s.render.resolution_y
+
+    def to_px(v):
+        p = world_to_camera_view(s, cam, v)
+        return p.x * w, (1 - p.y) * h
+
+    out = []
+    for objs, extra in parts:
+        group = []
+        for o in objs:
+            centre = o.matrix_world.translation.copy()
+            cx, cy = to_px(centre)
+            ex, ey = to_px(centre + Vector((extra, 0, 0)))
+            group.append([round(cx, 1), round(cy, 1), round(math.hypot(ex - cx, ey - cy), 1)])
+        out.append(group)
+    return out
+
+
 def main():
     clear_scene()
     setup_render()
     c = build_controller()
     build_world_and_lights()
     cam, tgt = build_camera()
+    if STILLS:
+        import json
+        points, parts = {}, focus_parts(c)
+        for name, fn in CLIPS.items():
+            if ONLY and name not in ONLY:
+                continue
+            reset()
+            fn(c, cam, tgt)
+            cam.data.lens *= LENS_MUL
+            s = bpy.context.scene
+            for tag, frame in zip("ab", STILL_FRAMES[name]):
+                s.frame_set(frame)
+                bpy.context.view_layer.update()
+                s.render.filepath = f"{OUT}/{name}_{tag}.png"
+                bpy.ops.render.render(write_still=True)
+                points[f"{name}_{tag}"] = {"focus": project_focus(cam, parts[name])}
+            print(f"STILLS DONE: {name}", flush=True)
+        with open(f"{OUT}/points.json", "w") as fh:
+            json.dump(points, fh, indent=1)
+        return
     for name, fn in CLIPS.items():
         if ONLY and name not in ONLY:
             continue

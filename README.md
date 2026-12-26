@@ -1,6 +1,6 @@
 # Autonomous Instagram agent: setup
 
-Runs free on GitHub Actions (checks hourly, posts at the times in `config.json`). It thinks, makes a post,
+Runs free on GitHub Actions (checks hourly; Reels at the times in `config.json`, plus a carousel every other day). It thinks, makes a post,
 publishes it, then scores its old posts by engagement and learns from them.
 
 ## How the Reels are made
@@ -14,6 +14,18 @@ publishes it, then scores its old posts by engagement and learns from them.
   (pop-in headline, control label, captions, swipe transitions, 2D diagrams for phrasing, beatmatching,
   keys and levels), then mixes the Piper voice over an original 124 BPM loop (`assets/audio/bed_124.wav`).
   If anything in it fails, the agent falls back to the plain text reel so the post still goes out.
+
+## How the carousels are made
+- **When:** Reels go out at every time in `post_times_local`. On top of those, a carousel goes out at
+  `carousels.time_local` (3pm Denver) every `carousels.every_days` days. If it's past `until_local`, it waits
+  for its next day instead of posting late at night.
+- **Brain:** Fable picks a concept (copy-these-settings, spot-the-mistake, one transition slide by slide,
+  myth vs truth...) and writes 5-8 slides: a cover, numbered steps, an "instead of / do this" compare, and the rule.
+- **3D:** the same Blender scene renders two 4:5 stills per technique, plus where each control sits in the frame
+  (`assets/stills/points.json`), so `carousel.py` can circle the exact knob a slide talks about:
+  `blender -b -P blender/build_clips.py -- --stills --out build/stills --width 1080 --height 1350 --samples 64 --lens-mul 1.1`
+  then `sh blender/encode_stills.sh build/stills`.
+- If the 3D slides fail for any reason, the agent posts plain text slides instead.
 
 ## 1. Instagram (uses Instagram Login, no Facebook Page)
 1. Instagram account @cuepoint.daily is a Creator account.
