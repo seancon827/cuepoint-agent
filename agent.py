@@ -25,9 +25,12 @@ import wave
 import requests
 from PIL import Image, ImageDraw, ImageFont
 
+import reel
+
 ROOT = pathlib.Path(__file__).parent
 CONFIG = json.loads((ROOT / "config.json").read_text(encoding="utf-8"))
 STATE_PATH = ROOT / "state.json"
+QUEUE_PATH = ROOT / "queue.json"
 IMG_DIR = ROOT / "images"
 # Instagram API with Facebook Login (Page: Cue Point DJ Tips)
 GRAPH = f"https://graph.facebook.com/{CONFIG.get('graph_api_version', 'v21.0')}"
@@ -117,10 +120,14 @@ def update_scores(s):
     except Exception as e:
         print("Couldn't read followers:", e)
 
-    cutoff = datetime.date.today() - datetime.timedelta(days=14)
+    # Instagram limits how many API calls the app can make per hour, so re-check each post at most
+    # once every 20 hours, and stop once it's 10 days old (by then its numbers are final).
+    cutoff = datetime.date.today() - datetime.timedelta(days=10)
     for p in s["posts"]:
         if not p.get("media_id") or datetime.date.fromisoformat(p["date"]) < cutoff:
-            continue  # older posts are final, stop re-checking
+            continue
+        if time.time() - p.get("scored_at", 0) < 20 * 3600:
+            continue
         try:
             m = graph_get(p["media_id"], fields="like_count,comments_count,permalink")
             metrics = {"likes": m.get("like_count", 0), "comments": m.get("comments_count", 0)}
@@ -133,6 +140,7 @@ def update_scores(s):
             p["metrics"] = metrics
             p["permalink"] = m.get("permalink")
             p["score"] = reward(metrics)
+            p["scored_at"] = time.time()
         except Exception as e:
             print(f"Couldn't score {p['media_id']}: {e}")
 
@@ -168,22 +176,91 @@ def scoreboard(s):
     return "\n\n".join(parts)
 
 
-REEL_FORMAT = """TODAY'S POST MUST BE A REEL: a short animated instruction video with a voiceover.
-- 4-7 scenes. Each scene: "text" = big on-screen words (max ~10 words), "voice" = what the narrator says
-  over it (1-2 natural, spoken sentences, max ~25 words). Total voiceover ~60-80 words (20-30 seconds).
-- Scene 1 is the hook: say the payoff in the first 2 seconds. Last scene: a quick recap or one clear next step.
-- Write the voice like a real DJ talking to a friend: contractions, short sentences, no reading of hashtags or symbols.
+def reel_format():
+    visuals = "\n".join(f"    {k}: {v}" for k, v in reel.ACTIONS.items())
+    return f"""THE FORMAT: every post is a Reel, a 20-30 second animated lesson with a voiceover and a light house beat.
+Each scene plays over a 3D animation of the Cue Point controller (or a 2D diagram) that you pick with "action":
+{visuals}
+- 4-7 scenes. "text" = big on-screen words, max ~10. Wrap the 1-2 words that matter in *asterisks* to
+  highlight them in yellow. "voice" = what the narrator says over it: 1-2 spoken sentences, max ~25 words.
+  Total voiceover ~60-80 words. "label" = up to 3 words naming the control in the shot (like "LOW EQ"),
+  or "" when there's nothing to point at. Pick the action that shows what the voice is talking about.
+- Scene 1 is the hook and the thumbnail: say the payoff in the first 2 seconds. The last scene is the one-line
+  rule, shown on a yellow card.
+- Write the voice like a real DJ talking to a friend: contractions, short sentences, nothing to read aloud
+  that's a symbol or hashtag. Many people watch muted, so the on-screen text must make sense alone.
 Return ONLY a JSON object, no other text:
-{"lessons": ["..."],
-  "post": {"theme": "...", "format": "reel",
-           "scenes": [{"text": "...", "voice": "..."}],
+{{"lessons": ["..."],
+  "post": {{"theme": "...", "scenes": [{{"text": "...", "voice": "...", "action": "...", "label": "..."}}],
+           "caption": "...", "hashtags": ["#..."], "hypothesis": "what this post tests"}}}}"""
+
+
+def reel_schema():
+    scene = {"type": "object", "additionalProperties": False,
+             "required": ["text", "voice", "action", "label"],
+             "properties": {"text": {"type": "string"}, "voice": {"type": "string"},
+                            "action": {"type": "string", "enum": list(reel.ACTIONS)},
+                            "label": {"type": "string"}}}
+    post = {"type": "object", "additionalProperties": False,
+            "required": ["theme", "scenes", "caption", "hashtags", "hypothesis"],
+            "properties": {"theme": {"type": "string"}, "scenes": {"type": "array", "items": scene},
+                           "caption": {"type": "string"},
+                           "hashtags": {"type": "array", "items": {"type": "string"}},
+                           "hypothesis": {"type": "string"}}}
+    return {"type": "object", "additionalProperties": False, "required": ["lessons", "post"],
+            "properties": {"lessons": {"type": "array", "items": {"type": "string"}}, "post": post}}
+
+
+IMAGE_FORMAT = """THE FORMAT: text-on-image graphics, either "single" (1 slide) or "carousel" (2-{n} slides).
+Slide titles: max ~8 words. Slide body: max ~30 words. The first slide's title is the hook.
+Return ONLY a JSON object, no other text:
+{{"lessons": ["..."],
+  "post": {{"theme": "...", "format": "single" or "carousel",
+           "slides": [{{"title": "...", "body": "..."}}],
            "caption": "...", "hashtags": ["#..."],
-           "hypothesis": "what this post tests"}}"""
+           "hypothesis": "what this post tests"}}}}"""
+
+
+def call_claude(system, user, schema):
+    """One request to the model in config.json, with server-side refusal fallbacks when they're turned on."""
+    import anthropic
+
+    client = anthropic.Anthropic()
+    params = {"model": CONFIG["model"], "max_tokens": CONFIG["max_output_tokens"], "system": system,
+              "messages": [{"role": "user", "content": user}]}
+    oc = {}
+    if CONFIG.get("effort"):
+        oc["effort"] = CONFIG["effort"]
+    if schema:
+        oc["format"] = {"type": "json_schema", "schema": schema}
+    extra = {"output_config": oc} if oc else {}
+    fallbacks = CONFIG.get("fallbacks")
+    try:
+        if not fallbacks:
+            return client.messages.create(**params, **extra)
+        try:
+            return client.beta.messages.create(betas=["server-side-fallback-2026-07-01"], fallbacks=fallbacks,
+                                               **params, **extra)
+        except TypeError:   # an older SDK that doesn't know these parameters yet
+            return client.beta.messages.create(betas=["server-side-fallback-2026-07-01"],
+                                               extra_body={"fallbacks": fallbacks, **extra}, **params)
+    except anthropic.BadRequestError as e:
+        # Don't lose the post over an optional feature: retry as a plain request (the prompt asks for JSON too).
+        print(f"Request rejected ({e}); retrying without fallbacks or a JSON schema.")
+        plain = {"output_config": {"effort": oc["effort"]}} if oc.get("effort") else {}
+        return client.messages.create(**params, **plain)
+
+
+def usage_cost(resp):
+    """Every attempt is billed, including one a fallback model finished; price them all at our (highest) rate."""
+    iterations = getattr(resp.usage, "iterations", None) or []
+    if iterations:
+        return sum(cost_of(getattr(i, "input_tokens", 0) or 0, getattr(i, "output_tokens", 0) or 0)
+                   for i in iterations)
+    return cost_of(resp.usage.input_tokens, resp.usage.output_tokens)
 
 
 def think(s, want_reel=False):
-    import anthropic
-
     a = CONFIG["account"]
     system = f"""You are an autonomous agent that fully runs one Instagram account and is trying to grow it.
 Your reward is engagement on your posts: score = {json.dumps(CONFIG['reward_weights'])} (metric x weight, summed).
@@ -197,43 +274,46 @@ Never: {a['never']}
 
 HOW YOU WORK
 - Look at the evidence. Keep a short list of lessons (max 12) about what works and what doesn't FOR THIS ACCOUNT.
-  Only keep lessons the scores support; drop ones the data contradicts.
+  Only keep lessons the scores support; drop ones the data contradicts or that no longer apply.
 - About 70% of the time, build on what's working. About 30% of the time, test something new. Say what you're testing.
-- Posts are text-on-image graphics: either "single" (1 slide) or "carousel" (2-{CONFIG['max_slides']} slides).
-  Slide titles: max ~8 words. Slide body: max ~30 words. The first slide's title is the hook.
 - Never invent fake stats, quotes or claims. No engagement bait like "comment YES".
 
-Return ONLY a JSON object, no other text:
-{{"lessons": ["..."],
-  "post": {{"theme": "...", "format": "single" or "carousel",
-           "slides": [{{"title": "...", "body": "..."}}],
-           "caption": "...", "hashtags": ["#..."],
-           "hypothesis": "what this post tests"}}}}"""
-    if want_reel:
-        system = system[: system.index("Return ONLY a JSON object")] + REEL_FORMAT
+{reel_format() if want_reel else IMAGE_FORMAT.format(n=CONFIG['max_slides'])}"""
 
     user = f"Today is {today()}.\n\nYOUR CURRENT LESSONS:\n" + \
            ("\n".join(f"- {l}" for l in s["lessons"]) or "(none yet)") + \
-           f"\n\n{scoreboard(s)}\n\nUpdate your lessons, then design today's post."
+           f"\n\n{scoreboard(s)}\n\n"
+    if want_reel and CONFIG.get("reels", {}).get("every_slot"):
+        user += ("Note: every post is now a Reel with 3D controller animation, so lessons about the old "
+                 "image format are history. Reels before this change were plain text on black.\n\n")
+    user += "Update your lessons, then design today's post."
 
-    # Hard spending limit: refuse to make a call that could push past today's budget.
-    max_out = CONFIG["max_output_tokens"]
-    worst_case = cost_of((len(system) + len(user)) / 3, max_out)
-    if spent_today(s) + worst_case > CONFIG["daily_budget_usd"] or \
-       spent_month(s) + worst_case > CONFIG["monthly_budget_usd"]:
-        print(f"Skipping: this call could cost up to ${worst_case:.3f}, which would go over budget.")
-        return None
-
-    resp = anthropic.Anthropic().messages.create(
-        model=CONFIG["model"], max_tokens=max_out, system=system,
-        messages=[{"role": "user", "content": user}],
-    )
-    cost = cost_of(resp.usage.input_tokens, resp.usage.output_tokens)
-    s["spend"][today()] = round(spent_today(s) + cost, 6)
-    print(f"Thinking cost ${cost:.4f}. Spent today ${spent_today(s):.4f}, this month ${spent_month(s):.4f}")
-
-    text = "".join(b.text for b in resp.content if b.type == "text")
-    return json.loads(text[text.find("{"): text.rfind("}") + 1])
+    schema = reel_schema() if want_reel else None
+    for attempt in (1, 2):
+        # Hard spending limit: refuse to make a call that could push past today's budget.
+        worst_case = cost_of((len(system) + len(user)) / 3, CONFIG["max_output_tokens"])
+        if spent_today(s) + worst_case > CONFIG["daily_budget_usd"] or \
+           spent_month(s) + worst_case > CONFIG["monthly_budget_usd"]:
+            print(f"Skipping: this call could cost up to ${worst_case:.3f}, which would go over budget.")
+            return None
+        resp = call_claude(system, user, schema)
+        cost = usage_cost(resp)
+        s["spend"][today()] = round(spent_today(s) + cost, 6)
+        save_state(s)   # record the spend right away, even if something later fails
+        print(f"Thinking cost ${cost:.4f} ({resp.model}). "
+              f"Spent today ${spent_today(s):.4f}, this month ${spent_month(s):.4f}")
+        if resp.stop_reason == "refusal":
+            print("The model declined this request:", getattr(resp, "stop_details", None))
+            return None
+        if resp.stop_reason != "end_turn":
+            print(f"No usable answer (stop reason: {resp.stop_reason}). Attempt {attempt} of 2.")
+            continue
+        text = next((b.text for b in reversed(resp.content) if b.type == "text"), "")
+        try:
+            return json.loads(text[text.find("{"): text.rfind("}") + 1])
+        except json.JSONDecodeError as e:
+            print(f"Couldn't read the answer as JSON ({e}). Attempt {attempt} of 2.")
+    return None
 
 
 # ---------------------------------------------------------------- images
@@ -369,10 +449,32 @@ def render_reel(scenes, stem):
     return out.relative_to(ROOT).as_posix()
 
 
+def clean_scenes(scenes):
+    out = []
+    for sc in scenes[:7]:
+        action = sc.get("action") if sc.get("action") in reel.ACTIONS else "overview"
+        out.append({"text": str(sc.get("text", "")), "voice": str(sc.get("voice", "")),
+                    "action": action, "label": str(sc.get("label", ""))[:28]})
+    return [sc for sc in out if sc["voice"].strip()]
+
+
+def make_reel(scenes, stem):
+    """The 3D + animated reel; if that fails for any reason, the plain text reel so the post still goes out."""
+    if reel.clips_ready():
+        try:
+            return reel.render(scenes, stem, IMG_DIR, CONFIG).relative_to(ROOT).as_posix()
+        except Exception as e:
+            print(f"3D reel failed, falling back to the plain reel: {e}")
+    plain = [{**sc, "text": sc["text"].replace("*", "")} for sc in scenes]
+    return render_reel(plain, stem)
+
+
 def reel_due(s):
     r = CONFIG.get("reels", {})
     if not r.get("enabled"):
         return False
+    if r.get("every_slot"):
+        return True
     day = local_now().date().isoformat()
     return not any(p.get("format") == "reel" and str(p.get("slot", "")).startswith(day) for p in s["posts"])
 
@@ -402,8 +504,11 @@ def due():
             sys.exit(10)
         print("Waiting before retrying the last failed post.")
         return
+    if load_queue():
+        print("A queued post is waiting.")
+        sys.exit(10)
     slot = current_slot()
-    if slot and not any(x.get("slot") == slot for x in s["posts"]):
+    if slot and not any(x.get("slot") == slot for x in s["posts"]) and slot not in s.get("skipped_slots", []):
         print(f"Post due for slot {slot}.")
         sys.exit(10)
     print("Nothing due right now.")
@@ -411,18 +516,46 @@ def due():
 
 # ---------------------------------------------------------------- commands
 
+def load_queue():
+    """queue.json: a list of ready-written Reels ({theme, scenes, caption, hashtags, hypothesis}).
+    The first one goes out at the next check instead of asking the model for a post."""
+    if not QUEUE_PATH.exists():
+        return []
+    try:
+        q = json.loads(QUEUE_PATH.read_text(encoding="utf-8"))
+        return q if isinstance(q, list) else []
+    except json.JSONDecodeError as e:
+        print(f"queue.json isn't valid JSON, ignoring it: {e}")
+        return []
+
+
 def plan():
     s = load_state()
     if s.get("pending"):
         print("A post is already waiting to publish.")
         return
-    if not alive(s):
+    queue = load_queue()
+    if queue:
+        update_scores(s)
+        post = queue.pop(0)
+        if queue:
+            QUEUE_PATH.write_text(json.dumps(queue, indent=2) + "\n", encoding="utf-8")
+        else:
+            QUEUE_PATH.unlink()
+        print(f"Using a queued post: {post.get('theme')}")
+        data, want_reel = {"lessons": s["lessons"], "post": post}, True
+    elif not alive(s):
         save_state(s)
         return
-    update_scores(s)
-    want_reel = reel_due(s)
-    data = think(s, want_reel)
+    else:
+        update_scores(s)
+        want_reel = reel_due(s)
+        data = think(s, want_reel)
     if data is None:
+        # Don't come back every hour for the same slot (each try can cost money); wait for the next one.
+        slot = current_slot()
+        if slot:
+            s["skipped_slots"] = (s.get("skipped_slots", []) + [slot])[-30:]
         save_state(s)
         return
     s["lessons"] = data.get("lessons", s["lessons"])[:12]
@@ -430,12 +563,20 @@ def plan():
     tags = post.get("hashtags", [])
     caption = post.get("caption", "") + ("\n\n" + " ".join(tags) if tags else "")
     stem = f"{today()}_{len(s['posts'])}"
-    pending = {"date": today(), "slot": current_slot(), "theme": post.get("theme"), "caption": caption[:2200],
+    slot = current_slot()
+    if not slot or any(x.get("slot") == slot for x in s["posts"]):   # a queued post outside the schedule
+        slot = f"{local_now().date().isoformat()}#extra{len(s['posts'])}"
+    pending = {"date": today(), "slot": slot, "theme": post.get("theme"), "caption": caption[:2200],
                "hypothesis": post.get("hypothesis")}
-    if want_reel and post.get("scenes"):
-        scenes = post["scenes"][:7]
-        pending.update(format="reel", scenes=scenes, video=render_reel(scenes, stem))
-        what = f"reel, {len(scenes)} scenes"
+    scenes = clean_scenes(post.get("scenes") or [])
+    if want_reel and not post.get("slides") and len(scenes) < 2:
+        print("The answer had no usable scenes; skipping this slot.")
+        s["skipped_slots"] = (s.get("skipped_slots", []) + [current_slot()])[-30:]
+        save_state(s)
+        return
+    if want_reel and scenes:
+        pending.update(format="reel", scenes=scenes, video=make_reel(scenes, stem))
+        what = f"reel, {len(scenes)} scenes: " + ", ".join(sc["action"] for sc in scenes)
     else:
         slides = post["slides"][: CONFIG["max_slides"]]
         pending.update(format=post.get("format"), slides=slides, images=render(slides, stem))

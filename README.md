@@ -1,7 +1,19 @@
 # Autonomous Instagram agent: setup
 
-Runs free on GitHub Actions once a day. It thinks, makes a post, publishes it,
-then scores its old posts by engagement and learns from them.
+Runs free on GitHub Actions (checks hourly, posts at the times in `config.json`). It thinks, makes a post,
+publishes it, then scores its old posts by engagement and learns from them.
+
+## How the Reels are made
+- **Brain:** Claude Fable 5.2 (`model` in `config.json`) writes each Reel as 4-7 scenes: on-screen text,
+  voiceover, which visual to show (`action`) and a label for the control in the shot.
+- **3D:** `blender/build_clips.py` builds an original Cue Point controller in Blender and renders one 6-second
+  clip per technique (bass swap, crossfader, hot cues, echo out...). `blender/encode_clips.sh` turns them into
+  `assets/clips/*.mp4`. This runs once on your own computer, not on GitHub:
+  `blender -b -P blender/build_clips.py -- --out build/clips && sh blender/encode_clips.sh build/clips`
+- **Animation + sound:** `reel.py` cuts the clips to the voiceover and draws the animated layer on top
+  (pop-in headline, control label, captions, swipe transitions, 2D diagrams for phrasing, beatmatching,
+  keys and levels), then mixes the Piper voice over an original 124 BPM loop (`assets/audio/bed_124.wav`).
+  If anything in it fails, the agent falls back to the plain text reel so the post still goes out.
 
 ## 1. Instagram (uses Instagram Login, no Facebook Page)
 1. Instagram account @cuepoint.daily is a Creator account.

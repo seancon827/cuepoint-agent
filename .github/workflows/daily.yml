@@ -6,7 +6,7 @@ on:
   workflow_dispatch:         # run by hand from the Actions tab
   push:                      # run right away when the agent's code changes
     branches: [main]
-    paths: [agent.py, config.json, .github/workflows/daily.yml]
+    paths: [agent.py, reel.py, config.json, queue.json, .github/workflows/daily.yml]
 
 permissions:
   contents: write

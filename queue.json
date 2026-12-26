@@ -1,0 +1,46 @@
+[
+  {
+    "theme": "Three beginner habits that make a mix sound amateur (everything in the red, two basslines at once, starting tracks off the phrase), each with its fix",
+    "scenes": [
+      {
+        "text": "3 habits that make your mix sound *amateur*",
+        "voice": "Three habits that make a mix sound amateur. We've all done every one of them.",
+        "action": "overview",
+        "label": ""
+      },
+      {
+        "text": "1. Everything in the *red*",
+        "voice": "One: everything in the red. Louder isn't better. It just gets harsh.",
+        "action": "meter",
+        "label": ""
+      },
+      {
+        "text": "Fix: peak just *below* the red",
+        "voice": "Set the trim on the loudest part of the track, so it peaks just below the red.",
+        "action": "trim",
+        "label": "TRIM"
+      },
+      {
+        "text": "2. Two *basslines* at once",
+        "voice": "Two: both basslines at once. That's the mud. Cut the new track's low, then swap.",
+        "action": "eq_low",
+        "label": "LOW EQ"
+      },
+      {
+        "text": "3. Starting tracks *whenever*",
+        "voice": "Three: starting tracks whenever. Count eight bars, and bring it in on bar one.",
+        "action": "phrase",
+        "label": ""
+      },
+      {
+        "text": "Below the red. One bass. Bar one.",
+        "voice": "Below the red, one bass, bar one. Send this to the friend who still does all three.",
+        "action": "overview",
+        "label": ""
+      }
+    ],
+    "caption": "Three habits that make a mix sound amateur, and the fix for each.\n\n1. Everything in the red: set the trim on the loudest part so it peaks just below the red.\n2. Two basslines at once: cut the low on the incoming track, then swap the bass on the phrase.\n3. Starting tracks whenever: count 8 bars and bring the next track in on bar one of a phrase.\n\nSave this for your next practice session.",
+    "hashtags": ["#djtips", "#beginnerdj", "#djing", "#learntodj", "#mixingtips", "#ddjflx4", "#controllerdj", "#djtutorial", "#djlife"],
+    "hypothesis": "First Reel in the new 3D + animated format. Share test: a friendly 'we've all done these' list of three recognizable beginner habits, each with a one-line fix and a closing rule. Checks whether a relatable list earns the account's first shares while the fixes keep earning saves."
+  }
+]
