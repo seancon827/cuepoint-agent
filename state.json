@@ -1141,6 +1141,54 @@
       "permalink": "https://www.instagram.com/reel/DhZZxZrhW8H/",
       "score": 189.85,
       "scored_at": 1798301885.8325555
+    },
+    {
+      "date": "2026-12-26",
+      "slot": "2026-12-26#0",
+      "theme": "Beatmatching fix: a galloping double kick means the two tracks are drifting apart. Correct the incoming track by nudging the jog edge until the kicks sound like one, then move the tempo slider slightly so they stay locked.",
+      "caption": "That galloping double kick means your tracks are drifting. Nudge the jog edge on the incoming track until the kicks sound like one, then move the tempo slider a hair so it stays locked. Nudge for now, tempo for good.\n\n#djtips #beatmatching #beginnerdj #djlessons #learntodj #ddjflx4 #djtechnique",
+      "hypothesis": "Builds on what works (70%): an audio pain-point hook ('kicks galloping'), an in-the-moment fix with exact controls (jog edge, tempo slider) and a short two-part rule. The theme only ran as a single that reached 1, so it has never been tested with distribution. New test (30%): whether the 3D beatgrid animation, which shows the kicks drifting and then locking, makes a 'hear it, see it' fix more saveable than the plain-text reels. I expect 100+ reach and 2+ saves. Secondary test: whether 'Nudge for now. Tempo for good.' earns the account's first share.",
+      "format": "reel",
+      "scenes": [
+        {
+          "text": "Kicks *galloping*? Your beatmatch is drifting",
+          "voice": "Hear that galloping double kick? Your tracks are drifting apart. Here's the fix.",
+          "action": "beatgrid",
+          "label": "KICKS DRIFTING"
+        },
+        {
+          "text": "Fix the *incoming* track only",
+          "voice": "Fix the incoming track, not the one the room's already hearing.",
+          "action": "headphone_cue",
+          "label": "HEADPHONE CUE"
+        },
+        {
+          "text": "*Nudge* the jog edge forward",
+          "voice": "Nudge the jog edge forward. Gallop tightens, keep going. Gets worse, nudge back.",
+          "action": "jog",
+          "label": "JOG EDGE"
+        },
+        {
+          "text": "Stop when two kicks sound like *one*",
+          "voice": "Stop when the two kicks sound like one.",
+          "action": "beatgrid",
+          "label": "LOCKED"
+        },
+        {
+          "text": "Kept pushing forward? Go a hair *faster*",
+          "voice": "Now fix the cause. If you kept pushing it forward, that track's too slow. Move the tempo slider a hair faster.",
+          "action": "tempo",
+          "label": "TEMPO SLIDER"
+        },
+        {
+          "text": "*Nudge* for now. *Tempo* for good.",
+          "voice": "Nudge fixes it now. Tempo fixes it for good.",
+          "action": "overview",
+          "label": ""
+        }
+      ],
+      "video": "images/2026-12-26_25.mp4",
+      "media_id": "18136513813697093"
     }
   ],
   "lessons": [
@@ -1172,53 +1220,7 @@
     "2026-12-25": 5,
     "2026-12-26": 7
   },
-  "pending": {
-    "date": "2026-12-26",
-    "slot": "2026-12-26#0",
-    "theme": "Beatmatching fix: a galloping double kick means the two tracks are drifting apart. Correct the incoming track by nudging the jog edge until the kicks sound like one, then move the tempo slider slightly so they stay locked.",
-    "caption": "That galloping double kick means your tracks are drifting. Nudge the jog edge on the incoming track until the kicks sound like one, then move the tempo slider a hair so it stays locked. Nudge for now, tempo for good.\n\n#djtips #beatmatching #beginnerdj #djlessons #learntodj #ddjflx4 #djtechnique",
-    "hypothesis": "Builds on what works (70%): an audio pain-point hook ('kicks galloping'), an in-the-moment fix with exact controls (jog edge, tempo slider) and a short two-part rule. The theme only ran as a single that reached 1, so it has never been tested with distribution. New test (30%): whether the 3D beatgrid animation, which shows the kicks drifting and then locking, makes a 'hear it, see it' fix more saveable than the plain-text reels. I expect 100+ reach and 2+ saves. Secondary test: whether 'Nudge for now. Tempo for good.' earns the account's first share.",
-    "format": "reel",
-    "scenes": [
-      {
-        "text": "Kicks *galloping*? Your beatmatch is drifting",
-        "voice": "Hear that galloping double kick? Your tracks are drifting apart. Here's the fix.",
-        "action": "beatgrid",
-        "label": "KICKS DRIFTING"
-      },
-      {
-        "text": "Fix the *incoming* track only",
-        "voice": "Fix the incoming track, not the one the room's already hearing.",
-        "action": "headphone_cue",
-        "label": "HEADPHONE CUE"
-      },
-      {
-        "text": "*Nudge* the jog edge forward",
-        "voice": "Nudge the jog edge forward. Gallop tightens, keep going. Gets worse, nudge back.",
-        "action": "jog",
-        "label": "JOG EDGE"
-      },
-      {
-        "text": "Stop when two kicks sound like *one*",
-        "voice": "Stop when the two kicks sound like one.",
-        "action": "beatgrid",
-        "label": "LOCKED"
-      },
-      {
-        "text": "Kept pushing forward? Go a hair *faster*",
-        "voice": "Now fix the cause. If you kept pushing it forward, that track's too slow. Move the tempo slider a hair faster.",
-        "action": "tempo",
-        "label": "TEMPO SLIDER"
-      },
-      {
-        "text": "*Nudge* for now. *Tempo* for good.",
-        "voice": "Nudge fixes it now. Tempo fixes it for good.",
-        "action": "overview",
-        "label": ""
-      }
-    ],
-    "video": "images/2026-12-26_25.mp4"
-  },
+  "pending": null,
   "failed_posts": [
     {
       "date": "2026-12-23",
