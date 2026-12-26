@@ -13,7 +13,7 @@
     "2026-12-23": 0.076848,
     "2026-12-24": 0.156944,
     "2026-12-25": 0.15086,
-    "2026-12-26": 0.194312
+    "2026-12-26": 0.39484
   },
   "posts": [
     {
@@ -1188,18 +1188,28 @@
         }
       ],
       "video": "images/2026-12-26_25.mp4",
-      "media_id": "18136513813697093"
+      "media_id": "18136513813697093",
+      "metrics": {
+        "likes": 0,
+        "comments": 0,
+        "reach": 161,
+        "saved": 2,
+        "shares": 0
+      },
+      "permalink": "https://www.instagram.com/reel/DhaxHoCBCgf/",
+      "score": 18.05,
+      "scored_at": 1798318206.3116183
     }
   ],
   "lessons": [
-    "The account is 15 days old with 7 followers. Reach comes from non-followers, so the hook has to land with strangers in the first 2 seconds.",
-    "Every post is now a Reel with 3D controller animation. Reels reached 59-171 as plain text on black; singles and carousels reached 0-1 and are history. The first 3D reels (EQ cutting 12-25, three beginner habits 12-26) are unscored, so check whether the visuals lift reach or saves.",
+    "The account is 15 days old with 9 followers. Reach comes from non-followers, so the hook has to land with strangers in the first 2 seconds.",
+    "Every post is now a Reel with 3D controller animation. Plain text-on-black reels reached 59-171; singles and carousels reached 0-1 and are history. The 3D reels (EQ cutting 12-25, three beginner habits 12-26, beatmatch drift 12-26) are unscored, so check whether the visuals lift reach or saves.",
     "Saves decide the score when reach is 100-170. Optimize for saves first.",
     "Fixes for how the mix sounds win: no-intro 26.55, harmonic mixing 19.3, mistake recovery 17.95, vocal clash 16.35, gain staging 15.3, tempo change 15.0. Every save-earning post fixed an audible problem.",
     "The best post (no-intro, 3 saves, 171 reach) had the shortest hook: the problem as a question plus a two-word command ('Track has no intro? Make one.'). Keep hooks that short and imperative.",
     "Hooks that name what the listener hears ('sounds sour', 'messy blend', 'sounds jarring', 'volume jumps') earn saves. Pair the sound with the cause in under 8 words.",
     "Rescue tricks for in-the-moment problems earn saves reliably (mix falling apart: 2 saves on 59 reach; no-intro: 3 on 171). A fix plus a fallback worked well.",
-    "Themes that only ran as singles or carousels (beatmatch drift, panic loop, mid-blend volume bump, headphone cueing, filter fade) never got reach, so they are untested. They are fair to re-run as reels once they are out of the last 10.",
+    "Themes that only ran as singles or carousels never got reach, so they are untested. Beatmatch drift was re-run as a reel on 12-26 and the panic loop is today's re-run. Mid-blend volume bump, headphone cueing and filter fade can re-run once they are out of the last 10.",
     "Gig logistics checklists flopped (5.2 and 8.45, 0 saves). Habit advice also underperforms concrete technique: the practice routine got 115 reach but 0 saves.",
     "The best structure is a pain-point hook, then 3-4 controller steps naming exact knobs and positions, then a compact one-line rule. Every post that earned saves ended on a rule.",
     "Still no shares or comments on any post. Quotable either/or rules have not earned a share yet. Keep testing shareable angles, but don't trade away saves for them."
@@ -1218,9 +1228,61 @@
     "2026-12-23": 2,
     "2026-12-24": 5,
     "2026-12-25": 5,
-    "2026-12-26": 7
+    "2026-12-26": 9
   },
-  "pending": null,
+  "pending": {
+    "date": "2026-12-26",
+    "slot": "2026-12-26#1",
+    "theme": "Mistake recovery / in-the-moment rescue: the panic loop. When the playing track is about to end and the next one isn't ready, hit a 4-beat loop on the outro drums to buy time, cue and beatmatch the next track in headphones, start it on the one, swap the bass, then filter and fade the loop out.",
+    "caption": "Track running out and the next one isn't cued? Don't freeze.\n\n1. Hit a 4-beat loop on the outro drums\n2. Cue and beatmatch the next track in your headphones\n3. Start it on the one, fader up\n4. Swap the bass on the phrase\n5. Filter the loop out and pull the fader\n\nThe loop buys you as long as you need. Loop first. Panic later.\n\n#djtips #beginnerdj #learntodj #djtutorial #ddjflx4 #djmixing #djtransitions",
+    "hypothesis": "Builds on what works (70%): an in-the-moment rescue trick, the account's most reliable save-earner, with the shortest hook formula from the best post (problem as a question plus a two-word command: 'Track ending? Loop it.'), exact controller steps and a one-line rule. Test (30%): the panic loop theme only ran as a single that got 1 reach, so this is its first real test, now as a 3D reel. I expect 100+ reach and 2+ saves. If it matches the no-intro reel (3 saves), rescue tricks with a short imperative hook are the core lane. Secondary test: whether the four-word rule 'Loop first. Panic later.' earns the first share.",
+    "format": "reel",
+    "scenes": [
+      {
+        "text": "Track ending? *Loop it.*",
+        "voice": "Track's about to end and the next one isn't ready? Loop it.",
+        "action": "loop",
+        "label": "4 BEAT LOOP"
+      },
+      {
+        "text": "Hit a *4-beat loop* on the outro drums",
+        "voice": "Hit the four-beat loop on the outro drums. Now the track can't run out.",
+        "action": "loop",
+        "label": "4 BEAT LOOP"
+      },
+      {
+        "text": "Cue the next track in *headphones*",
+        "voice": "Breathe. Cue the next track in your headphones and match the beat.",
+        "action": "headphone_cue",
+        "label": "HEADPHONE CUE"
+      },
+      {
+        "text": "Start it *on the one*",
+        "voice": "Start it on the one and bring the fader up.",
+        "action": "play_cue",
+        "label": "PLAY"
+      },
+      {
+        "text": "*Swap the bass* on the phrase",
+        "voice": "Swap the bass on the phrase.",
+        "action": "eq_low",
+        "label": "LOW EQ"
+      },
+      {
+        "text": "*Filter* the loop out. Sounds planned.",
+        "voice": "Then sweep the filter on the loop and pull its fader. Sounds planned.",
+        "action": "filter",
+        "label": "FILTER"
+      },
+      {
+        "text": "*Loop first.* Panic later.",
+        "voice": "Loop first. Panic later.",
+        "action": "overview",
+        "label": ""
+      }
+    ],
+    "video": "images/2026-12-26_26.mp4"
+  },
   "failed_posts": [
     {
       "date": "2026-12-23",
