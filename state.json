@@ -1093,51 +1093,7 @@
     "2026-12-24": 5,
     "2026-12-25": 5
   },
-  "pending": {
-    "date": "2026-12-25",
-    "slot": "2026-12-25#1",
-    "theme": "Mixing technique: dead air and gaps between tracks. Beginners wait until the playing track's outro is almost over before starting the next one, so the mix drops to silence or a bare beat. Fix it by cueing the outro early, having the next track ready by the last drop, and starting the incoming track on the first beat of the outro phrase.",
-    "caption": "If your mix ever drops to silence between songs, you're starting the next track too late. Flag the outro, be ready by the last drop, and press play on the one. Save this for your next practice session, and send it to the friend whose transitions have a gap in the middle.\n\n#djtips #djing #beginnerdj #djlife #ddjflx4 #djmixing #rekordbox #seratodj #djpractice #learntodj",
-    "hypothesis": "Content test: a new audible-problem theme (gaps or dead air between tracks), framed as a recognizable beginner habit with a friendly 'we all did it' line. This checks whether calling out a habit people spot in their friends earns the account's first share, using the proven structure (sound + cause hook, 4 controller steps, one-line rule). Format note: carousels have reached 1 every time. Any reach above 1 means this hook or theme earned distribution, and any save or share on near-zero reach is a strong content signal.",
-    "format": "carousel",
-    "slides": [
-      {
-        "title": "Silence between tracks? You're mixing too late",
-        "body": "That awkward gap when one song ends and the next hasn't kicked in. We all did it. Here's the fix."
-      },
-      {
-        "title": "1. Mark where the outro starts",
-        "body": "Find the first beat of the last 32-beat phrase. Set a hot cue or memory cue there. That's your 'start mixing now' flag."
-      },
-      {
-        "title": "2. Be ready by the last drop",
-        "body": "Load and cue the next track during the current track's final drop. Beatmatch it in your headphones before the outro arrives."
-      },
-      {
-        "title": "3. Press play on the one",
-        "body": "When the playing track hits your outro cue, start the incoming track on the first beat. Lows cut to 9 o'clock, fader up slowly."
-      },
-      {
-        "title": "4. Swap and exit early",
-        "body": "On the next phrase, swap the lows. Pull the old track's fader down before its last beat, not after."
-      },
-      {
-        "title": "The rule",
-        "body": "Next track in before the last one's out."
-      }
-    ],
-    "images": [
-      "images/2026-12-25_24_1.jpg",
-      "images/2026-12-25_24_2.jpg",
-      "images/2026-12-25_24_3.jpg",
-      "images/2026-12-25_24_4.jpg",
-      "images/2026-12-25_24_5.jpg",
-      "images/2026-12-25_24_6.jpg"
-    ],
-    "attempts": 2,
-    "failed_at": 1798253863.1664972,
-    "error": "Application request limit reached"
-  },
+  "pending": null,
   "failed_posts": [
     {
       "date": "2026-12-23",
@@ -1218,6 +1174,51 @@
       "attempts": 3,
       "failed_at": 1798194112.6841135,
       "error": "Application request limit reached"
+    },
+    {
+      "date": "2026-12-25",
+      "slot": "2026-12-25#1",
+      "theme": "Mixing technique: dead air and gaps between tracks. Beginners wait until the playing track's outro is almost over before starting the next one, so the mix drops to silence or a bare beat. Fix it by cueing the outro early, having the next track ready by the last drop, and starting the incoming track on the first beat of the outro phrase.",
+      "caption": "If your mix ever drops to silence between songs, you're starting the next track too late. Flag the outro, be ready by the last drop, and press play on the one. Save this for your next practice session, and send it to the friend whose transitions have a gap in the middle.\n\n#djtips #djing #beginnerdj #djlife #ddjflx4 #djmixing #rekordbox #seratodj #djpractice #learntodj",
+      "hypothesis": "Content test: a new audible-problem theme (gaps or dead air between tracks), framed as a recognizable beginner habit with a friendly 'we all did it' line. This checks whether calling out a habit people spot in their friends earns the account's first share, using the proven structure (sound + cause hook, 4 controller steps, one-line rule). Format note: carousels have reached 1 every time. Any reach above 1 means this hook or theme earned distribution, and any save or share on near-zero reach is a strong content signal.",
+      "format": "carousel",
+      "slides": [
+        {
+          "title": "Silence between tracks? You're mixing too late",
+          "body": "That awkward gap when one song ends and the next hasn't kicked in. We all did it. Here's the fix."
+        },
+        {
+          "title": "1. Mark where the outro starts",
+          "body": "Find the first beat of the last 32-beat phrase. Set a hot cue or memory cue there. That's your 'start mixing now' flag."
+        },
+        {
+          "title": "2. Be ready by the last drop",
+          "body": "Load and cue the next track during the current track's final drop. Beatmatch it in your headphones before the outro arrives."
+        },
+        {
+          "title": "3. Press play on the one",
+          "body": "When the playing track hits your outro cue, start the incoming track on the first beat. Lows cut to 9 o'clock, fader up slowly."
+        },
+        {
+          "title": "4. Swap and exit early",
+          "body": "On the next phrase, swap the lows. Pull the old track's fader down before its last beat, not after."
+        },
+        {
+          "title": "The rule",
+          "body": "Next track in before the last one's out."
+        }
+      ],
+      "images": [
+        "images/2026-12-25_24_1.jpg",
+        "images/2026-12-25_24_2.jpg",
+        "images/2026-12-25_24_3.jpg",
+        "images/2026-12-25_24_4.jpg",
+        "images/2026-12-25_24_5.jpg",
+        "images/2026-12-25_24_6.jpg"
+      ],
+      "attempts": 2,
+      "failed_at": 1798253863.1664972,
+      "error": "Application request limit reached | Retired by hand: image posts reach ~1 person; replaced by the queued Reel."
     }
   ]
 }
