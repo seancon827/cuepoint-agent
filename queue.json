@@ -1,0 +1,56 @@
+[
+  {
+    "theme": "Beginner vs pro: the same transition played two ways. The pro starts on the phrase 32 beats early, swaps the bass on the one and filters the old track out.",
+    "concept": "Beginner vs pro",
+    "series": "",
+    "follow_line": "A new mix fix every day",
+    "scenes": [
+      {
+        "action": "overview",
+        "label": "",
+        "text": "Same transition. *Beginner* vs *pro*.",
+        "voice": "Same two tracks, same transition. Here's the beginner, and here's the pro."
+      },
+      {
+        "action": "crossfader",
+        "label": "CROSSFADER",
+        "text": "Beginner: waits, then *slams* it",
+        "voice": "The beginner waits for the track to end, then slams the crossfader across. Everyone hears the gap."
+      },
+      {
+        "action": "phrase",
+        "label": "",
+        "text": "Pro: starts *32 beats* early",
+        "voice": "The pro starts the new track on a fresh phrase, thirty-two beats before the old one runs out."
+      },
+      {
+        "action": "eq_low",
+        "label": "LOW EQ",
+        "text": "Pro: swaps the *bass* on the one",
+        "voice": "Then swaps the bass on the one, so there's only ever one bassline playing."
+      },
+      {
+        "action": "filter",
+        "label": "FILTER",
+        "text": "Pro: filters the old track *out*",
+        "voice": "And filters the old track out over the last eight bars. Nobody hears the seam."
+      },
+      {
+        "action": "channel_fader",
+        "label": "",
+        "text": "Start on the *phrase*. Swap the *bass*.",
+        "voice": "Start on the phrase, swap the bass. Which one were you when you started?"
+      }
+    ],
+    "caption": "Same two tracks, played two ways.\n\nBeginner: waits for the track to end, then slams the crossfader. Everyone hears the gap.\n\nPro:\n1. Starts the new track on a fresh phrase, 32 beats before the old one ends\n2. Swaps the bass on the one, so only one bassline plays\n3. Filters the old track out over the last 8 bars\n\nStart on the phrase. Swap the bass.\n\nWhich one were you when you started?",
+    "hashtags": [
+      "#djtips",
+      "#learntodj",
+      "#beginnerdj",
+      "#djlife",
+      "#djing",
+      "#djtransitions"
+    ],
+    "hypothesis": "Beginner vs pro, first time: a curiosity-gap hook ('Same transition. Beginner vs pro.') and a relatable contrast should hold viewers past the hook (skip rate under 44-48%) and draw 'which one were you' comments."
+  }
+]
