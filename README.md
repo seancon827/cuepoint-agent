@@ -1,7 +1,27 @@
 # Autonomous Instagram agent: setup
 
-Runs free on GitHub Actions (checks hourly; Reels at the times in `config.json`, plus a carousel every other day). It thinks, makes a post,
-publishes it, then scores its old posts by engagement and learns from them.
+Runs free on GitHub Actions (checks twice an hour; Reels at the times in `config.json`, two trial Reels a day,
+plus a carousel every other day). It thinks, makes a post, publishes it, then scores its old posts by engagement
+and the followers they won, and learns from them.
+
+## How it learns what wins followers
+- **Goal:** `goal` in `config.json` (50 followers by 2026-12-29) is in every prompt, with the gap left.
+- **Follows per post:** Instagram doesn't report follows for Reels, so each check shares the new followers
+  between the posts that gained reach since the last check, in proportion to that reach (`follows_est` in
+  `state.json`, plus a follow rate per 1,000 reach). `reward_weights` counts a follow as much as 500 reach.
+- **Watch time:** Reels also record views, average watch time and skip rate (newer API version,
+  `graph_api_version_new`), so the agent can tell a weak hook from a weak topic. Posts under 3 days old are
+  re-checked every 3 hours.
+- **Creativity:** each Reel picks a named concept (fix list, rescue trick, beginner vs pro, guess what's wrong,
+  series episode...), so concepts can be compared. Every Reel ends on a "FOLLOW @cuepoint.daily" card with a
+  reason to follow; series posts promise a next part, and open series are handed back until they're finished.
+
+## Trial Reels
+- Two a day (`trials` in `config.json`), only shown to non-followers and kept off the grid unless they do well,
+  when Instagram graduates them to the profile (`SS_PERFORMANCE`). They're for bolder experiments.
+- If Instagram won't make a trial for this account, that post goes out as a normal Reel and trials pause 3 days.
+- GitHub runs schedules late and drops many (about 4 runs a day), so each run posts everything that's due, up to
+  3 posts. Nothing goes out in `quiet_hours_local` (11pm-7am Denver), retries included.
 
 ## How the Reels are made
 - **Brain:** Claude Fable 5.2 (`model` in `config.json`) writes each Reel as 4-7 scenes: on-screen text,

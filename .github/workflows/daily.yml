@@ -2,7 +2,11 @@ name: instagram-agent
 
 on:
   schedule:
-    - cron: "13 * * * *"   # check every hour; Reels go out at 8am, 12pm and 6pm Denver time, a carousel at 3pm every other day
+    # GitHub runs schedules late and skips many (about 4 runs a day in practice), so ask twice an hour
+    # and let each run post everything that's due. Reels go out at 8am, 12pm and 6pm Denver time,
+    # two trial Reels a day for non-followers, and a carousel at 3pm every other day.
+    - cron: "13 * * * *"
+    - cron: "43 * * * *"
   workflow_dispatch:         # run by hand from the Actions tab
   push:                      # run right away when the agent's code changes
     branches: [main]
@@ -19,7 +23,7 @@ concurrency:
 jobs:
   run:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 50
     env:
       ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
       IG_USER_ID: ${{ secrets.IG_USER_ID }}
@@ -58,24 +62,25 @@ jobs:
           [ -f voices/en_US-ryan-high.onnx.json ] || curl -sL -o voices/en_US-ryan-high.onnx.json $V/en_US-ryan-high.onnx.json
           echo "Hello from Cue Point" | piper/piper --model voices/en_US-ryan-high.onnx --output_file /tmp/check.wav && echo "voice OK"
 
-      - name: Think and make the post
-        if: steps.due.outputs.due == 'yes'
-        run: python agent.py plan
-
-      - name: Put images online
+      - name: Make and post everything that's due
         if: steps.due.outputs.due == 'yes'
         run: |
           git config user.name "ig-agent"
           git config user.email "ig-agent@users.noreply.github.com"
-          git add -A
-          git commit -m "agent: plan $(date -u +%FT%H%M)" || echo "nothing new"
-          git pull --rebase -q && git push -q
-
-      - name: Post to Instagram
-        if: steps.due.outputs.due == 'yes'
-        run: |
-          sleep 45
-          python agent.py publish
+          save() { git add -A; git commit -q -m "agent: $1 $(date -u +%FT%H%M)" || echo "nothing new"; git pull --rebase -q && git push -q; }
+          for i in 1 2 3; do       # up to 3 posts a run: a Reel, a trial Reel, a carousel
+            if [ $i -gt 1 ]; then
+              set +e; python agent.py due; rc=$?; set -e
+              [ $rc -eq 10 ] || break
+            fi
+            python agent.py plan
+            save plan              # the video or images have to be online before Instagram can fetch them
+            if python -c "import json,sys; sys.exit(0 if json.load(open('state.json')).get('pending') else 1)"; then
+              sleep 45
+              python agent.py publish
+            fi
+            save results
+          done
 
       - name: Save memory
         if: always() && steps.due.outputs.due == 'yes'

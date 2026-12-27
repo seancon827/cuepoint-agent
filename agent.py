@@ -35,6 +35,8 @@ QUEUE_PATH = ROOT / "queue.json"
 IMG_DIR = ROOT / "images"
 # Instagram API with Facebook Login (Page: Cue Point DJ Tips)
 GRAPH = f"https://graph.facebook.com/{CONFIG.get('graph_api_version', 'v21.0')}"
+# Newer features (trial Reels, Reel watch time and skip rate) use a newer API version; everything else stays put.
+GRAPH_NEW = f"https://graph.facebook.com/{CONFIG.get('graph_api_version_new', 'v27.0')}"
 IG_USER_ID = os.environ.get("IG_USER_ID", "")
 IG_TOKEN = os.environ.get("IG_ACCESS_TOKEN", "")
 
@@ -82,17 +84,17 @@ def cost_of(input_tokens, output_tokens):
 
 # ---------------------------------------------------------------- instagram
 
-def graph_get(path, **params):
+def graph_get(path, base=GRAPH, **params):
     params["access_token"] = IG_TOKEN
-    data = requests.get(f"{GRAPH}/{path}", params=params, timeout=30).json()
+    data = requests.get(f"{base}/{path}", params=params, timeout=30).json()
     if "error" in data:
         raise RuntimeError(data["error"].get("message", data["error"]))
     return data
 
 
-def graph_post(path, **params):
+def graph_post(path, base=GRAPH, **params):
     params["access_token"] = IG_TOKEN
-    data = requests.post(f"{GRAPH}/{path}", data=params, timeout=60).json()
+    data = requests.post(f"{base}/{path}", data=params, timeout=60).json()
     if "error" in data:
         raise RuntimeError(data["error"].get("message", data["error"]))
     return data
@@ -101,7 +103,7 @@ def graph_post(path, **params):
 def wait_until_ready(container_id, tries=30, every=5):
     for _ in range(tries):
         status = graph_get(container_id, fields="status_code").get("status_code")
-        if status == "FINISHED":
+        if status in ("FINISHED", "PUBLISHED"):
             return
         if status == "ERROR":
             raise RuntimeError(f"Instagram couldn't process container {container_id}")
@@ -110,75 +112,211 @@ def wait_until_ready(container_id, tries=30, every=5):
 
 
 def reward(m):
-    """The agent's reward: weighted engagement. Tune weights in config.json."""
+    """The agent's reward: weighted engagement plus followers won. Tune weights in config.json."""
     w = CONFIG["reward_weights"]
     return round(sum(m.get(k, 0) * w.get(k, 0) for k in w), 2)
 
 
+REEL_METRICS = "reach,saved,shares,views,ig_reels_avg_watch_time,reels_skip_rate"
+FEED_METRICS = "reach,saved,shares,follows,profile_visits"
+BASIC_METRICS = "reach,saved,shares"
+
+
+def fetch_insights(p):
+    """Rich metrics on the newer API version, falling back to the basic three if Instagram refuses them."""
+    rich = REEL_METRICS if p.get("format") == "reel" else FEED_METRICS
+    out = {}
+    for base, metric in ((GRAPH_NEW, rich), (GRAPH, BASIC_METRICS)):
+        try:
+            for item in graph_get(f"{p['media_id']}/insights", base=base, metric=metric).get("data", []):
+                v = item["values"][0]["value"] if item.get("values") else item.get("total_value", {}).get("value")
+                if isinstance(v, (int, float)):
+                    out[item["name"]] = v
+            return out
+        except Exception as e:
+            print(f"Insights ({metric}) unavailable for {p['media_id']}: {e}")
+    return out
+
+
+def posted_time(p):
+    """When a post went out (seconds). Older posts only have the date they were planned."""
+    if p.get("posted_ts"):
+        return p["posted_ts"]
+    return datetime.datetime.fromisoformat(p["date"] + "T18:00:00+00:00").timestamp()
+
+
+def bootstrap_follows(s):
+    """First run with the follow tracker: split each day's follower gain across the posts that went out
+    the day before or that day, by reach. A rough start; live tracking takes over from here."""
+    days = sorted(s.get("followers", {}))
+    for prev, day in zip(days, days[1:]):
+        gain = s["followers"][day] - s["followers"][prev]
+        if gain <= 0:
+            continue
+        window = [p for p in s["posts"] if prev <= p.get("date", "") <= day and p.get("metrics")]
+        total = sum(p["metrics"].get("reach", 0) for p in window)
+        for p in window:
+            if total:
+                p["follows_est"] = round(p.get("follows_est", 0) + gain * p["metrics"].get("reach", 0) / total, 2)
+
+
 def update_scores(s):
+    now = time.time()
+    followers = None
     try:
-        s["followers"][today()] = graph_get(IG_USER_ID, fields="followers_count")["followers_count"]
+        followers = graph_get(IG_USER_ID, fields="followers_count")["followers_count"]
+        s["followers"][today()] = followers
     except Exception as e:
         print("Couldn't read followers:", e)
+    if "follower_log" not in s:
+        bootstrap_follows(s)
+        s["follower_log"] = []
 
-    # Instagram limits how many API calls the app can make per hour, so re-check each post at most
-    # once every 20 hours, and stop once it's 10 days old (by then its numbers are final).
+    # Instagram limits how many API calls the app can make per hour. New posts (under 3 days) are where the
+    # learning is, so re-check them every 3 hours; older ones every 20 hours, and stop at 10 days.
     cutoff = datetime.date.today() - datetime.timedelta(days=10)
+    gains = {}
     for p in s["posts"]:
         if not p.get("media_id") or datetime.date.fromisoformat(p["date"]) < cutoff:
             continue
-        if time.time() - p.get("scored_at", 0) < 20 * 3600:
+        young = now - posted_time(p) < 3 * 86400
+        if now - p.get("scored_at", 0) < (3 if young else 20) * 3600:
             continue
         try:
             m = graph_get(p["media_id"], fields="like_count,comments_count,permalink")
             metrics = {"likes": m.get("like_count", 0), "comments": m.get("comments_count", 0)}
-            try:
-                ins = graph_get(f"{p['media_id']}/insights", metric="reach,saved,shares")
-                for item in ins.get("data", []):
-                    metrics[item["name"]] = item["values"][0]["value"]
-            except Exception as e:
-                print(f"Insights unavailable for {p['media_id']}: {e}")
+            metrics.update(fetch_insights(p))
+            old = (p.get("metrics") or {}).get("reach", 0)
+            gains[p["media_id"]] = max(0, metrics.get("reach", 0) - old)
             p["metrics"] = metrics
             p["permalink"] = m.get("permalink")
-            p["score"] = reward(metrics)
-            p["scored_at"] = time.time()
+            p["scored_at"] = now
         except Exception as e:
             print(f"Couldn't score {p['media_id']}: {e}")
+
+    # Instagram doesn't say which Reel won a follower, so share each new follower between the posts that
+    # gained reach since the last check, in proportion to the reach they gained.
+    log = s["follower_log"]
+    if followers is not None:
+        if log and gains:
+            delta = followers - log[-1][1]
+            total = sum(gains.values())
+            if delta and total:
+                for p in s["posts"]:
+                    g = gains.get(p.get("media_id"), 0)
+                    if g:
+                        p["follows_est"] = round(max(0, p.get("follows_est", 0) + delta * g / total), 2)
+        if not log or gains:      # only move the baseline when the gain was shared out
+            log.append([round(now), followers])
+        s["follower_log"] = log[-500:]
+
+    for p in s["posts"]:
+        if p.get("metrics"):
+            p["score"] = reward({**p["metrics"], "follows_est": p.get("follows_est", 0)})
 
 
 # ---------------------------------------------------------------- the brain
 
+def hook_of(p):
+    first = (p.get("slides") or p.get("scenes") or [{}])[0]
+    return (first.get("title") or first.get("text") or "").replace("*", "")
+
+
+def post_line(p):
+    m = p.get("metrics") or {}
+    reach = m.get("reach", 0)
+    bits = [f"reach {reach}", f"saves {m.get('saved', 0)}", f"shares {m.get('shares', 0)}",
+            f"likes {m.get('likes', 0)}", f"comments {m.get('comments', 0)}"]
+    if p.get("follows_est") is not None:
+        rate = 1000 * p["follows_est"] / reach if reach else 0
+        bits.append(f"follows ~{p['follows_est']:.1f} ({rate:.1f} per 1k reach)")
+    if m.get("ig_reels_avg_watch_time"):
+        bits.append(f"avg watch {m['ig_reels_avg_watch_time'] / 1000:.1f}s")
+    if m.get("reels_skip_rate") is not None:
+        bits.append(f"skip rate {m['reels_skip_rate']}%")
+    kind = p.get("format") or "?"
+    if p.get("trial"):
+        kind += " (TRIAL: non-followers only)"
+    extra = f" | concept: {p['concept']}" if p.get("concept") else ""
+    if p.get("series"):
+        extra += f" | series: {p['series']}"
+    return (f"- {p['date']} | {kind} | hook: {hook_of(p)!r}{extra} | SCORE {p.get('score')} | "
+            + ", ".join(bits) + f" | theme: {p.get('theme')} | was testing: {str(p.get('hypothesis'))[:220]}")
+
+
+def follower_story(s):
+    days = sorted(s.get("followers", {}))
+    if not days:
+        return ""
+    rows = []
+    for prev, day in zip(days, days[1:]):
+        if day < days[-1] and len(days) > 8 and day < days[-8]:
+            continue
+        posted = [p for p in s["posts"] if p.get("date") == day]
+        rows.append(f"  {day}: {s['followers'][day]} followers ({s['followers'][day] - s['followers'][prev]:+d}); "
+                    f"posts planned that day: {len(posted)}, their reach so far: "
+                    f"{sum((p.get('metrics') or {}).get('reach', 0) for p in posted)}")
+    reach = sum((p.get("metrics") or {}).get("reach", 0) for p in s["posts"][-15:])
+    won = sum(p.get("follows_est", 0) for p in s["posts"][-15:])
+    rate = f"{1000 * won / reach:.1f}" if reach else "?"
+    g = CONFIG.get("goal", {})
+    goal = ""
+    if g:
+        left = g["followers"] - s["followers"][days[-1]]
+        goal = (f"\nGOAL: {g['followers']} followers by {g['by']}. Now {s['followers'][days[-1]]}, so {left} to go. "
+                f"Over the last 15 posts, about {rate} follows per 1,000 reach.")
+    return "FOLLOWERS BY DAY (UTC):\n" + "\n".join(rows) + goal
+
+
 def scoreboard(s):
-    mature_cutoff = datetime.date.today() - datetime.timedelta(days=2)
-    scored = [p for p in s["posts"] if "score" in p and datetime.date.fromisoformat(p["date"]) <= mature_cutoff]
+    now = time.time()
+    scored = [p for p in s["posts"] if "score" in p and now - posted_time(p) >= 20 * 3600]
     scored.sort(key=lambda p: p["score"], reverse=True)
-
-    def line(p):
-        first = (p.get("slides") or p.get("scenes") or [{}])[0]
-        hook = first.get("title") or first.get("text") or ""
-        return (f"- {p['date']} | {p.get('format')} | theme: {p.get('theme')} | "
-                f"hook: {hook!r} | SCORE {p['score']} | "
-                f"{p.get('metrics')} | was testing: {p.get('hypothesis')}")
-
+    growing = [p for p in s["posts"] if "score" in p and now - posted_time(p) < 20 * 3600]
     parts = []
     if scored:
-        parts.append("BEST POSTS:\n" + "\n".join(line(p) for p in scored[:8]))
-        parts.append("WORST POSTS:\n" + "\n".join(line(p) for p in scored[-5:]))
+        parts.append("BEST POSTS:\n" + "\n".join(post_line(p) for p in scored[:8]))
+        parts.append("WORST POSTS:\n" + "\n".join(post_line(p) for p in scored[-5:]))
     else:
         parts.append("No scored posts yet. You are just starting: explore different formats and themes.")
-    recent = s["posts"][-10:]
+    if growing:
+        parts.append("STILL GROWING (under 20 hours old, numbers will rise):\n" +
+                     "\n".join(post_line(p) for p in growing))
+    recent = s["posts"][-12:]
     if recent:
-        parts.append("LAST 10 POSTS (don't repeat these):\n" +
+        parts.append("LAST 12 POSTS (don't repeat these):\n" +
                      "\n".join(f"- {p['date']}: {p.get('theme')}" for p in recent))
-    if s["followers"]:
-        days = sorted(s["followers"])
-        parts.append(f"FOLLOWERS: {s['followers'][days[0]]} on {days[0]} -> "
-                     f"{s['followers'][days[-1]]} on {days[-1]}")
+    story = follower_story(s)
+    if story:
+        parts.append(story)
     return "\n\n".join(parts)
 
 
-def reel_format():
+REEL_CONCEPTS = [
+    "Fix list: 3 habits or mistakes and the fix for each (the best post so far: 3 amateur habits, 1,357 reach)",
+    "Rescue trick: a panic moment mid-set and the one move that saves it (panic loop: 998 reach)",
+    "Stop doing this: the common move, why it sounds bad, the better move",
+    "Beginner vs pro: the same moment played two ways, one scene each, then the difference",
+    "Myth vs truth: something beginners believe and what actually works",
+    "Guess what's wrong: describe a mix going bad, make them guess, then reveal the cause and the fix",
+    "Learn it in 20 seconds: one move with exact counts and knob positions, fast",
+    "One control, three uses: everything one knob or button can do",
+    "POV: your first gig and something goes wrong, and what you do in the next 8 bars",
+    "Series episode: part of a named series (like 'Fix my mix', 'Day N of learning to DJ'), ending on what's next",
+]
+
+
+def reel_format(trial=False):
     visuals = "\n".join(f"    {k}: {v}" for k, v in reel.ACTIONS.items())
+    concepts = "\n".join(f"  - {c}" for c in REEL_CONCEPTS)
+    if trial:
+        slot = """THIS SLOT IS A TRIAL REEL. Instagram shows it ONLY to non-followers, and it stays off the profile grid
+unless it performs well (then it graduates to the profile by itself). So it's the place for bold experiments:
+a concept, hook style, pace or topic you haven't tried yet, or a sharp twist on a winner. Be braver here than in
+a main Reel, but keep it useful and true. Say exactly what you're testing in the hypothesis."""
+    else:
+        slot = """THIS SLOT IS A MAIN REEL: it goes to followers and strangers and stays on the profile grid, where people decide
+whether to follow. Lean on what's proven to win reach AND follows (about 70%), with one deliberate change to test."""
     return f"""THE FORMAT: every post is a Reel, a 20-30 second animated lesson with a voiceover and a light house beat.
 Each scene plays over a 3D animation of the Cue Point controller (or a 2D diagram) that you pick with "action":
 {visuals}
@@ -190,9 +328,21 @@ Each scene plays over a 3D animation of the Cue Point controller (or a 2D diagra
   rule, shown on a yellow card.
 - Write the voice like a real DJ talking to a friend: contractions, short sentences, nothing to read aloud
   that's a symbol or hashtag. Many people watch muted, so the on-screen text must make sense alone.
+
+{slot}
+
+CONCEPTS (pick one, or invent a better one, and name it in "concept"; vary them and learn which win):
+{concepts}
+
+FOLLOWS: the end card shows "FOLLOW @cuepoint.daily" with your "follow_line" under it: max 6 words giving a
+real reason to follow, like "A new fix every day" or "Part 2 tomorrow: the bass swap". The last scene's voice can
+end with a short spoken version of it. A "series" post promises what the next part covers; set "series" to
+"Series name, part N" (or "" if it isn't one). Only promise a next part you'll actually make: open series are
+listed for you and get finished in the next main Reels.
 Return ONLY a JSON object, no other text:
 {{"lessons": ["..."],
-  "post": {{"theme": "...", "scenes": [{{"text": "...", "voice": "...", "action": "...", "label": "..."}}],
+  "post": {{"theme": "...", "concept": "...", "series": "...", "follow_line": "...",
+           "scenes": [{{"text": "...", "voice": "...", "action": "...", "label": "..."}}],
            "caption": "...", "hashtags": ["#..."], "hypothesis": "what this post tests"}}}}"""
 
 
@@ -202,14 +352,14 @@ def reel_schema():
              "properties": {"text": {"type": "string"}, "voice": {"type": "string"},
                             "action": {"type": "string", "enum": list(reel.ACTIONS)},
                             "label": {"type": "string"}}}
+    text = {"type": "string"}
     post = {"type": "object", "additionalProperties": False,
-            "required": ["theme", "scenes", "caption", "hashtags", "hypothesis"],
-            "properties": {"theme": {"type": "string"}, "scenes": {"type": "array", "items": scene},
-                           "caption": {"type": "string"},
-                           "hashtags": {"type": "array", "items": {"type": "string"}},
-                           "hypothesis": {"type": "string"}}}
+            "required": ["theme", "concept", "series", "follow_line", "scenes", "caption", "hashtags", "hypothesis"],
+            "properties": {"theme": text, "concept": text, "series": text, "follow_line": text,
+                           "scenes": {"type": "array", "items": scene},
+                           "caption": text, "hashtags": {"type": "array", "items": text}, "hypothesis": text}}
     return {"type": "object", "additionalProperties": False, "required": ["lessons", "post"],
-            "properties": {"lessons": {"type": "array", "items": {"type": "string"}}, "post": post}}
+            "properties": {"lessons": {"type": "array", "items": text}, "post": post}}
 
 
 CAROUSEL_CONCEPTS = [
@@ -307,10 +457,27 @@ def usage_cost(resp):
     return cost_of(resp.usage.input_tokens, resp.usage.output_tokens)
 
 
-def think(s, kind="reel"):
+def open_series(s):
+    """Series whose latest part went out in the last 4 days, with what was promised next."""
+    latest = {}
+    for p in s["posts"]:
+        name = (p.get("series") or "").rsplit(",", 1)[0].strip()
+        if name:
+            latest[name] = p
+    cutoff = (datetime.date.today() - datetime.timedelta(days=4)).isoformat()
+    return [f"{p['series']} went out {p['date']}; it promised: {p.get('follow_line') or 'a next part'}"
+            for p in latest.values() if p["date"] >= cutoff]
+
+
+def think(s, kind="reel", trial=False):
     a = CONFIG["account"]
     system = f"""You are an autonomous agent that fully runs one Instagram account and is trying to grow it.
-Your reward is engagement on your posts: score = {json.dumps(CONFIG['reward_weights'])} (metric x weight, summed).
+The goal is FOLLOWERS. Followers come from strangers who see a Reel, like it enough to check the profile,
+and follow because they want more. So two things matter: reach (a hook that stops the scroll, a video people
+watch to the end, save and send to a friend) and conversion (a clear reason to follow: a series, a promise of
+more, an account that's obviously the place for this).
+Your reward per post: score = {json.dumps(CONFIG['reward_weights'])} (metric x weight, summed).
+"follows_est" is your share of the new followers, estimated from the reach each post gained while they arrived.
 Higher score = better. You learn by studying which of your past posts scored high or low.
 
 ACCOUNT
@@ -323,16 +490,24 @@ HOW YOU WORK
 - Look at the evidence. Keep a short list of lessons (max 12) about what works and what doesn't FOR THIS ACCOUNT.
   Only keep lessons the scores support; drop ones the data contradicts or that no longer apply.
 - About 70% of the time, build on what's working. About 30% of the time, test something new. Say what you're testing.
-- Never invent fake stats, quotes or claims. No engagement bait like "comment YES".
+- Never invent fake stats, quotes or claims. No engagement bait like "comment YES" (an honest reason to follow is fine).
 
-{reel_format() if kind == "reel" else carousel_format()}"""
+{reel_format(trial) if kind == "reel" else carousel_format()}"""
 
     user = f"Today is {today()}.\n\nYOUR CURRENT LESSONS:\n" + \
            ("\n".join(f"- {l}" for l in s["lessons"]) or "(none yet)") + \
            f"\n\n{scoreboard(s)}\n\n"
     if kind == "reel":
         user += ("Note: every Reel now has 3D controller animation, so lessons about the old plain formats "
-                 "are history. Reels before 2026-12-25 were plain text on black.\n\n")
+                 "are history. Reels before 2026-12-25 were plain text on black. Follow estimates start "
+                 "2026-12-27 (earlier ones are a rough split of each day's gain).\n")
+        recent = [p["concept"] for p in s["posts"] if p.get("format") == "reel" and p.get("concept")][-6:]
+        user += f"Recent Reel concepts: {'; '.join(recent) or 'none recorded yet'}\n"
+        series = open_series(s)
+        if series and not trial:
+            user += "OPEN SERIES (deliver the next part soon, in a main Reel):\n" + \
+                    "\n".join(f"- {x}" for x in series) + "\n"
+        user += "\n"
     else:
         recent = [p["concept"] for p in s["posts"] if p.get("concept")][-5:]
         user += ("Note: this slot is a CAROUSEL in the new 3D design. Reels still go out three times a day "
@@ -525,11 +700,11 @@ def make_carousel(slides, stem):
     return render(plain, stem)
 
 
-def make_reel(scenes, stem):
+def make_reel(scenes, stem, follow_line=""):
     """The 3D + animated reel; if that fails for any reason, the plain text reel so the post still goes out."""
     if reel.clips_ready():
         try:
-            return reel.render(scenes, stem, IMG_DIR, CONFIG).relative_to(ROOT).as_posix()
+            return reel.render(scenes, stem, IMG_DIR, CONFIG, follow_line).relative_to(ROOT).as_posix()
         except Exception as e:
             print(f"3D reel failed, falling back to the plain reel: {e}")
     plain = [{**sc, "text": sc["text"].replace("*", "")} for sc in scenes]
@@ -586,20 +761,67 @@ def carousel_slot(s):
     return slot
 
 
+def quiet_now():
+    """Late at night nothing goes out, retries included: it waits for the morning."""
+    q = CONFIG.get("quiet_hours_local")
+    if not q:
+        return False
+    now, start, end = local_now().time(), datetime.time.fromisoformat(q[0]), datetime.time.fromisoformat(q[1])
+    return now >= start or now < end if start > end else start <= now < end
+
+
+def trials_paused(s):
+    return time.time() < s.get("trials_paused_until", 0)
+
+
+def trial_slot(s):
+    """'2026-12-27#trial0' when a trial Reel is due: up to N a day inside the trial window, a few hours apart.
+    Trial Reels go only to non-followers, so they're extra shots at reach that don't crowd the grid."""
+    c = CONFIG.get("trials", {})
+    if not c.get("enabled") or trials_paused(s):
+        return None
+    now = local_now()
+    if not datetime.time.fromisoformat(c.get("start_local", "09:00")) <= now.time() < \
+            datetime.time.fromisoformat(c.get("until_local", "22:30")):
+        return None
+    day = now.date().isoformat()
+    done = [p for p in s["posts"] if str(p.get("slot", "")).startswith(f"{day}#trial")]
+    tried = done + [x for x in s.get("skipped_slots", []) if x.startswith(f"{day}#trial")]
+    if len(tried) >= c.get("per_day", 2):
+        return None
+    last = max((posted_time(p) for p in s["posts"] if "#trial" in str(p.get("slot", ""))), default=0)
+    if time.time() - last < c.get("min_gap_hours", 2) * 3600:
+        return None
+    for n in range(c.get("per_day", 2)):
+        slot = f"{day}#trial{n}"
+        if slot_free(s, slot):
+            return slot
+    return None
+
+
 def next_slot(s):
-    """(slot, kind) of the post that's due now, or (None, None). Reel times first, then the carousel."""
+    """(slot, kind) of the post that's due now, or (None, None): the Reel times first, then the carousel,
+    then a trial Reel."""
+    if quiet_now():
+        return None, None
     slot = current_slot()
     if slot and slot_free(s, slot):
         return slot, ("reel" if reel_due(s) else "carousel")
     slot = carousel_slot(s)
     if slot:
         return slot, "carousel"
+    slot = trial_slot(s)
+    if slot:
+        return slot, "trial"
     return None, None
 
 
 def due():
     """Exit 10 if this run should post (a posting time passed with no post yet, or a retry is due)."""
     s = load_state()
+    if quiet_now():
+        print("Quiet hours: nothing goes out until morning.")
+        return
     p = s.get("pending")
     if p:
         if time.time() - p.get("failed_at", 0) > 3600:
@@ -660,7 +882,7 @@ def plan():
             print("Nothing due right now.")
             save_state(s)
             return
-        data = think(s, kind)
+        data = think(s, "reel" if kind == "trial" else kind, trial=kind == "trial")
 
     def skip(why):
         # Don't come back every hour for the same slot (each try can cost money); wait for the next one.
@@ -677,12 +899,16 @@ def plan():
     stem = f"{today()}_{len(s['posts'])}"
     pending = {"date": today(), "slot": slot, "theme": post.get("theme"), "caption": caption[:2200],
                "hypothesis": post.get("hypothesis")}
-    if kind == "reel":
+    if kind in ("reel", "trial"):
         scenes = clean_scenes(post.get("scenes") or [])
         if len(scenes) < 2:
             return skip("The answer had no usable scenes; skipping this slot.")
-        pending.update(format="reel", scenes=scenes, video=make_reel(scenes, stem))
-        what = f"reel, {len(scenes)} scenes: " + ", ".join(sc["action"] for sc in scenes)
+        follow = str(post.get("follow_line") or "").strip()[:48]
+        pending.update(format="reel", trial=kind == "trial", concept=post.get("concept") or None,
+                       series=str(post.get("series") or "").strip() or None, follow_line=follow or None,
+                       scenes=scenes, video=make_reel(scenes, stem, follow))
+        what = (("trial " if kind == "trial" else "") + f"reel, {len(scenes)} scenes: "
+                + ", ".join(sc["action"] for sc in scenes))
     else:
         slides = carousel.clean(post.get("slides") or [], CONFIG.get("carousels", {}).get("max_slides", 8))
         if len(slides) < 3:
@@ -695,6 +921,84 @@ def plan():
     print(f"Planned: {post.get('theme')} ({what}). Testing: {post.get('hypothesis')}")
 
 
+def publish_container(container, base=GRAPH):
+    """media_publish, retried: Instagram sometimes says 'Media ID is not available' for a container that's
+    ready. Before each retry, check the container wasn't published after all, so nothing goes out twice."""
+    for attempt in range(4):
+        try:
+            return graph_post(f"{IG_USER_ID}/media_publish", base=base, creation_id=container)["id"]
+        except RuntimeError as e:
+            print(f"Publish attempt {attempt + 1} failed: {e}")
+            time.sleep(25)
+            status = graph_get(container, fields="status_code").get("status_code")
+            if status == "PUBLISHED":
+                return recover_media_id()
+            if attempt == 3 or status in ("ERROR", "EXPIRED"):
+                raise
+
+
+def recover_media_id():
+    """The container went out even though Instagram reported an error: find the post it made (the newest one,
+    if it's under 3 hours old). None if it can't be found; the post is still recorded, just not scored."""
+    for item in graph_get(f"{IG_USER_ID}/media", fields="id,timestamp", limit=1).get("data", []):
+        made = datetime.datetime.strptime(item["timestamp"], "%Y-%m-%dT%H:%M:%S%z").timestamp()
+        if time.time() - made < 3 * 3600:
+            return item["id"]
+    print("Published, but couldn't find the new post's id.")
+    return None
+
+
+def remember_container(container, api, trial=None):
+    """Save the container on the pending post, so a retry reuses it instead of posting a second copy."""
+    s = load_state()
+    if s.get("pending"):
+        s["pending"].update(container=container, container_api="new" if api == GRAPH_NEW else "old", trial=trial)
+        save_state(s)
+
+
+def earlier_container(p):
+    """(container, api, status) of a container an earlier try of this post made, or None."""
+    c = p.get("container")
+    if not c:
+        return None
+    try:
+        status = graph_get(c, fields="status_code").get("status_code")
+    except Exception as e:
+        print(f"Couldn't check the earlier container {c}: {e}")
+        return None
+    if status in ("ERROR", "EXPIRED", None):
+        return None
+    return c, (GRAPH_NEW if p.get("container_api") == "new" else GRAPH), status
+
+
+def reel_container(p, url):
+    """A Reel container; a trial Reel (non-followers only) when the post is a trial. If Instagram won't make a
+    trial (the account isn't eligible yet, say), post it as a normal Reel and pause trials for 3 days."""
+    common = dict(media_type="REELS", video_url=url, caption=p["caption"], is_ai_generated="true")
+    if p.get("trial"):
+        strategy = CONFIG.get("trials", {}).get("graduation", "SS_PERFORMANCE")
+        trial = json.dumps({"graduation_strategy": strategy})
+        try:
+            try:
+                cid = graph_post(f"{IG_USER_ID}/media", base=GRAPH_NEW, trial_params=trial, **common)["id"]
+            except RuntimeError as e:
+                if "is_ai_generated" not in str(e):
+                    raise
+                # the newer API version may not know this flag; don't let it block the trial
+                lean = {k: v for k, v in common.items() if k != "is_ai_generated"}
+                cid = graph_post(f"{IG_USER_ID}/media", base=GRAPH_NEW, trial_params=trial, **lean)["id"]
+            return cid, GRAPH_NEW
+        except RuntimeError as e:
+            print(f"Instagram wouldn't make a trial Reel ({e}); posting it as a normal Reel.")
+            s = load_state()
+            s["trials_paused_until"] = time.time() + 3 * 86400
+            s["trials_error"] = str(e)[:300]
+            save_state(s)
+            p["trial"] = False
+            p["trial_error"] = str(e)[:300]
+    return graph_post(f"{IG_USER_ID}/media", **common)["id"], GRAPH
+
+
 def publish():
     s = load_state()
     p = s.get("pending")
@@ -702,34 +1006,46 @@ def publish():
         print("Nothing to publish.")
         return
     base = CONFIG["image_base_url"].rstrip("/")
-    if p.get("video"):
-        # Reel: synthetic voiceover, so it's labeled as AI-generated
-        container = graph_post(f"{IG_USER_ID}/media", media_type="REELS",
-                               video_url=f"{base}/{p['video']}", caption=p["caption"],
-                               is_ai_generated="true")["id"]
-        wait_until_ready(container, tries=12, every=30)
-        p["media_id"] = graph_post(f"{IG_USER_ID}/media_publish", creation_id=container)["id"]
-        s["posts"].append(p)
-        s["pending"] = None
-        save_state(s)
-        print(f"Posted reel! media id {p['media_id']}")
-        return
-    urls = [f"{base}/{img}" for img in p["images"]]
-    if len(urls) == 1:
-        container = graph_post(f"{IG_USER_ID}/media", image_url=urls[0], caption=p["caption"])["id"]
+    earlier = earlier_container(p)
+    if earlier and earlier[2] == "PUBLISHED":
+        print("An earlier try already went out; recording it instead of posting again.")
+        media_id = recover_media_id()
     else:
-        # Instagram caps API calls per hour, so check on each item slowly instead of every few seconds.
-        kids = [graph_post(f"{IG_USER_ID}/media", image_url=u, is_carousel_item="true")["id"] for u in urls]
-        for k in kids:
-            wait_until_ready(k, tries=12, every=10)
-        container = graph_post(f"{IG_USER_ID}/media", media_type="CAROUSEL",
-                               children=",".join(kids), caption=p["caption"])["id"]
-    wait_until_ready(container, tries=12, every=10)
-    p["media_id"] = graph_post(f"{IG_USER_ID}/media_publish", creation_id=container)["id"]
+        if earlier:
+            container, api = earlier[0], earlier[1]
+            print(f"Reusing container {container} from an earlier try.")
+        elif p.get("video"):
+            # Reel: synthetic voiceover, so it's labeled as AI-generated
+            container, api = reel_container(p, f"{base}/{p['video']}")
+            remember_container(container, api, p.get("trial"))
+        else:
+            container, api = feed_container(p, base), GRAPH
+            remember_container(container, api)
+        wait_until_ready(container, tries=12, every=30 if p.get("video") else 10)
+        time.sleep(10)
+        media_id = publish_container(container, api)
+    p["media_id"] = media_id
+    p["posted_ts"] = round(time.time())
+    for k in ("container", "container_api", "attempts", "failed_at", "error"):
+        p.pop(k, None)
+    s = load_state()   # reel_container may have saved a trial pause
     s["posts"].append(p)
     s["pending"] = None
     save_state(s)
-    print(f"Posted! media id {p['media_id']}")
+    kind = "trial reel" if p.get("trial") else ("reel" if p.get("video") else p.get("format", "post"))
+    print(f"Posted {kind}! media id {media_id}")
+
+
+def feed_container(p, base):
+    urls = [f"{base}/{img}" for img in p["images"]]
+    if len(urls) == 1:
+        return graph_post(f"{IG_USER_ID}/media", image_url=urls[0], caption=p["caption"])["id"]
+    # Instagram caps API calls per hour, so check on each item slowly instead of every few seconds.
+    kids = [graph_post(f"{IG_USER_ID}/media", image_url=u, is_carousel_item="true")["id"] for u in urls]
+    for k in kids:
+        wait_until_ready(k, tries=12, every=10)
+    return graph_post(f"{IG_USER_ID}/media", media_type="CAROUSEL",
+                      children=",".join(kids), caption=p["caption"])["id"]
 
 
 def publish_safely():

@@ -395,9 +395,31 @@ def _top_gradient():
     return grad
 
 
+def follow_card(line):
+    """End card under the rule: 'FOLLOW @cuepoint.daily' and a one-line reason to follow."""
+    big, small = font(50), font(36, bold=False)
+    head = [("FOLLOW ", WHITE), ("@cuepoint.daily", YELLOW)]
+    head_w = sum(big.getlength(s) for s, _ in head)
+    sub = (line or "").strip()
+    while sub and small.getlength(sub) > W - 2 * M - 120:
+        sub = sub.rsplit(" ", 1)[0] if " " in sub else sub[:-1]
+    h = 104 + (56 if sub else 0)
+    card = rounded((int(max(head_w, small.getlength(sub)) + 96), h), 30, (10, 10, 12, 225))
+    d = ImageDraw.Draw(card)
+    d.rounded_rectangle([0, 0, card.width - 1, card.height - 1], 30, outline=YELLOW, width=4)
+    x = (card.width - head_w) / 2
+    for s, fill in head:
+        d.text((x, 30), s, font=big, fill=fill)
+        x += big.getlength(s)
+    if sub:
+        d.text(((card.width - small.getlength(sub)) / 2, 98), sub, font=small, fill=(235, 235, 235, 255))
+    return card
+
+
 class Overlay:
-    def __init__(self, arts):
+    def __init__(self, arts, follow_line=""):
         self.arts = arts
+        self.follow = follow_card(follow_line)
         self.grad = _top_gradient()
         self.brand, _ = text_sprite("CUE POINT", font(34), YELLOW, shadow=False)
         self.counters = [text_sprite(f"{a.i + 1}/{a.total}", font(32), (255, 255, 255, 170), shadow=False)[0]
@@ -413,6 +435,7 @@ class Overlay:
             getattr(self, f"_dia_{art.action}")(img, art, lt)
         if art.is_rule:
             self._rule(img, art, lt)
+            self._follow(img, art, lt)
         else:
             self._headline(img, art, lt)
         self._label(img, art, lt)
@@ -463,6 +486,16 @@ class Overlay:
         paste(img, art.card["tag"], M - 26, 300 - 26, clamp(lt / 0.3))
         paste(img, card, W / 2 - card.width / 2, 370 + (art.card["card"].height - card.height) / 2,
               clamp(lt / 0.15))
+
+    def _follow(self, img, art, lt):
+        p = ease_out_cubic(clamp((lt - 0.45) / 0.35))
+        if p <= 0:
+            return
+        top = 370 + art.card["card"].height + 60
+        if art.label is not None and art.action not in DIAGRAM_ACTIONS:
+            top += art.label.height + 10
+        top = min(top, 1150 - self.follow.height)       # stay clear of the captions
+        paste(img, self.follow, W / 2 - self.follow.width / 2, top + 40 * (1 - p), p)
 
     def _label(self, img, art, lt):
         if art.label is None or art.action in DIAGRAM_ACTIONS:
@@ -603,7 +636,7 @@ def clip_for(action):
     return CLIP_DIR / "overview.mp4", action in DIAGRAM_ACTIONS
 
 
-def render(scenes, stem, out_dir, cfg):
+def render(scenes, stem, out_dir, cfg, follow_line=""):
     """Render the reel. Returns the path of the MP4."""
     reels_cfg = cfg.get("reels", {})
     build = ROOT / "build" / stem
@@ -626,7 +659,7 @@ def render(scenes, stem, out_dir, cfg):
     build_music_track(total, starts[1:], music_path)
 
     overlay = Overlay([SceneArt(sc, i, len(scenes), starts[i], durs[i], voice_durs[i])
-                       for i, sc in enumerate(scenes)])
+                       for i, sc in enumerate(scenes)], follow_line)
 
     # background: one Blender clip per scene, sped up a little for short scenes so the move lands
     inputs, filters = [], []

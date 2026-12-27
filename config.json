@@ -5,6 +5,10 @@
     "voice": "Like a DJ friend who's a few years ahead of you: confident, casual, specific, zero fluff. Short punchy lines. Concrete steps over vague advice.",
     "never": "No politics, no swearing, no drug or alcohol references, no trashing other DJs or genres, never mention the owner's real name, school or location, never claim to have played specific venues or festivals, no fake stats."
   },
+  "goal": {
+    "followers": 50,
+    "by": "2026-12-29"
+  },
   "model": "claude-fable-5-2",
   "effort": "high",
   "fallbacks": "default",
@@ -19,8 +23,10 @@
     "likes": 1,
     "comments": 3,
     "saved": 5,
-    "shares": 6,
-    "reach": 0.05
+    "shares": 8,
+    "reach": 0.05,
+    "follows": 25,
+    "follows_est": 25
   },
   "colors": {
     "background": "#111111",
@@ -48,5 +54,18 @@
     "until_local": "21:00",
     "every_days": 2,
     "max_slides": 8
+  },
+  "graph_api_version_new": "v27.0",
+  "quiet_hours_local": [
+    "23:00",
+    "07:00"
+  ],
+  "trials": {
+    "enabled": true,
+    "per_day": 2,
+    "start_local": "09:00",
+    "until_local": "22:30",
+    "min_gap_hours": 2,
+    "graduation": "SS_PERFORMANCE"
   }
 }
