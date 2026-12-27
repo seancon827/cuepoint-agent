@@ -14,7 +14,7 @@
     "2026-12-24": 0.156944,
     "2026-12-25": 0.15086,
     "2026-12-26": 0.39484,
-    "2026-12-27": 0.308816
+    "2026-12-27": 0.529672
   },
   "posts": [
     {
@@ -245,7 +245,8 @@
         "shares": 0
       },
       "permalink": "https://www.instagram.com/reel/Dg9Or_aNrc2/",
-      "score": 19.3
+      "score": 35.8,
+      "follows_est": 0.66
     },
     {
       "date": "2026-12-16",
@@ -290,8 +291,9 @@
         "shares": 0
       },
       "permalink": "https://www.instagram.com/reel/Dg_Yqb1iR50/",
-      "score": 5.25,
-      "scored_at": 1798256077.5133767
+      "score": 21.5,
+      "scored_at": 1798256077.5133767,
+      "follows_est": 0.65
     },
     {
       "date": "2026-12-16",
@@ -340,8 +342,9 @@
         "shares": 0
       },
       "permalink": "https://www.instagram.com/reel/DhBm7y_hLRZ/",
-      "score": 8.5,
-      "scored_at": 1798256078.143203
+      "score": 25.75,
+      "scored_at": 1798256078.143203,
+      "follows_est": 0.69
     },
     {
       "date": "2026-12-17",
@@ -1036,8 +1039,9 @@
         "shares": 0
       },
       "permalink": "https://www.instagram.com/reel/DhVuEYpqpRZ/",
-      "score": 26.6,
-      "scored_at": 1798331981.9214988
+      "score": 101.6,
+      "scored_at": 1798331981.9214988,
+      "follows_est": 3.0
     },
     {
       "date": "2026-12-25",
@@ -1079,11 +1083,15 @@
         "comments": 0,
         "reach": 99,
         "saved": 0,
-        "shares": 0
+        "shares": 0,
+        "views": 118,
+        "ig_reels_avg_watch_time": 5351,
+        "reels_skip_rate": 72.4
       },
       "permalink": "https://www.instagram.com/reel/DhYV0RhpX71/",
-      "score": 4.95,
-      "scored_at": 1798331982.3766067
+      "score": 8.7,
+      "scored_at": 1798398604.3790798,
+      "follows_est": 0.15
     },
     {
       "date": "2026-12-26",
@@ -1133,15 +1141,19 @@
       "video": "images/2026-12-26_24.mp4",
       "media_id": "18175371136480581",
       "metrics": {
-        "likes": 16,
+        "likes": 19,
         "comments": 0,
-        "reach": 1357,
-        "saved": 20,
-        "shares": 1
+        "reach": 1434,
+        "saved": 24,
+        "shares": 1,
+        "views": 1741,
+        "ig_reels_avg_watch_time": 15878,
+        "reels_skip_rate": 48.2
       },
       "permalink": "https://www.instagram.com/reel/DhZZxZrhW8H/",
-      "score": 189.85,
-      "scored_at": 1798301885.8325555
+      "score": 338.2,
+      "scored_at": 1798398604.3790798,
+      "follows_est": 4.78
     },
     {
       "date": "2026-12-26",
@@ -1191,15 +1203,19 @@
       "video": "images/2026-12-26_25.mp4",
       "media_id": "18136513813697093",
       "metrics": {
-        "likes": 0,
+        "likes": 7,
         "comments": 0,
-        "reach": 161,
-        "saved": 2,
-        "shares": 0
+        "reach": 555,
+        "saved": 4,
+        "shares": 0,
+        "views": 687,
+        "ig_reels_avg_watch_time": 10616,
+        "reels_skip_rate": 44.7
       },
       "permalink": "https://www.instagram.com/reel/DhaxHoCBCgf/",
-      "score": 18.05,
-      "scored_at": 1798318206.3116183
+      "score": 69.0,
+      "scored_at": 1798398604.3790798,
+      "follows_est": 0.57
     },
     {
       "date": "2026-12-26",
@@ -1255,15 +1271,19 @@
       "video": "images/2026-12-26_26.mp4",
       "media_id": "18197718229406017",
       "metrics": {
-        "likes": 10,
+        "likes": 12,
         "comments": 0,
-        "reach": 998,
-        "saved": 8,
-        "shares": 1
+        "reach": 1071,
+        "saved": 11,
+        "shares": 1,
+        "views": 1299,
+        "ig_reels_avg_watch_time": 9292,
+        "reels_skip_rate": 44.3
       },
       "permalink": "https://www.instagram.com/reel/DhbQOZUuFhb/",
-      "score": 105.9,
-      "scored_at": 1798331982.7732246
+      "score": 216.3,
+      "scored_at": 1798398604.3790798,
+      "follows_est": 3.51
     },
     {
       "date": "2026-12-27",
@@ -1358,22 +1378,34 @@
         "images/2026-12-27_27_8.jpg"
       ],
       "media_id": "18122421323110515",
-      "posted_ts": 1798381815
+      "posted_ts": 1798381815,
+      "metrics": {
+        "likes": 0,
+        "comments": 0,
+        "reach": 0,
+        "saved": 0,
+        "shares": 0,
+        "follows": 0,
+        "profile_visits": 0
+      },
+      "permalink": "https://www.instagram.com/p/DhdJTHvDkkb/",
+      "scored_at": 1798398604.3790798,
+      "score": 0.0
     }
   ],
   "lessons": [
-    "The account is 16 days old with 12 followers. Reach comes from non-followers, so the hook has to land with strangers in the first 2 seconds.",
-    "Two formats now run side by side: 3D-animation reels three times a day, and one carousel slot in the new 3D design. Old text-on-black singles and carousels reached 0-1 and say nothing about the new carousel, so judge it fresh from 12-27.",
-    "The 3D reels (EQ cutting 12-25, three beginner habits 12-26, beatmatch drift 12-26, panic loop 12-26) are still unscored. Check whether the visuals lift reach or saves over the text-on-black reels (59-171 reach).",
-    "Saves decide the score when reach is 100-170. Optimize for saves first.",
-    "Fixes for how the mix sounds win: no-intro 26.55, harmonic mixing 19.3, mistake recovery 17.95, vocal clash 16.35, gain staging 15.3, tempo change 15.0. Every save-earning post fixed an audible problem.",
-    "The best post (no-intro, 3 saves, 171 reach) had the shortest hook: the problem as a question plus a two-word command ('Track has no intro? Make one.'). Keep hooks that short and imperative.",
-    "Hooks that name what the listener hears ('sounds sour', 'messy blend', 'sounds jarring', 'volume jumps') earn saves. Pair the sound with the cause or the fix in under 8 words.",
-    "Rescue tricks for in-the-moment problems earn saves reliably (mix falling apart: 2 saves on 59 reach; no-intro: 3 on 171). A fix plus a fallback worked well.",
-    "Gig logistics checklists flopped (5.2 and 8.45, 0 saves). Habit advice also underperforms concrete technique: the practice routine got 115 reach but 0 saves.",
-    "The best structure is a pain-point hook, then 3-4 controller steps naming exact knobs and positions, then a compact one-line rule. Every post that earned saves ended on a rule. Carry this into carousels as one move per slide with bar counts.",
-    "Themes that only ran as old-format singles or carousels are untested. The mid-blend loud and muddy overlap is re-run today as a bar-by-bar carousel. Headphone cueing and filter fade can re-run once they are out of the last 10.",
-    "Still no shares or comments on any post. Quotable either/or rules have not earned a share yet. Keep testing shareable angles (a copyable bar-by-bar recipe is today's), but don't trade away saves for them."
+    "The 3D-animation reels changed the scale: they reached 555-1,434, against 59-172 for the old text-on-black reels. Judge everything against 3D reels now; the old plain formats are history.",
+    "The fix list is the best concept so far: '3 habits that make your mix sound amateur' scored 338 (1,434 reach, 24 saves, 1 share, 15.9s average watch). Three recognizable mistakes with a one-line fix each holds attention longest.",
+    "The rescue trick is second: the panic loop scored 216 (1,071 reach, 11 saves, 1 share). Its average watch was only 9.3s, so rescue reels need the fix up front and fewer steps.",
+    "A single narrow fix has a lower ceiling: beatmatch drift got 555 reach, 4 saves and about 1 follow per 1k reach. Lists and panic moments beat one-symptom lessons.",
+    "Saves track reach and score: 24 saves on the 338 post, 11 on the 216, 4 on the 69. Every save-earning post fixed an audible problem and ended on a compact rule.",
+    "Short hooks that name the problem or what the listener hears keep working ('Track ending? Loop it.', '3 habits that make your mix sound amateur'). Keep them under 8 words with the payoff in the first 2 seconds.",
+    "Skip rate is 44-48% on every 3D reel, so about half of viewers leave at the hook. Scene 1 must state the payoff straight away, and the first fix should start by second 3.",
+    "The first shares (1 each) came from the relatable habits list and the panic loop. 'We've all done this' lists and get-out-of-trouble moves are the shareable angles. Still zero comments on any post.",
+    "Conversion is the bottleneck: about 3.3 follows per 1k reach, with 14 followers against a goal of 50. Reach alone won't close that gap, so test stronger reasons to follow (a named series, a specific next-part promise).",
+    "Gig logistics checklists and habit or routine advice earned 0 saves in the old format. Stay on concrete technique with named knobs and positions.",
+    "Best structure: a pain-point hook, then 3 fixes naming exact controls, then a three-beat rule on the end card ('One vocal. Same level. Same key.').",
+    "The new 3D carousel (12-27, muddy blend bar by bar) is unscored, so judge it fresh. Old singles and carousels reached 0-1 and say nothing about it."
   ],
   "followers": {
     "2026-12-11": 0,
@@ -1390,9 +1422,53 @@
     "2026-12-24": 5,
     "2026-12-25": 5,
     "2026-12-26": 9,
-    "2026-12-27": 12
+    "2026-12-27": 14
   },
-  "pending": null,
+  "pending": {
+    "date": "2026-12-27",
+    "slot": "2026-12-27#1",
+    "theme": "Three more beginner habits that make a mix sound amateur, each with its fix: two vocals playing at once, volume jumping between tracks, and clashing keys.",
+    "caption": "Part 2 of the habits that give you away, and the fix for each.\n\n1. Two vocals at once: mix in on an instrumental part, or cut the incoming mids.\n2. Volume jumps: match the trims so both channels peak at the same spot before you blend.\n3. Clashing keys: same Camelot number, or one step up or down.\n\nOne vocal. Same level. Same key.\n\nSave this for your next practice session. Part 3 covers transition habits.\n\n#djtips #beginnerdj #djlessons #learntodj #ddjflx4 #djmixing #harmonicmixing #gainstaging #bedroomdj #djtransitions",
+    "hypothesis": "Builds on what works (70%): the fix-list concept and near-identical hook of the best post (338 score, 24 saves), with three new audible problems that each earned saves on their own in the old format (vocal clash, volume jumps, key clash) and a three-beat closing rule. Test (30%): conversion. This turns the list into a named series ('Amateur habits, part 2') with a specific next-part promise on the end card, to see whether follows per 1k reach rise above the current 3.3 while reach and saves stay near the part 1 level.",
+    "format": "reel",
+    "trial": false,
+    "concept": "Fix list",
+    "series": "Amateur habits, part 2",
+    "follow_line": "Part 3 next: transition habits",
+    "scenes": [
+      {
+        "text": "3 *more* habits that make your mix sound *amateur*",
+        "voice": "Three more habits that make your mix sound amateur.",
+        "action": "overview",
+        "label": ""
+      },
+      {
+        "text": "1. Two *vocals* at once. Cut the *mids*",
+        "voice": "One: two vocals at once. Mix in on an instrumental part, or cut the new track's mids.",
+        "action": "eq_mid",
+        "label": "MID EQ"
+      },
+      {
+        "text": "2. Volume *jumps*. Match the *trims* first",
+        "voice": "Two: the volume jumps on every swap. Set the trims so both channels peak at the same spot before you mix.",
+        "action": "trim",
+        "label": "TRIM"
+      },
+      {
+        "text": "3. Keys *clash*. Same number or *one step*",
+        "voice": "Three: clashing keys. If a blend sounds sour, check the Camelot code. Same number, or one step either side.",
+        "action": "camelot",
+        "label": "CAMELOT KEY"
+      },
+      {
+        "text": "*One vocal.* Same level. *Same key.*",
+        "voice": "One vocal. Same level. Same key. Part three's coming: three transition habits.",
+        "action": "overview",
+        "label": ""
+      }
+    ],
+    "video": "images/2026-12-27_28.mp4"
+  },
   "failed_posts": [
     {
       "date": "2026-12-23",
@@ -1519,5 +1595,11 @@
       "failed_at": 1798253863.1664972,
       "error": "Application request limit reached | Retired by hand: image posts reach ~1 person; replaced by the queued Reel."
     }
+  ],
+  "follower_log": [
+    [
+      1798398604,
+      14
+    ]
   ]
 }
