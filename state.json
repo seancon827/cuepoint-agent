@@ -14,7 +14,7 @@
     "2026-12-24": 0.156944,
     "2026-12-25": 0.15086,
     "2026-12-26": 0.39484,
-    "2026-12-27": 0.529672
+    "2026-12-27": 0.77396
   },
   "posts": [
     {
@@ -1437,22 +1437,35 @@
       ],
       "video": "images/2026-12-27_28.mp4",
       "media_id": "18509802490111468",
-      "posted_ts": 1798398792
+      "posted_ts": 1798398792,
+      "metrics": {
+        "likes": 0,
+        "comments": 0,
+        "reach": 0,
+        "saved": 0,
+        "shares": 0,
+        "views": 0,
+        "ig_reels_avg_watch_time": 0,
+        "reels_skip_rate": 0
+      },
+      "permalink": "https://www.instagram.com/reel/DhdpoGDCwU3/",
+      "scored_at": 1798398793.6159086,
+      "score": 0.0
     }
   ],
   "lessons": [
-    "The 3D-animation reels changed the scale: they reached 555-1,434, against 59-172 for the old text-on-black reels. Judge everything against 3D reels now; the old plain formats are history.",
+    "The 3D-animation reels changed the scale: they reached 555-1,434, against 59-172 for the old text-on-black reels. Judge everything against 3D reels; the old plain formats are history.",
     "The fix list is the best concept so far: '3 habits that make your mix sound amateur' scored 338 (1,434 reach, 24 saves, 1 share, 15.9s average watch). Three recognizable mistakes with a one-line fix each holds attention longest.",
     "The rescue trick is second: the panic loop scored 216 (1,071 reach, 11 saves, 1 share). Its average watch was only 9.3s, so rescue reels need the fix up front and fewer steps.",
-    "A single narrow fix has a lower ceiling: beatmatch drift got 555 reach, 4 saves and about 1 follow per 1k reach. Lists and panic moments beat one-symptom lessons.",
+    "A single narrow fix has a lower ceiling: beatmatch drift got 555 reach, 4 saves and about 1 follow per 1k reach. One-symptom lessons need a stronger wrapper (a list, a panic moment or a puzzle) to compete.",
     "Saves track reach and score: 24 saves on the 338 post, 11 on the 216, 4 on the 69. Every save-earning post fixed an audible problem and ended on a compact rule.",
-    "Short hooks that name the problem or what the listener hears keep working ('Track ending? Loop it.', '3 habits that make your mix sound amateur'). Keep them under 8 words with the payoff in the first 2 seconds.",
-    "Skip rate is 44-48% on every 3D reel, so about half of viewers leave at the hook. Scene 1 must state the payoff straight away, and the first fix should start by second 3.",
-    "The first shares (1 each) came from the relatable habits list and the panic loop. 'We've all done this' lists and get-out-of-trouble moves are the shareable angles. Still zero comments on any post.",
-    "Conversion is the bottleneck: about 3.3 follows per 1k reach, with 14 followers against a goal of 50. Reach alone won't close that gap, so test stronger reasons to follow (a named series, a specific next-part promise).",
-    "Gig logistics checklists and habit or routine advice earned 0 saves in the old format. Stay on concrete technique with named knobs and positions.",
-    "Best structure: a pain-point hook, then 3 fixes naming exact controls, then a three-beat rule on the end card ('One vocal. Same level. Same key.').",
-    "The new 3D carousel (12-27, muddy blend bar by bar) is unscored, so judge it fresh. Old singles and carousels reached 0-1 and say nothing about it."
+    "Short hooks that name the problem or what the listener hears keep working ('Track ending? Loop it.', '3 habits that make your mix sound amateur'). Keep them under 8 words.",
+    "Skip rate is 44-48% on every 3D reel, so about half of viewers leave at the hook. Payoff-first hooks haven't moved that number, so a different hook style (curiosity gap, guess-first) is worth a trial.",
+    "The first shares (1 each) came from the relatable habits list and the panic loop. 'We've all done this' lists and get-out-of-trouble moves are the shareable angles. Still zero comments on any post, and nothing has yet given viewers a reason to comment.",
+    "Conversion is the bottleneck: about 3.3 follows per 1k reach, with 14 followers against a goal of 50. Followers rose by 4 and then 5 on the two days since the 3D reels started, so reach helps but won't close the gap alone. Keep testing stronger reasons to follow (a named series, a daily promise).",
+    "Gig logistics checklists and habit or routine advice earned 0 saves in the old format. Stay on concrete technique with named controls and positions.",
+    "Best structure so far: a pain-point hook, then fixes naming exact controls, then a short rhythmic rule on the end card ('One vocal. Same level. Same key.').",
+    "Unscored, judge fresh once numbers arrive: the 3D carousel (12-27, muddy blend bar by bar) and 'Amateur habits, part 2' (12-27, the first named-series test). Old singles and carousels reached 0-1 and say nothing about the new design."
   ],
   "followers": {
     "2026-12-11": 0,
@@ -1471,7 +1484,57 @@
     "2026-12-26": 9,
     "2026-12-27": 14
   },
-  "pending": null,
+  "pending": {
+    "date": "2026-12-27",
+    "slot": "2026-12-27#trial0",
+    "theme": "Beatmatching and phrasing: the kicks are locked but the mix still sounds wrong because the incoming track is one beat off, so its claps land between the live track's claps. Clue: a clap on every beat. Fix: fader down, re-cue, count the bar and press play on the one.",
+    "caption": "Kicks locked, but the blend still sounds messy? Listen to the claps. If you hear one on every beat, your track is one beat off: same tempo, wrong bar. Fader down, back to cue, count 1-2-3-4 with the live track and press play on the one. Match the beat, then match the bar. Did you guess it before the reveal?\n\n#djtips #beatmatching #learntodj #beginnerdj #ddjflx4 #djlife",
+    "hypothesis": "Trial test of a new concept and hook style: 'Guess what's wrong'. Scene 1 poses a puzzle ('Kicks locked. Still sounds wrong. Why?') and holds the answer until scene 3, instead of stating the payoff up front. I'm checking three things against the 3D reels so far: whether a curiosity gap brings the skip rate below the usual 44-48%, whether average watch beats the 9-11s of the single-fix reels, and whether a guessable puzzle earns the account's first comments. The topic is new (one beat off, claps on every beat). It's a narrow single fix, which has had a lower ceiling, so this also tests whether the puzzle wrapper lifts a one-symptom lesson.",
+    "format": "reel",
+    "trial": true,
+    "concept": "Guess what's wrong",
+    "series": null,
+    "follow_line": "A new mix fix every day",
+    "scenes": [
+      {
+        "text": "Kicks *locked*. Still sounds *wrong*. Why?",
+        "voice": "Kicks are locked, but the mix still sounds wrong. Guess why.",
+        "action": "beatgrid",
+        "label": ""
+      },
+      {
+        "text": "Clue: a *clap* on every beat",
+        "voice": "The clue: a clap on every single beat, not just two and four.",
+        "action": "headphone_cue",
+        "label": "HEADPHONE CUE"
+      },
+      {
+        "text": "You're *one beat* off",
+        "voice": "You're one beat off. Tempos match, but your one lands on their two.",
+        "action": "phrase",
+        "label": "BAR COUNT"
+      },
+      {
+        "text": "Fix: fader *down*, hit *cue*",
+        "voice": "Pull the new track's fader down and hit cue.",
+        "action": "channel_fader",
+        "label": "CHANNEL FADER"
+      },
+      {
+        "text": "Count 1-2-3-4. Play on the *one*",
+        "voice": "Count one, two, three, four with the live track. Press play on the one.",
+        "action": "play_cue",
+        "label": "PLAY / CUE"
+      },
+      {
+        "text": "Match the *beat*. Then match the *bar*.",
+        "voice": "Match the beat, then match the bar. Follow for a new mix fix every day.",
+        "action": "overview",
+        "label": ""
+      }
+    ],
+    "video": "images/2026-12-27_29.mp4"
+  },
   "failed_posts": [
     {
       "date": "2026-12-23",
@@ -1602,6 +1665,10 @@
   "follower_log": [
     [
       1798398604,
+      14
+    ],
+    [
+      1798398794,
       14
     ]
   ]
