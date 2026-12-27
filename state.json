@@ -398,11 +398,13 @@
         "comments": 0,
         "reach": 1,
         "saved": 0,
-        "shares": 0
+        "shares": 0,
+        "follows": 0,
+        "profile_visits": 0
       },
       "permalink": "https://www.instagram.com/p/DhCF9RSIfed/",
       "score": 0.05,
-      "scored_at": 1798331975.2554646
+      "scored_at": 1798410905.9451263
     },
     {
       "date": "2026-12-17",
@@ -444,11 +446,14 @@
         "comments": 0,
         "reach": 59,
         "saved": 2,
-        "shares": 0
+        "shares": 0,
+        "views": 65,
+        "ig_reels_avg_watch_time": 5822,
+        "reels_skip_rate": 63.3
       },
       "permalink": "https://www.instagram.com/reel/DhDnR8oByp0/",
       "score": 17.95,
-      "scored_at": 1798331975.7546356
+      "scored_at": 1798410905.9451263
     },
     {
       "date": "2026-12-17",
@@ -502,11 +507,13 @@
         "comments": 0,
         "reach": 1,
         "saved": 0,
-        "shares": 0
+        "shares": 0,
+        "follows": 0,
+        "profile_visits": 0
       },
       "permalink": "https://www.instagram.com/p/DhEHdRTDzar/",
       "score": 0.05,
-      "scored_at": 1798331976.2123384
+      "scored_at": 1798410905.9451263
     },
     {
       "date": "2026-12-18",
@@ -530,11 +537,13 @@
         "comments": 0,
         "reach": 1,
         "saved": 0,
-        "shares": 0
+        "shares": 0,
+        "follows": 0,
+        "profile_visits": 0
       },
       "permalink": "https://www.instagram.com/p/DhFHejmIaNZ/",
       "score": 0.05,
-      "scored_at": 1798331976.6371863
+      "scored_at": 1798410905.9451263
     },
     {
       "date": "2026-12-18",
@@ -576,11 +585,14 @@
         "comments": 0,
         "reach": 107,
         "saved": 2,
-        "shares": 0
+        "shares": 0,
+        "views": 120,
+        "ig_reels_avg_watch_time": 5592,
+        "reels_skip_rate": 57.4
       },
       "permalink": "https://www.instagram.com/reel/DhGcTQ0zA_o/",
       "score": 16.35,
-      "scored_at": 1798331977.0656717
+      "scored_at": 1798410905.9451263
     },
     {
       "date": "2026-12-18",
@@ -604,11 +616,13 @@
         "comments": 0,
         "reach": 1,
         "saved": 0,
-        "shares": 0
+        "shares": 0,
+        "follows": 0,
+        "profile_visits": 0
       },
       "permalink": "https://www.instagram.com/p/DhG2yXelgDl/",
       "score": 0.05,
-      "scored_at": 1798331977.55802
+      "scored_at": 1798410905.9451263
     },
     {
       "date": "2026-12-19",
@@ -632,11 +646,13 @@
         "comments": 0,
         "reach": 1,
         "saved": 0,
-        "shares": 0
+        "shares": 0,
+        "follows": 0,
+        "profile_visits": 0
       },
       "permalink": "https://www.instagram.com/p/DhHNmNQmZKO/",
       "score": 0.05,
-      "scored_at": 1798331977.9869232
+      "scored_at": 1798410905.9451263
     },
     {
       "date": "2026-12-19",
@@ -678,11 +694,14 @@
         "comments": 0,
         "reach": 72,
         "saved": 1,
-        "shares": 0
+        "shares": 0,
+        "views": 78,
+        "ig_reels_avg_watch_time": 4451,
+        "reels_skip_rate": 65.8
       },
       "permalink": "https://www.instagram.com/reel/DhI9mSVRwe-/",
       "score": 8.6,
-      "scored_at": 1798331978.3709826
+      "scored_at": 1798410905.9451263
     },
     {
       "date": "2026-12-19",
@@ -706,11 +725,13 @@
         "comments": 0,
         "reach": 1,
         "saved": 0,
-        "shares": 0
+        "shares": 0,
+        "follows": 0,
+        "profile_visits": 0
       },
       "permalink": "https://www.instagram.com/p/DhJW_vpjfQm/",
       "score": 0.05,
-      "scored_at": 1798331978.7715116
+      "scored_at": 1798410905.9451263
     },
     {
       "date": "2026-12-20",
@@ -752,13 +773,16 @@
       "metrics": {
         "likes": 0,
         "comments": 0,
-        "reach": 1,
+        "reach": 2,
         "saved": 0,
-        "shares": 0
+        "shares": 0,
+        "follows": 0,
+        "profile_visits": 0
       },
       "permalink": "https://www.instagram.com/p/DhKPEpzoeir/",
-      "score": 0.05,
-      "scored_at": 1798331979.2350247
+      "score": 0.1,
+      "scored_at": 1798410905.9451263,
+      "follows_est": 0.0
     },
     {
       "date": "2026-12-20",
@@ -796,11 +820,14 @@
         "comments": 0,
         "reach": 39,
         "saved": 0,
-        "shares": 0
+        "shares": 0,
+        "views": 43,
+        "ig_reels_avg_watch_time": 4148,
+        "reels_skip_rate": 76.9
       },
       "permalink": "https://www.instagram.com/reel/DhLeJ9BTewC/",
       "score": 1.95,
-      "scored_at": 1798331979.6819644
+      "scored_at": 1798410905.9451263
     },
     {
       "date": "2026-12-21",
@@ -847,13 +874,16 @@
       "metrics": {
         "likes": 0,
         "comments": 0,
-        "reach": 1,
+        "reach": 2,
         "saved": 0,
-        "shares": 0
+        "shares": 0,
+        "follows": 0,
+        "profile_visits": 0
       },
       "permalink": "https://www.instagram.com/p/DhMRimqEc1Z/",
-      "score": 0.05,
-      "scored_at": 1798331980.190647
+      "score": 0.1,
+      "scored_at": 1798410905.9451263,
+      "follows_est": 0.0
     },
     {
       "date": "2026-12-21",
@@ -893,13 +923,17 @@
       "metrics": {
         "likes": 0,
         "comments": 0,
-        "reach": 100,
+        "reach": 101,
         "saved": 2,
-        "shares": 0
+        "shares": 0,
+        "views": 119,
+        "ig_reels_avg_watch_time": 8759,
+        "reels_skip_rate": 49.5
       },
       "permalink": "https://www.instagram.com/reel/DhOD48IKCpX/",
-      "score": 15.0,
-      "scored_at": 1798331980.6286604
+      "score": 15.05,
+      "scored_at": 1798410905.9451263,
+      "follows_est": 0.0
     },
     {
       "date": "2026-12-22",
@@ -946,13 +980,16 @@
       "metrics": {
         "likes": 0,
         "comments": 0,
-        "reach": 1,
+        "reach": 2,
         "saved": 0,
-        "shares": 0
+        "shares": 0,
+        "follows": 0,
+        "profile_visits": 0
       },
       "permalink": "https://www.instagram.com/p/DhOxGr3jNAz/",
-      "score": 0.05,
-      "scored_at": 1798331981.0450063
+      "score": 0.1,
+      "scored_at": 1798410905.9451263,
+      "follows_est": 0.0
     },
     {
       "date": "2026-12-22",
@@ -990,11 +1027,14 @@
         "comments": 0,
         "reach": 105,
         "saved": 0,
-        "shares": 0
+        "shares": 0,
+        "views": 118,
+        "ig_reels_avg_watch_time": 9272,
+        "reels_skip_rate": 56.7
       },
       "permalink": "https://www.instagram.com/reel/DhRBR_NBkTb/",
       "score": 6.25,
-      "scored_at": 1798331981.4829025
+      "scored_at": 1798410905.9451263
     },
     {
       "date": "2026-12-24",
@@ -1036,11 +1076,14 @@
         "comments": 0,
         "reach": 172,
         "saved": 3,
-        "shares": 0
+        "shares": 0,
+        "views": 209,
+        "ig_reels_avg_watch_time": 8729,
+        "reels_skip_rate": 55.5
       },
       "permalink": "https://www.instagram.com/reel/DhVuEYpqpRZ/",
       "score": 101.6,
-      "scored_at": 1798331981.9214988,
+      "scored_at": 1798410905.9451263,
       "follows_est": 3.0
     },
     {
@@ -1090,7 +1133,7 @@
       },
       "permalink": "https://www.instagram.com/reel/DhYV0RhpX71/",
       "score": 8.7,
-      "scored_at": 1798398604.3790798,
+      "scored_at": 1798410905.9451263,
       "follows_est": 0.15
     },
     {
@@ -1146,13 +1189,13 @@
         "reach": 1434,
         "saved": 24,
         "shares": 1,
-        "views": 1741,
+        "views": 1744,
         "ig_reels_avg_watch_time": 15878,
         "reels_skip_rate": 48.2
       },
       "permalink": "https://www.instagram.com/reel/DhZZxZrhW8H/",
       "score": 338.2,
-      "scored_at": 1798398604.3790798,
+      "scored_at": 1798410905.9451263,
       "follows_est": 4.78
     },
     {
@@ -1214,7 +1257,7 @@
       },
       "permalink": "https://www.instagram.com/reel/DhaxHoCBCgf/",
       "score": 69.0,
-      "scored_at": 1798398604.3790798,
+      "scored_at": 1798410905.9451263,
       "follows_est": 0.57
     },
     {
@@ -1273,16 +1316,16 @@
       "metrics": {
         "likes": 12,
         "comments": 0,
-        "reach": 1071,
+        "reach": 1073,
         "saved": 11,
         "shares": 1,
-        "views": 1299,
-        "ig_reels_avg_watch_time": 9292,
-        "reels_skip_rate": 44.3
+        "views": 1301,
+        "ig_reels_avg_watch_time": 9284,
+        "reels_skip_rate": 44.4
       },
       "permalink": "https://www.instagram.com/reel/DhbQOZUuFhb/",
-      "score": 216.3,
-      "scored_at": 1798398604.3790798,
+      "score": 216.4,
+      "scored_at": 1798410905.9451263,
       "follows_est": 3.51
     },
     {
@@ -1382,15 +1425,16 @@
       "metrics": {
         "likes": 0,
         "comments": 0,
-        "reach": 0,
+        "reach": 2,
         "saved": 0,
         "shares": 0,
         "follows": 0,
         "profile_visits": 0
       },
       "permalink": "https://www.instagram.com/p/DhdJTHvDkkb/",
-      "scored_at": 1798398604.3790798,
-      "score": 0.0
+      "scored_at": 1798410905.9451263,
+      "score": 0.1,
+      "follows_est": 0.0
     },
     {
       "date": "2026-12-27",
@@ -1439,18 +1483,19 @@
       "media_id": "18509802490111468",
       "posted_ts": 1798398792,
       "metrics": {
-        "likes": 0,
+        "likes": 8,
         "comments": 0,
-        "reach": 0,
-        "saved": 0,
-        "shares": 0,
-        "views": 0,
-        "ig_reels_avg_watch_time": 0,
-        "reels_skip_rate": 0
+        "reach": 444,
+        "saved": 11,
+        "shares": 1,
+        "views": 539,
+        "ig_reels_avg_watch_time": 10932,
+        "reels_skip_rate": 43.6
       },
       "permalink": "https://www.instagram.com/reel/DhdpoGDCwU3/",
-      "scored_at": 1798398793.6159086,
-      "score": 0.0
+      "scored_at": 1798410905.9451263,
+      "score": 120.7,
+      "follows_est": 1.1
     },
     {
       "date": "2026-12-27",
@@ -1504,7 +1549,21 @@
       "video": "images/2026-12-27_29.mp4",
       "trial_error": "Application does not have permission for this action",
       "media_id": "18200824741406362",
-      "posted_ts": 1798398971
+      "posted_ts": 1798398971,
+      "metrics": {
+        "likes": 4,
+        "comments": 0,
+        "reach": 355,
+        "saved": 0,
+        "shares": 0,
+        "views": 417,
+        "ig_reels_avg_watch_time": 9136,
+        "reels_skip_rate": 48.4
+      },
+      "permalink": "https://www.instagram.com/reel/Dhdp9u4zvVt/",
+      "scored_at": 1798410905.9451263,
+      "follows_est": 0.88,
+      "score": 43.75
     }
   ],
   "lessons": [
@@ -1536,9 +1595,77 @@
     "2026-12-24": 5,
     "2026-12-25": 5,
     "2026-12-26": 9,
-    "2026-12-27": 14
+    "2026-12-27": 16
   },
-  "pending": null,
+  "pending": {
+    "date": "2026-12-27",
+    "slot": "2026-12-27#extra30",
+    "theme": "Mistake recovery quiz: a full train wreck mid-blend. The fix is fader down and recue in your headphones, not nudging the jog or slamming the crossfader.",
+    "caption": "Mid-blend, the kicks fall apart and the whole room hears it. What do you grab?\n\nA) Nudge the jog till it locks\nB) Slam the crossfader over\nC) Fader down and recue\n\nThe answer's in the video. Here's why:\nNudging the jog only saves a little drift. In a full wreck, everyone hears you hunting for the beat. A crossfader slam drops the room into the new track mid-phrase. Pull the new track's fader down, fix the beat in your headphones, and bring it back on the next phrase.\n\nFix it in your headphones, not on the speakers.\n\nWhich did you pick before the reveal? Tell me below.\n\n#djtips #learntodj #beginnerdj #djlife #ddjflx4 #djing",
+    "hypothesis": "First quiz reel: A/B/C answers on the first frame and a 3-2-1 countdown give viewers a reason to comment their pick and stay for the reveal. Expect the first comments on the account, and a skip rate under the 44-48% of past 3D reels.",
+    "format": "reel",
+    "trial": false,
+    "concept": "3-second save quiz",
+    "series": "3-Second Save, part 1",
+    "follow_line": "Part 2 next: another 3-second save",
+    "scenes": [
+      {
+        "text": "Your mix just *train-wrecked*. What do you do?",
+        "voice": "Your mix just train-wrecked, and the whole room can hear it. What do you do?",
+        "action": "quiz",
+        "label": "",
+        "options": [
+          "Nudge the jog till it locks",
+          "Slam the crossfader over",
+          "Fader down and recue"
+        ],
+        "answer": -1
+      },
+      {
+        "text": "*3 seconds.* Lock in your answer.",
+        "voice": "Three. Two. One.",
+        "action": "quiz",
+        "label": "",
+        "options": [
+          "Nudge the jog till it locks",
+          "Slam the crossfader over",
+          "Fader down and recue"
+        ],
+        "answer": -1
+      },
+      {
+        "text": "It's *C*. Fix it in your *headphones*.",
+        "voice": "It's C. Pull the new track out, fix it in your headphones, and bring it back on the next phrase.",
+        "action": "quiz",
+        "label": "",
+        "options": [
+          "Nudge the jog till it locks",
+          "Slam the crossfader over",
+          "Fader down and recue"
+        ],
+        "answer": 2
+      },
+      {
+        "text": "*A* only fixes a *little* drift",
+        "voice": "The jog nudge only saves a little drift. In a full wreck, the whole room hears you hunting for it.",
+        "action": "jog",
+        "label": "JOG WHEEL"
+      },
+      {
+        "text": "*B* drops the room in *mid-phrase*",
+        "voice": "The crossfader slam throws everyone into the new track mid-phrase, from wherever it happens to be.",
+        "action": "crossfader",
+        "label": "CROSSFADER"
+      },
+      {
+        "text": "Fix it in your *headphones*, not on the speakers.",
+        "voice": "Fix it in your headphones, not on the speakers. Which one did you pick?",
+        "action": "headphone_cue",
+        "label": ""
+      }
+    ],
+    "video": "images/2026-12-27_30.mp4"
+  },
   "failed_posts": [
     {
       "date": "2026-12-23",
@@ -1674,6 +1801,10 @@
     [
       1798398794,
       14
+    ],
+    [
+      1798410906,
+      16
     ]
   ],
   "trials_paused_until": 1798658119.1174402,
