@@ -1451,6 +1451,60 @@
       "permalink": "https://www.instagram.com/reel/DhdpoGDCwU3/",
       "scored_at": 1798398793.6159086,
       "score": 0.0
+    },
+    {
+      "date": "2026-12-27",
+      "slot": "2026-12-27#trial0",
+      "theme": "Beatmatching and phrasing: the kicks are locked but the mix still sounds wrong because the incoming track is one beat off, so its claps land between the live track's claps. Clue: a clap on every beat. Fix: fader down, re-cue, count the bar and press play on the one.",
+      "caption": "Kicks locked, but the blend still sounds messy? Listen to the claps. If you hear one on every beat, your track is one beat off: same tempo, wrong bar. Fader down, back to cue, count 1-2-3-4 with the live track and press play on the one. Match the beat, then match the bar. Did you guess it before the reveal?\n\n#djtips #beatmatching #learntodj #beginnerdj #ddjflx4 #djlife",
+      "hypothesis": "Trial test of a new concept and hook style: 'Guess what's wrong'. Scene 1 poses a puzzle ('Kicks locked. Still sounds wrong. Why?') and holds the answer until scene 3, instead of stating the payoff up front. I'm checking three things against the 3D reels so far: whether a curiosity gap brings the skip rate below the usual 44-48%, whether average watch beats the 9-11s of the single-fix reels, and whether a guessable puzzle earns the account's first comments. The topic is new (one beat off, claps on every beat). It's a narrow single fix, which has had a lower ceiling, so this also tests whether the puzzle wrapper lifts a one-symptom lesson.",
+      "format": "reel",
+      "trial": false,
+      "concept": "Guess what's wrong",
+      "series": null,
+      "follow_line": "A new mix fix every day",
+      "scenes": [
+        {
+          "text": "Kicks *locked*. Still sounds *wrong*. Why?",
+          "voice": "Kicks are locked, but the mix still sounds wrong. Guess why.",
+          "action": "beatgrid",
+          "label": ""
+        },
+        {
+          "text": "Clue: a *clap* on every beat",
+          "voice": "The clue: a clap on every single beat, not just two and four.",
+          "action": "headphone_cue",
+          "label": "HEADPHONE CUE"
+        },
+        {
+          "text": "You're *one beat* off",
+          "voice": "You're one beat off. Tempos match, but your one lands on their two.",
+          "action": "phrase",
+          "label": "BAR COUNT"
+        },
+        {
+          "text": "Fix: fader *down*, hit *cue*",
+          "voice": "Pull the new track's fader down and hit cue.",
+          "action": "channel_fader",
+          "label": "CHANNEL FADER"
+        },
+        {
+          "text": "Count 1-2-3-4. Play on the *one*",
+          "voice": "Count one, two, three, four with the live track. Press play on the one.",
+          "action": "play_cue",
+          "label": "PLAY / CUE"
+        },
+        {
+          "text": "Match the *beat*. Then match the *bar*.",
+          "voice": "Match the beat, then match the bar. Follow for a new mix fix every day.",
+          "action": "overview",
+          "label": ""
+        }
+      ],
+      "video": "images/2026-12-27_29.mp4",
+      "trial_error": "Application does not have permission for this action",
+      "media_id": "18200824741406362",
+      "posted_ts": 1798398971
     }
   ],
   "lessons": [
@@ -1484,57 +1538,7 @@
     "2026-12-26": 9,
     "2026-12-27": 14
   },
-  "pending": {
-    "date": "2026-12-27",
-    "slot": "2026-12-27#trial0",
-    "theme": "Beatmatching and phrasing: the kicks are locked but the mix still sounds wrong because the incoming track is one beat off, so its claps land between the live track's claps. Clue: a clap on every beat. Fix: fader down, re-cue, count the bar and press play on the one.",
-    "caption": "Kicks locked, but the blend still sounds messy? Listen to the claps. If you hear one on every beat, your track is one beat off: same tempo, wrong bar. Fader down, back to cue, count 1-2-3-4 with the live track and press play on the one. Match the beat, then match the bar. Did you guess it before the reveal?\n\n#djtips #beatmatching #learntodj #beginnerdj #ddjflx4 #djlife",
-    "hypothesis": "Trial test of a new concept and hook style: 'Guess what's wrong'. Scene 1 poses a puzzle ('Kicks locked. Still sounds wrong. Why?') and holds the answer until scene 3, instead of stating the payoff up front. I'm checking three things against the 3D reels so far: whether a curiosity gap brings the skip rate below the usual 44-48%, whether average watch beats the 9-11s of the single-fix reels, and whether a guessable puzzle earns the account's first comments. The topic is new (one beat off, claps on every beat). It's a narrow single fix, which has had a lower ceiling, so this also tests whether the puzzle wrapper lifts a one-symptom lesson.",
-    "format": "reel",
-    "trial": true,
-    "concept": "Guess what's wrong",
-    "series": null,
-    "follow_line": "A new mix fix every day",
-    "scenes": [
-      {
-        "text": "Kicks *locked*. Still sounds *wrong*. Why?",
-        "voice": "Kicks are locked, but the mix still sounds wrong. Guess why.",
-        "action": "beatgrid",
-        "label": ""
-      },
-      {
-        "text": "Clue: a *clap* on every beat",
-        "voice": "The clue: a clap on every single beat, not just two and four.",
-        "action": "headphone_cue",
-        "label": "HEADPHONE CUE"
-      },
-      {
-        "text": "You're *one beat* off",
-        "voice": "You're one beat off. Tempos match, but your one lands on their two.",
-        "action": "phrase",
-        "label": "BAR COUNT"
-      },
-      {
-        "text": "Fix: fader *down*, hit *cue*",
-        "voice": "Pull the new track's fader down and hit cue.",
-        "action": "channel_fader",
-        "label": "CHANNEL FADER"
-      },
-      {
-        "text": "Count 1-2-3-4. Play on the *one*",
-        "voice": "Count one, two, three, four with the live track. Press play on the one.",
-        "action": "play_cue",
-        "label": "PLAY / CUE"
-      },
-      {
-        "text": "Match the *beat*. Then match the *bar*.",
-        "voice": "Match the beat, then match the bar. Follow for a new mix fix every day.",
-        "action": "overview",
-        "label": ""
-      }
-    ],
-    "video": "images/2026-12-27_29.mp4"
-  },
+  "pending": null,
   "failed_posts": [
     {
       "date": "2026-12-23",
@@ -1671,5 +1675,7 @@
       1798398794,
       14
     ]
-  ]
+  ],
+  "trials_paused_until": 1798658119.1174402,
+  "trials_error": "Application does not have permission for this action"
 }
