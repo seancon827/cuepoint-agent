@@ -1264,6 +1264,101 @@
       "permalink": "https://www.instagram.com/reel/DhbQOZUuFhb/",
       "score": 105.9,
       "scored_at": 1798331982.7732246
+    },
+    {
+      "date": "2026-12-27",
+      "slot": "2026-12-26#carousel",
+      "theme": "Mixing technique: fixing a blend that gets loud and muddy when two tracks overlap, shown as one complete 16-bar transition, bar by bar. Match trims, start the new track on the phrase with its lows cut, raise the fader over bars 1-8, check the master, swap the bass on bar 9, then fade the old track out over bars 9-16.",
+      "caption": "Blend gets loud and muddy the moment both tracks are up? That's two basslines and two full-volume tracks stacking.\n\nHere's one clean 16-bar mix, bar by bar:\n- Before: match the trims\n- Bar 1: new track in on the phrase, lows cut\n- Bars 1-8: fader up slowly\n- Bar 8: master meter check\n- Bar 9: swap the bass on the one\n- Bars 9-16: old track out\n\nRun it on the same two tracks until your hands know the counts. Then try it on everything.\n\n#djtips #beginnerdj #djtransitions #learntodj #ddjflx4 #djmixing #bassswap #bedroomdj",
+      "hypothesis": "Builds on what works (70%): an audio pain-point hook ('Muddy blend?'), exact controller steps with knob positions, and a compact closing rule. Format test (30%): this is the first carousel in the new 3D design, using the 'one transition, slide by slide' concept with a bar count on every slide. First question is whether the new carousel gets real distribution (reach well above the old carousels' 1, ideally near the reels' 100). If it does, the second question is whether a copyable bar-by-bar recipe earns 2+ saves and the account's first share. It also gives the mid-blend loud and muddy theme, which only ran as a 1-reach old carousel, its first fair test.",
+      "format": "carousel",
+      "concept": "One transition, slide by slide",
+      "slides": [
+        {
+          "kind": "cover",
+          "title": "Muddy blend? Copy this *16-bar* mix",
+          "body": "Every knob and fader move, and the bar it happens on.",
+          "visual": "overview",
+          "label": "BAR BY BAR",
+          "wrong": "",
+          "right": ""
+        },
+        {
+          "kind": "step",
+          "title": "Before you start: match the *trim*",
+          "body": "Play the new track's loudest part in your headphones. Turn its trim until the channel meter peaks at the same level as the track that's playing.",
+          "visual": "trim",
+          "label": "TRIM",
+          "wrong": "",
+          "right": ""
+        },
+        {
+          "kind": "step",
+          "title": "Bar 1: press play on the *one*",
+          "body": "New track: low EQ fully left, channel fader at zero. Press play on beat 1 of a new phrase, as the old track's outro starts.",
+          "visual": "phrase",
+          "label": "",
+          "wrong": "",
+          "right": ""
+        },
+        {
+          "kind": "step",
+          "title": "Bars 1-8: fader up *slowly*",
+          "body": "Push the new track's channel fader from zero to full across 8 bars, a little each bar. Its lows stay cut, so the bass doesn't stack.",
+          "visual": "channel_fader",
+          "label": "CHANNEL FADER",
+          "wrong": "",
+          "right": ""
+        },
+        {
+          "kind": "step",
+          "title": "Bar 8: check the *master*",
+          "body": "Both tracks are up now. The master meter should sit where it was before the blend. Touching red? Ease the old track's fader down a little.",
+          "visual": "meter",
+          "label": "",
+          "wrong": "",
+          "right": ""
+        },
+        {
+          "kind": "step",
+          "title": "Bar 9: *swap* the bass",
+          "body": "On beat 1 of bar 9, turn the old track's low EQ fully left and bring the new track's low EQ up to 12 o'clock. Same beat, both hands.",
+          "visual": "eq_low",
+          "label": "LOW EQ",
+          "wrong": "",
+          "right": ""
+        },
+        {
+          "kind": "step",
+          "title": "Bars 9-16: old track *out*",
+          "body": "Pull the old track's channel fader down a little each bar. It hits zero as bar 16 ends. From bar 17 the new track plays alone.",
+          "visual": "channel_fader",
+          "label": "CHANNEL FADER",
+          "wrong": "",
+          "right": ""
+        },
+        {
+          "kind": "rule",
+          "title": "Blend the tops. Swap the bass on the one.",
+          "body": "Works on any two tracks with 16 bars of intro and outro.",
+          "visual": "overview",
+          "label": "",
+          "wrong": "",
+          "right": ""
+        }
+      ],
+      "images": [
+        "images/2026-12-27_27_1.jpg",
+        "images/2026-12-27_27_2.jpg",
+        "images/2026-12-27_27_3.jpg",
+        "images/2026-12-27_27_4.jpg",
+        "images/2026-12-27_27_5.jpg",
+        "images/2026-12-27_27_6.jpg",
+        "images/2026-12-27_27_7.jpg",
+        "images/2026-12-27_27_8.jpg"
+      ],
+      "media_id": "18122421323110515",
+      "posted_ts": 1798381815
     }
   ],
   "lessons": [
@@ -1297,102 +1392,7 @@
     "2026-12-26": 9,
     "2026-12-27": 12
   },
-  "pending": {
-    "date": "2026-12-27",
-    "slot": "2026-12-26#carousel",
-    "theme": "Mixing technique: fixing a blend that gets loud and muddy when two tracks overlap, shown as one complete 16-bar transition, bar by bar. Match trims, start the new track on the phrase with its lows cut, raise the fader over bars 1-8, check the master, swap the bass on bar 9, then fade the old track out over bars 9-16.",
-    "caption": "Blend gets loud and muddy the moment both tracks are up? That's two basslines and two full-volume tracks stacking.\n\nHere's one clean 16-bar mix, bar by bar:\n- Before: match the trims\n- Bar 1: new track in on the phrase, lows cut\n- Bars 1-8: fader up slowly\n- Bar 8: master meter check\n- Bar 9: swap the bass on the one\n- Bars 9-16: old track out\n\nRun it on the same two tracks until your hands know the counts. Then try it on everything.\n\n#djtips #beginnerdj #djtransitions #learntodj #ddjflx4 #djmixing #bassswap #bedroomdj",
-    "hypothesis": "Builds on what works (70%): an audio pain-point hook ('Muddy blend?'), exact controller steps with knob positions, and a compact closing rule. Format test (30%): this is the first carousel in the new 3D design, using the 'one transition, slide by slide' concept with a bar count on every slide. First question is whether the new carousel gets real distribution (reach well above the old carousels' 1, ideally near the reels' 100). If it does, the second question is whether a copyable bar-by-bar recipe earns 2+ saves and the account's first share. It also gives the mid-blend loud and muddy theme, which only ran as a 1-reach old carousel, its first fair test.",
-    "format": "carousel",
-    "concept": "One transition, slide by slide",
-    "slides": [
-      {
-        "kind": "cover",
-        "title": "Muddy blend? Copy this *16-bar* mix",
-        "body": "Every knob and fader move, and the bar it happens on.",
-        "visual": "overview",
-        "label": "BAR BY BAR",
-        "wrong": "",
-        "right": ""
-      },
-      {
-        "kind": "step",
-        "title": "Before you start: match the *trim*",
-        "body": "Play the new track's loudest part in your headphones. Turn its trim until the channel meter peaks at the same level as the track that's playing.",
-        "visual": "trim",
-        "label": "TRIM",
-        "wrong": "",
-        "right": ""
-      },
-      {
-        "kind": "step",
-        "title": "Bar 1: press play on the *one*",
-        "body": "New track: low EQ fully left, channel fader at zero. Press play on beat 1 of a new phrase, as the old track's outro starts.",
-        "visual": "phrase",
-        "label": "",
-        "wrong": "",
-        "right": ""
-      },
-      {
-        "kind": "step",
-        "title": "Bars 1-8: fader up *slowly*",
-        "body": "Push the new track's channel fader from zero to full across 8 bars, a little each bar. Its lows stay cut, so the bass doesn't stack.",
-        "visual": "channel_fader",
-        "label": "CHANNEL FADER",
-        "wrong": "",
-        "right": ""
-      },
-      {
-        "kind": "step",
-        "title": "Bar 8: check the *master*",
-        "body": "Both tracks are up now. The master meter should sit where it was before the blend. Touching red? Ease the old track's fader down a little.",
-        "visual": "meter",
-        "label": "",
-        "wrong": "",
-        "right": ""
-      },
-      {
-        "kind": "step",
-        "title": "Bar 9: *swap* the bass",
-        "body": "On beat 1 of bar 9, turn the old track's low EQ fully left and bring the new track's low EQ up to 12 o'clock. Same beat, both hands.",
-        "visual": "eq_low",
-        "label": "LOW EQ",
-        "wrong": "",
-        "right": ""
-      },
-      {
-        "kind": "step",
-        "title": "Bars 9-16: old track *out*",
-        "body": "Pull the old track's channel fader down a little each bar. It hits zero as bar 16 ends. From bar 17 the new track plays alone.",
-        "visual": "channel_fader",
-        "label": "CHANNEL FADER",
-        "wrong": "",
-        "right": ""
-      },
-      {
-        "kind": "rule",
-        "title": "Blend the tops. Swap the bass on the one.",
-        "body": "Works on any two tracks with 16 bars of intro and outro.",
-        "visual": "overview",
-        "label": "",
-        "wrong": "",
-        "right": ""
-      }
-    ],
-    "images": [
-      "images/2026-12-27_27_1.jpg",
-      "images/2026-12-27_27_2.jpg",
-      "images/2026-12-27_27_3.jpg",
-      "images/2026-12-27_27_4.jpg",
-      "images/2026-12-27_27_5.jpg",
-      "images/2026-12-27_27_6.jpg",
-      "images/2026-12-27_27_7.jpg",
-      "images/2026-12-27_27_8.jpg"
-    ],
-    "attempts": 1,
-    "failed_at": 1798332126.9246335,
-    "error": "Media ID is not available"
-  },
+  "pending": null,
   "failed_posts": [
     {
       "date": "2026-12-23",
