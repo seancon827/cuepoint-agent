@@ -54,6 +54,8 @@ DIAGRAM_ACTIONS = {
     "beatgrid": "two decks' kick drums drifting, then locking together (beatmatching, drift)",
     "camelot": "Camelot key wheel lighting up compatible keys (harmonic mixing, key clashes)",
     "meter": "big level meter hitting the red, then settling (gain staging, master levels)",
+    "quiz": "A/B/C answer cards for a what-would-you-do quiz (needs \"options\"); a quiz scene after the first "
+            "runs a 3-2-1 countdown, and one with \"answer\" set lights up the right card (quiz reels only)",
 }
 ACTIONS = {**CLIP_ACTIONS, **DIAGRAM_ACTIONS}
 
@@ -290,8 +292,45 @@ class SceneArt:
         self.words = self._layout_headline(text)
         self.label = self._label(scene.get("label", ""))
         self.captions = self._captions(scene.get("voice", ""))
+        self.options = [str(o).strip() for o in (scene.get("options") or []) if str(o).strip()][:3]
+        ans = scene.get("answer", -1)
+        self.answer = ans if isinstance(ans, int) and 0 <= ans < len(self.options) else -1
+        self.quiz_rows = self._quiz_rows() if self.options else []
         if self.is_rule:
             self.card = self._rule_card(text)
+
+    QUIZ_ROW_H, QUIZ_GAP = 104, 18
+
+    def _quiz_rows(self):
+        """Each answer card in three looks: asking, the right answer (yellow) and a wrong one (dimmed, red X)."""
+        rows, w, h = [], W - 2 * M, self.QUIZ_ROW_H
+        for k, opt in enumerate(self.options):
+            size = 46
+            while size > 32 and font(size).getlength(opt) > w - 150:
+                size -= 2
+            f, letter = font(size), "ABC"[k]
+            looks = {}
+            for look in ("ask", "right", "wrong"):
+                card = rounded((w, h), 26, YELLOW if look == "right" else (16, 16, 20, 235))
+                d = ImageDraw.Draw(card)
+                if look != "right":
+                    d.rounded_rectangle([0, 0, w - 1, h - 1], 26, outline=(255, 255, 255, 70), width=2)
+                cx, cy, r = 64, h // 2, 34
+                badge = {"ask": YELLOW, "right": BLACK, "wrong": (230, 70, 60, 255)}[look]
+                d.ellipse([cx - r, cy - r, cx + r, cy + r], fill=badge)
+                if look == "ask":
+                    d.text((cx, cy), letter, font=font(40), fill=BLACK, anchor="mm")
+                elif look == "right":       # a check mark
+                    d.line([(cx - 15, cy + 1), (cx - 4, cy + 13), (cx + 17, cy - 12)], fill=YELLOW, width=8,
+                           joint="curve")
+                else:                       # an X
+                    for a, b in (((-12, -12), (12, 12)), ((-12, 12), (12, -12))):
+                        d.line([(cx + a[0], cy + a[1]), (cx + b[0], cy + b[1])], fill=WHITE, width=7)
+                fill = BLACK if look == "right" else (WHITE if look == "ask" else (255, 255, 255, 150))
+                d.text((126, cy), opt, font=f, fill=fill, anchor="lm")
+                looks[look] = card
+            rows.append(looks)
+        return rows
 
     def _layout_headline(self, text):
         tokens, emph = [], False
@@ -424,6 +463,7 @@ class Overlay:
         self.brand, _ = text_sprite("CUE POINT", font(34), YELLOW, shadow=False)
         self.counters = [text_sprite(f"{a.i + 1}/{a.total}", font(32), (255, 255, 255, 170), shadow=False)[0]
                          for a in arts]
+        self.digits = {n: text_sprite(str(n), font(104), WHITE)[0] for n in (1, 2, 3)}
 
     def frame(self, t):
         img = Image.new("RGBA", (W, H), (0, 0, 0, 0))
@@ -620,6 +660,44 @@ class Overlay:
         hot = level * segs > 15
         self._center_text(d, "TOO HOT" if hot else "KEEP IT OUT OF THE RED", 1170,
                           (255, 90, 80, 255) if hot else YELLOW, 40)
+
+    def _dia_quiz(self, img, art, lt):
+        if not art.quiz_rows:
+            return
+        top = max(art.headline_bottom + 70, 760)
+        step = art.QUIZ_ROW_H + art.QUIZ_GAP
+        q = ease_out_cubic(clamp((lt - 0.3) / 0.3))          # how far the reveal has gone
+        for k, looks in enumerate(art.quiz_rows):
+            y = top + k * step
+            if art.answer < 0:
+                p = 1.0 if art.i == 0 else clamp((lt - 0.05 - k * 0.08) / 0.28)   # frame 0 is the thumbnail
+                if p > 0:
+                    paste(img, looks["ask"], M + 70 * (1 - ease_out_cubic(p)), y, clamp(p * 2))
+            elif k == art.answer:
+                paste(img, looks["ask"], M, y, 1 - q)
+                if q > 0:
+                    s = 1 + 0.06 * ease_out_back(clamp((lt - 0.3) / 0.35))
+                    card = scaled(looks["right"], s)
+                    paste(img, card, W / 2 - card.width / 2, y + (looks["right"].height - card.height) / 2, q)
+            else:
+                paste(img, looks["ask"], M, y, 1 - q)
+                paste(img, looks["wrong"], M, y, 0.6 * q)
+        if art.answer < 0 and art.i > 0:
+            self._countdown(img, art, lt)
+
+    def _countdown(self, img, art, lt):
+        """A 3-2-1 timer ring that drains while the voice counts down."""
+        frac = clamp(lt / max(0.6, art.voice_dur))
+        n = max(1, 3 - int(frac * 3))
+        since = lt - (3 - n) * max(0.6, art.voice_dur) / 3     # time since this number came up
+        cx, cy, r = W / 2, 1460, 92
+        d = ImageDraw.Draw(img)
+        d.ellipse([cx - r - 14, cy - r - 14, cx + r + 14, cy + r + 14], fill=(8, 8, 10, 210))
+        d.ellipse([cx - r, cy - r, cx + r, cy + r], outline=(255, 255, 255, 55), width=14)
+        if frac < 1:
+            d.arc([cx - r, cy - r, cx + r, cy + r], -90, -90 + 360 * (1 - frac), fill=YELLOW, width=14)
+        digit = scaled(self.digits[n], 1 + 0.3 * (1 - ease_out_cubic(clamp(since / 0.22))))
+        paste(img, digit, cx - digit.width / 2, cy - digit.height / 2)
 
 
 # ---------------------------------------------------------------- assembly

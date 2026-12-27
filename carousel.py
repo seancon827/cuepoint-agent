@@ -30,7 +30,7 @@ ROOT = pathlib.Path(__file__).parent
 STILL_DIR = ROOT / "assets" / "stills"
 W, H, M = 1080, 1350, 80
 KINDS = ("cover", "step", "compare", "rule")
-VISUALS = {**reel.CLIP_ACTIONS, **reel.DIAGRAM_ACTIONS}
+VISUALS = {**reel.CLIP_ACTIONS, **{k: v for k, v in reel.DIAGRAM_ACTIONS.items() if k != "quiz"}}
 RED = (255, 92, 80, 255)
 DIM = (255, 255, 255, 170)
 CARD = (10, 10, 12, 222)

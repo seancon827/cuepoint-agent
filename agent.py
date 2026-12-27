@@ -303,6 +303,8 @@ REEL_CONCEPTS = [
     "One control, three uses: everything one knob or button can do",
     "POV: your first gig and something goes wrong, and what you do in the next 8 bars",
     "Series episode: part of a named series (like 'Fix my mix', 'Day N of learning to DJ'), ending on what's next",
+    "3-second save quiz: a live emergency with A/B/C answers on the first frame (quiz action), a 3-2-1 countdown, "
+    "the reveal, then why the wrong answers fail. Gives viewers a real reason to comment their pick",
 ]
 
 
@@ -324,6 +326,11 @@ Each scene plays over a 3D animation of the Cue Point controller (or a 2D diagra
   highlight them in yellow. "voice" = what the narrator says over it: 1-2 spoken sentences, max ~25 words.
   Total voiceover ~60-80 words. "label" = up to 3 words naming the control in the shot (like "LOW EQ"),
   or "" when there's nothing to point at. Pick the action that shows what the voice is talking about.
+- "options" and "answer" are only for the quiz action; every other scene gets [] and -1. A quiz reel: scene 1
+  asks the question with 3 "options" (max 5 words each, the right one not always C), scene 2 is the countdown
+  (same options, voice just "Three. Two. One."), scene 3 is the reveal (same options, "answer" = the right
+  one's index: 0, 1 or 2), then a scene on why the wrong ones fail and the rule. Say letters on screen only:
+  the voice reads a lone "A" badly, so name the move instead ("The jog nudge only fixes...").
 - Scene 1 is the hook and the thumbnail: say the payoff in the first 2 seconds. The last scene is the one-line
   rule, shown on a yellow card.
 - Write the voice like a real DJ talking to a friend: contractions, short sentences, nothing to read aloud
@@ -342,16 +349,18 @@ listed for you and get finished in the next main Reels.
 Return ONLY a JSON object, no other text:
 {{"lessons": ["..."],
   "post": {{"theme": "...", "concept": "...", "series": "...", "follow_line": "...",
-           "scenes": [{{"text": "...", "voice": "...", "action": "...", "label": "..."}}],
+           "scenes": [{{"text": "...", "voice": "...", "action": "...", "label": "...", "options": [], "answer": -1}}],
            "caption": "...", "hashtags": ["#..."], "hypothesis": "what this post tests"}}}}"""
 
 
 def reel_schema():
     scene = {"type": "object", "additionalProperties": False,
-             "required": ["text", "voice", "action", "label"],
+             "required": ["text", "voice", "action", "label", "options", "answer"],
              "properties": {"text": {"type": "string"}, "voice": {"type": "string"},
                             "action": {"type": "string", "enum": list(reel.ACTIONS)},
-                            "label": {"type": "string"}}}
+                            "label": {"type": "string"},
+                            "options": {"type": "array", "items": {"type": "string"}},
+                            "answer": {"type": "integer"}}}
     text = {"type": "string"}
     post = {"type": "object", "additionalProperties": False,
             "required": ["theme", "concept", "series", "follow_line", "scenes", "caption", "hashtags", "hypothesis"],
@@ -681,8 +690,14 @@ def clean_scenes(scenes):
     out = []
     for sc in scenes[:7]:
         action = sc.get("action") if sc.get("action") in reel.ACTIONS else "overview"
-        out.append({"text": str(sc.get("text", "")), "voice": str(sc.get("voice", "")),
-                    "action": action, "label": str(sc.get("label", ""))[:28]})
+        scene = {"text": str(sc.get("text", "")), "voice": str(sc.get("voice", "")),
+                 "action": action, "label": str(sc.get("label", ""))[:28]}
+        options = [str(o).strip()[:34] for o in (sc.get("options") or []) if str(o).strip()][:3]
+        if action == "quiz" and options:
+            answer = sc.get("answer")
+            scene["options"] = options
+            scene["answer"] = answer if isinstance(answer, int) and 0 <= answer < len(options) else -1
+        out.append(scene)
     return [sc for sc in out if sc["voice"].strip()]
 
 
