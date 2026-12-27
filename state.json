@@ -1388,7 +1388,10 @@
       "images/2026-12-27_27_6.jpg",
       "images/2026-12-27_27_7.jpg",
       "images/2026-12-27_27_8.jpg"
-    ]
+    ],
+    "attempts": 1,
+    "failed_at": 1798332126.9246335,
+    "error": "Media ID is not available"
   },
   "failed_posts": [
     {
