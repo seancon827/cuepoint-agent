@@ -1922,6 +1922,91 @@
       "permalink": "https://www.instagram.com/reel/DhgoxbBv6bl/",
       "scored_at": 1798499009.251064,
       "score": 0.0
+    },
+    {
+      "date": "2026-12-28",
+      "slot": "2026-12-28#carousel",
+      "theme": "Controller workflow: a fixed 4-pad hot cue layout to set on every track (Pad 1 first kick of the intro, Pad 2 16 bars before the drop, Pad 3 the drop, Pad 4 first beat of the outro), and how to chain two tracks with it: when the live track hits its Pad 4, start the next track from Pad 1.",
+      "caption": "Stop scrolling the waveform mid-mix.\n\nPut the same 4 hot cues on every track:\nPad 1: first kick of the intro\nPad 2: 16 bars before the drop\nPad 3: the drop\nPad 4: first beat of the outro\n\nThen the mix runs itself. When the live track hits Pad 4, start the next one from Pad 1.\n\nSave this and prep 10 tracks tonight. Follow @cuepoint.daily for a new move to copy every day.\n\n#djtips #beginnerdj #hotcues #djtutorial #ddjflx4 #learntodj #djworkflow #bedroomdj #mixingtips #djlife",
+      "hypothesis": "Exploration (30%): the first carousel in the new 3D design, using the 'Copy these settings' concept on a new theme (a fixed 4-pad hot cue layout). It keeps what earns saves on reels: a payoff-first hook under 8 words, named controls with exact counts, one move per slide and a compact rhythmic rule. It tests whether a 3D carousel gets real distribution (reach over 100, against 1 for the old text carousels) and whether a copy-this cheat sheet earns saves at or above the fix-list rate (about 2% of reach).",
+      "format": "carousel",
+      "concept": "Copy these settings",
+      "slides": [
+        {
+          "kind": "cover",
+          "title": "The 4 hot cues *every track* needs",
+          "body": "Same pads on every track. Set them once, mix faster.",
+          "visual": "overview",
+          "label": "COPY THIS",
+          "wrong": "",
+          "right": ""
+        },
+        {
+          "kind": "step",
+          "title": "Pad 1: the *first kick*",
+          "body": "Hot Cue mode on. Pause on the first kick of the intro and tap Pad 1. Every mix-in starts here, on the one.",
+          "visual": "hot_cue",
+          "label": "PAD 1",
+          "wrong": "",
+          "right": ""
+        },
+        {
+          "kind": "step",
+          "title": "Pad 2: *16 bars* before the drop",
+          "body": "From the drop, count back two 8-bar phrases (64 beats). Tap Pad 2 on beat 1. Start here for a short blend that lands on the drop.",
+          "visual": "phrase",
+          "label": "",
+          "wrong": "",
+          "right": ""
+        },
+        {
+          "kind": "step",
+          "title": "Pad 3: the *drop*",
+          "body": "Park on the first kick of the drop and tap Pad 3. One press gives you full energy for quick cuts and dead-air saves.",
+          "visual": "hot_cue",
+          "label": "PAD 3",
+          "wrong": "",
+          "right": ""
+        },
+        {
+          "kind": "step",
+          "title": "Pad 4: your *way out*",
+          "body": "First beat of the outro, where the bass and vocal leave. Tap Pad 4. Next track not ready? Hit a 4-beat loop here.",
+          "visual": "loop",
+          "label": "4-BEAT LOOP",
+          "wrong": "",
+          "right": ""
+        },
+        {
+          "kind": "step",
+          "title": "Now *chain* the two tracks",
+          "body": "When the live track hits its Pad 4, press play on the next track from Pad 1. Outro over intro, phrases lined up.",
+          "visual": "play_cue",
+          "label": "PLAY",
+          "wrong": "",
+          "right": ""
+        },
+        {
+          "kind": "rule",
+          "title": "Same four pads. Every track. No hunting mid-mix.",
+          "body": "Save this, then cue up 10 tracks tonight.",
+          "visual": "overview",
+          "label": "",
+          "wrong": "",
+          "right": ""
+        }
+      ],
+      "images": [
+        "images/2026-12-28_35_1.jpg",
+        "images/2026-12-28_35_2.jpg",
+        "images/2026-12-28_35_3.jpg",
+        "images/2026-12-28_35_4.jpg",
+        "images/2026-12-28_35_5.jpg",
+        "images/2026-12-28_35_6.jpg",
+        "images/2026-12-28_35_7.jpg"
+      ],
+      "media_id": "18424785313083806",
+      "posted_ts": 1798499198
     }
   ],
   "lessons": [
@@ -1956,89 +2041,7 @@
     "2026-12-27": 16,
     "2026-12-28": 23
   },
-  "pending": {
-    "date": "2026-12-28",
-    "slot": "2026-12-28#carousel",
-    "theme": "Controller workflow: a fixed 4-pad hot cue layout to set on every track (Pad 1 first kick of the intro, Pad 2 16 bars before the drop, Pad 3 the drop, Pad 4 first beat of the outro), and how to chain two tracks with it: when the live track hits its Pad 4, start the next track from Pad 1.",
-    "caption": "Stop scrolling the waveform mid-mix.\n\nPut the same 4 hot cues on every track:\nPad 1: first kick of the intro\nPad 2: 16 bars before the drop\nPad 3: the drop\nPad 4: first beat of the outro\n\nThen the mix runs itself. When the live track hits Pad 4, start the next one from Pad 1.\n\nSave this and prep 10 tracks tonight. Follow @cuepoint.daily for a new move to copy every day.\n\n#djtips #beginnerdj #hotcues #djtutorial #ddjflx4 #learntodj #djworkflow #bedroomdj #mixingtips #djlife",
-    "hypothesis": "Exploration (30%): the first carousel in the new 3D design, using the 'Copy these settings' concept on a new theme (a fixed 4-pad hot cue layout). It keeps what earns saves on reels: a payoff-first hook under 8 words, named controls with exact counts, one move per slide and a compact rhythmic rule. It tests whether a 3D carousel gets real distribution (reach over 100, against 1 for the old text carousels) and whether a copy-this cheat sheet earns saves at or above the fix-list rate (about 2% of reach).",
-    "format": "carousel",
-    "concept": "Copy these settings",
-    "slides": [
-      {
-        "kind": "cover",
-        "title": "The 4 hot cues *every track* needs",
-        "body": "Same pads on every track. Set them once, mix faster.",
-        "visual": "overview",
-        "label": "COPY THIS",
-        "wrong": "",
-        "right": ""
-      },
-      {
-        "kind": "step",
-        "title": "Pad 1: the *first kick*",
-        "body": "Hot Cue mode on. Pause on the first kick of the intro and tap Pad 1. Every mix-in starts here, on the one.",
-        "visual": "hot_cue",
-        "label": "PAD 1",
-        "wrong": "",
-        "right": ""
-      },
-      {
-        "kind": "step",
-        "title": "Pad 2: *16 bars* before the drop",
-        "body": "From the drop, count back two 8-bar phrases (64 beats). Tap Pad 2 on beat 1. Start here for a short blend that lands on the drop.",
-        "visual": "phrase",
-        "label": "",
-        "wrong": "",
-        "right": ""
-      },
-      {
-        "kind": "step",
-        "title": "Pad 3: the *drop*",
-        "body": "Park on the first kick of the drop and tap Pad 3. One press gives you full energy for quick cuts and dead-air saves.",
-        "visual": "hot_cue",
-        "label": "PAD 3",
-        "wrong": "",
-        "right": ""
-      },
-      {
-        "kind": "step",
-        "title": "Pad 4: your *way out*",
-        "body": "First beat of the outro, where the bass and vocal leave. Tap Pad 4. Next track not ready? Hit a 4-beat loop here.",
-        "visual": "loop",
-        "label": "4-BEAT LOOP",
-        "wrong": "",
-        "right": ""
-      },
-      {
-        "kind": "step",
-        "title": "Now *chain* the two tracks",
-        "body": "When the live track hits its Pad 4, press play on the next track from Pad 1. Outro over intro, phrases lined up.",
-        "visual": "play_cue",
-        "label": "PLAY",
-        "wrong": "",
-        "right": ""
-      },
-      {
-        "kind": "rule",
-        "title": "Same four pads. Every track. No hunting mid-mix.",
-        "body": "Save this, then cue up 10 tracks tonight.",
-        "visual": "overview",
-        "label": "",
-        "wrong": "",
-        "right": ""
-      }
-    ],
-    "images": [
-      "images/2026-12-28_35_1.jpg",
-      "images/2026-12-28_35_2.jpg",
-      "images/2026-12-28_35_3.jpg",
-      "images/2026-12-28_35_4.jpg",
-      "images/2026-12-28_35_5.jpg",
-      "images/2026-12-28_35_6.jpg",
-      "images/2026-12-28_35_7.jpg"
-    ]
-  },
+  "pending": null,
   "failed_posts": [
     {
       "date": "2026-12-23",
