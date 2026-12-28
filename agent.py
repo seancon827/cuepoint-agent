@@ -240,6 +240,8 @@ def post_line(p):
     extra = f" | concept: {p['concept']}" if p.get("concept") else ""
     if p.get("series"):
         extra += f" | series: {p['series']}"
+    if p.get("share_line"):
+        extra += f" | share line: {p['share_line']!r}"
     return (f"- {p['date']} | {kind} | hook: {hook_of(p)!r}{extra} | SCORE {p.get('score')} | "
             + ", ".join(bits) + f" | theme: {p.get('theme')} | was testing: {str(p.get('hypothesis'))[:220]}")
 
@@ -293,6 +295,8 @@ def scoreboard(s):
 
 
 REEL_CONCEPTS = [
+    "Hear the difference: a fix list (or one mistake) where viewers HEAR it: the wrong mix plays, then the right "
+    "one (demo field). New format: nobody else's tips let you hear the mistake, so test it against the fix list",
     "Fix list: 3 habits or mistakes and the fix for each (the best post so far: 3 amateur habits, 1,357 reach)",
     "Rescue trick: a panic moment mid-set and the one move that saves it (panic loop: 998 reach)",
     "Stop doing this: the common move, why it sounds bad, the better move",
@@ -311,6 +315,7 @@ REEL_CONCEPTS = [
 def reel_format(trial=False):
     visuals = "\n".join(f"    {k}: {v}" for k, v in reel.ACTIONS.items())
     concepts = "\n".join(f"  - {c}" for c in REEL_CONCEPTS)
+    demos = "\n".join(f"    {k}: {v['kind']}, {v['sound']}" for k, v in reel.DEMOS.items()) or "    (none installed)"
     if trial:
         slot = """THIS SLOT IS A TRIAL REEL. Instagram shows it ONLY to non-followers, and it stays off the profile grid
 unless it performs well (then it graduates to the profile by itself). So it's the place for bold experiments:
@@ -319,7 +324,9 @@ a main Reel, but keep it useful and true. Say exactly what you're testing in the
     else:
         slot = """THIS SLOT IS A MAIN REEL: it goes to followers and strangers and stays on the profile grid, where people decide
 whether to follow. Lean on what's proven to win reach AND follows (about 70%), with one deliberate change to test."""
-    return f"""THE FORMAT: every post is a Reel, a 20-30 second animated lesson with a voiceover and a light house beat.
+    return f"""THE FORMAT: every post is a Reel, a 20-40 second animated lesson with a voiceover and a light house beat
+(ear demos make it longer, which is fine: across millions of Reels, 30-60 seconds gets the most views, as long as
+people keep watching).
 Each scene plays over a 3D animation of the Cue Point controller (or a 2D diagram) that you pick with "action":
 {visuals}
 - 4-7 scenes. "text" = big on-screen words, max ~10. Wrap the 1-2 words that matter in *asterisks* to
@@ -331,10 +338,24 @@ Each scene plays over a 3D animation of the Cue Point controller (or a 2D diagra
   (same options, voice just "Three. Two. One."), scene 3 is the reveal (same options, "answer" = the right
   one's index: 0, 1 or 2), then a scene on why the wrong ones fail and the rule. Say letters on screen only:
   the voice reads a lone "A" badly, so name the move instead ("The jog nudge only fixes...").
+- "demo" plays a real ear demo right AFTER the scene's line: the beat drops out, the demo plays alone for
+  about 4 seconds, and a big red WRONG or yellow RIGHT badge and a level meter show while it plays. The hook
+  frame gets a SOUND ON tag. Available demos (name: wrong/right, what you hear):
+{demos}
+  Use them in pairs: the wrong one, then its fix ("Here's both basslines at full." then "Now swap them on
+  the one."). 2-4 demos per Reel, never on the last scene, and "" on every other scene. Each one adds ~4
+  seconds, so keep those lines short (max ~14 words) and the Reel to 4-6 scenes. The on-screen text says what
+  to listen for, since the voice is silent while it plays. A wrong demo on scene 1 makes a strong hook: the
+  ugly sound in the first 3 seconds, the fix right after. Only use a demo that really is what the scene says.
 - Scene 1 is the hook and the thumbnail: say the payoff in the first 2 seconds. The last scene is the one-line
   rule, shown on a yellow card.
 - Write the voice like a real DJ talking to a friend: contractions, short sentences, nothing to read aloud
   that's a symbol or hashtag. Many people watch muted, so the on-screen text must make sense alone.
+- CAPTION = search. Instagram search matches the words people type against captions, so open the caption with
+  a plain line using those words ("How to beatmatch by ear on a DDJ-FLX4", "DJ transition tips for
+  beginners"), then the fix list or steps. Max 5 hashtags (Instagram's limit), specific ones like #djtips
+  #beginnerdj #djtransitions. Never ask for a single word or emoji in the comments: Instagram limits reach for
+  that. An honest question is fine ("Which one did you do this week?").
 
 {slot}
 
@@ -346,25 +367,31 @@ real reason to follow, like "A new fix every day" or "Part 2 tomorrow: the bass 
 end with a short spoken version of it. A "series" post promises what the next part covers; set "series" to
 "Series name, part N" (or "" if it isn't one). Only promise a next part you'll actually make: open series are
 listed for you and get finished in the next main Reels.
+SENDS: under the follow card, a yellow chip shows your "share_line": max ~7 words (about 40 characters), the
+specific friend this Reel is for, like "Send this to the DJ who slams the fader" or "Send this to your NYE b2b
+partner". A DM send is the strongest signal Instagram uses to show a Reel to strangers, so make it a person
+viewers instantly picture.
 Return ONLY a JSON object, no other text:
 {{"lessons": ["..."],
-  "post": {{"theme": "...", "concept": "...", "series": "...", "follow_line": "...",
-           "scenes": [{{"text": "...", "voice": "...", "action": "...", "label": "...", "options": [], "answer": -1}}],
+  "post": {{"theme": "...", "concept": "...", "series": "...", "follow_line": "...", "share_line": "...",
+           "scenes": [{{"text": "...", "voice": "...", "action": "...", "label": "...", "demo": "", "options": [], "answer": -1}}],
            "caption": "...", "hashtags": ["#..."], "hypothesis": "what this post tests"}}}}"""
 
 
 def reel_schema():
     scene = {"type": "object", "additionalProperties": False,
-             "required": ["text", "voice", "action", "label", "options", "answer"],
+             "required": ["text", "voice", "action", "label", "demo", "options", "answer"],
              "properties": {"text": {"type": "string"}, "voice": {"type": "string"},
                             "action": {"type": "string", "enum": list(reel.ACTIONS)},
                             "label": {"type": "string"},
+                            "demo": {"type": "string", "enum": ["", *reel.DEMOS]},
                             "options": {"type": "array", "items": {"type": "string"}},
                             "answer": {"type": "integer"}}}
     text = {"type": "string"}
     post = {"type": "object", "additionalProperties": False,
-            "required": ["theme", "concept", "series", "follow_line", "scenes", "caption", "hashtags", "hypothesis"],
-            "properties": {"theme": text, "concept": text, "series": text, "follow_line": text,
+            "required": ["theme", "concept", "series", "follow_line", "share_line", "scenes", "caption", "hashtags",
+                         "hypothesis"],
+            "properties": {"theme": text, "concept": text, "series": text, "follow_line": text, "share_line": text,
                            "scenes": {"type": "array", "items": scene},
                            "caption": text, "hashtags": {"type": "array", "items": text}, "hypothesis": text}}
     return {"type": "object", "additionalProperties": False, "required": ["lessons", "post"],
@@ -478,6 +505,17 @@ def open_series(s):
             for p in latest.values() if p["date"] >= cutoff]
 
 
+def moments_now():
+    """Timely angles from config.json whose dates include today, for the prompt."""
+    day = local_now().date().isoformat()
+    live = [m["angle"] for m in CONFIG.get("moments", []) if m.get("from", "") <= day <= m.get("to", "")]
+    if not live:
+        return ""
+    return ("TIMELY RIGHT NOW (timely, useful posts get searched and sent; use one of these for about one "
+            "main Reel a day when it fits, still in your best-performing formats, never forced):\n" +
+            "\n".join(f"- {a}" for a in live) + "\n\n")
+
+
 def think(s, kind="reel", trial=False):
     a = CONFIG["account"]
     system = f"""You are an autonomous agent that fully runs one Instagram account and is trying to grow it.
@@ -503,7 +541,7 @@ HOW YOU WORK
 
 {reel_format(trial) if kind == "reel" else carousel_format()}"""
 
-    user = f"Today is {today()}.\n\nYOUR CURRENT LESSONS:\n" + \
+    user = f"Today is {today()}.\n\n{moments_now()}YOUR CURRENT LESSONS:\n" + \
            ("\n".join(f"- {l}" for l in s["lessons"]) or "(none yet)") + \
            f"\n\n{scoreboard(s)}\n\n"
     if kind == "reel":
@@ -512,6 +550,11 @@ HOW YOU WORK
                  "2026-12-27 (earlier ones are a rough split of each day's gain).\n")
         recent = [p["concept"] for p in s["posts"] if p.get("format") == "reel" and p.get("concept")][-6:]
         user += f"Recent Reel concepts: {'; '.join(recent) or 'none recorded yet'}\n"
+        with_demos = sum(1 for p in s["posts"] if any(sc.get("demo") for sc in p.get("scenes") or []))
+        if reel.DEMOS and with_demos < 3:
+            user += (f"NEW: ear demos (the \"demo\" field) are brand new and {with_demos} of 3 test Reels have used "
+                     "them. Use them in this Reel: a fix list you can HEAR is the obvious first test, so the "
+                     "next lessons can compare it against the plain fix list.\n")
         series = open_series(s)
         if series and not trial:
             user += "OPEN SERIES (deliver the next part soon, in a main Reel):\n" + \
@@ -692,13 +735,18 @@ def clean_scenes(scenes):
         action = sc.get("action") if sc.get("action") in reel.ACTIONS else "overview"
         scene = {"text": str(sc.get("text", "")), "voice": str(sc.get("voice", "")),
                  "action": action, "label": str(sc.get("label", ""))[:28]}
+        if sc.get("demo") in reel.DEMOS:
+            scene["demo"] = sc["demo"]
         options = [str(o).strip()[:34] for o in (sc.get("options") or []) if str(o).strip()][:3]
         if action == "quiz" and options:
             answer = sc.get("answer")
             scene["options"] = options
             scene["answer"] = answer if isinstance(answer, int) and 0 <= answer < len(options) else -1
         out.append(scene)
-    return [sc for sc in out if sc["voice"].strip()]
+    out = [sc for sc in out if sc["voice"].strip()]
+    if out:
+        out[-1].pop("demo", None)       # the rule card has no demo
+    return out
 
 
 def make_carousel(slides, stem):
@@ -715,11 +763,11 @@ def make_carousel(slides, stem):
     return render(plain, stem)
 
 
-def make_reel(scenes, stem, follow_line=""):
+def make_reel(scenes, stem, follow_line="", share_line=""):
     """The 3D + animated reel; if that fails for any reason, the plain text reel so the post still goes out."""
     if reel.clips_ready():
         try:
-            return reel.render(scenes, stem, IMG_DIR, CONFIG, follow_line).relative_to(ROOT).as_posix()
+            return reel.render(scenes, stem, IMG_DIR, CONFIG, follow_line, share_line).relative_to(ROOT).as_posix()
         except Exception as e:
             print(f"3D reel failed, falling back to the plain reel: {e}")
     plain = [{**sc, "text": sc["text"].replace("*", "")} for sc in scenes]
@@ -744,11 +792,12 @@ def local_now():
 
 
 def current_slot():
-    """The latest posting time that has passed today, e.g. '2026-12-11#1'. None before the first one."""
+    """The latest posting time that has passed today, e.g. '2026-12-11#1'. None before the first one.
+    Slot numbers are positions in post_times_local, so new times go at the end of the list."""
     now = local_now()
-    passed = [i for i, t in enumerate(CONFIG["post_times_local"])
+    passed = [(datetime.time.fromisoformat(t), i) for i, t in enumerate(CONFIG["post_times_local"])
               if now.time() >= datetime.time.fromisoformat(t)]
-    return f"{now.date().isoformat()}#{passed[-1]}" if passed else None
+    return f"{now.date().isoformat()}#{max(passed)[1]}" if passed else None
 
 
 def slot_free(s, slot):
@@ -795,6 +844,9 @@ def trial_slot(s):
     c = CONFIG.get("trials", {})
     if not c.get("enabled") or trials_paused(s):
         return None
+    followers = s.get("followers", {})
+    if followers and followers[max(followers)] < c.get("min_followers", 0):
+        return None             # Instagram only offers trial Reels from about 200 followers
     now = local_now()
     if not datetime.time.fromisoformat(c.get("start_local", "09:00")) <= now.time() < \
             datetime.time.fromisoformat(c.get("until_local", "22:30")):
@@ -909,7 +961,7 @@ def plan():
         return skip(f"No post for slot {slot}.")
     s["lessons"] = data.get("lessons", s["lessons"])[:12]
     post = data["post"]
-    tags = post.get("hashtags", [])
+    tags = [t for t in post.get("hashtags", []) if str(t).startswith("#")][:5]     # Instagram allows 5
     caption = post.get("caption", "") + ("\n\n" + " ".join(tags) if tags else "")
     stem = f"{today()}_{len(s['posts'])}"
     pending = {"date": today(), "slot": slot, "theme": post.get("theme"), "caption": caption[:2200],
@@ -919,9 +971,10 @@ def plan():
         if len(scenes) < 2:
             return skip("The answer had no usable scenes; skipping this slot.")
         follow = str(post.get("follow_line") or "").strip()[:48]
+        share = str(post.get("share_line") or "").strip()[:60]
         pending.update(format="reel", trial=kind == "trial", concept=post.get("concept") or None,
                        series=str(post.get("series") or "").strip() or None, follow_line=follow or None,
-                       scenes=scenes, video=make_reel(scenes, stem, follow))
+                       share_line=share or None, scenes=scenes, video=make_reel(scenes, stem, follow, share))
         what = (("trial " if kind == "trial" else "") + f"reel, {len(scenes)} scenes: "
                 + ", ".join(sc["action"] for sc in scenes))
     else:

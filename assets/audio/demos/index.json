@@ -1,0 +1,66 @@
+{
+ "bass_clash": {
+  "kind": "wrong",
+  "sound": "both basslines at full: the low end turns to mud"
+ },
+ "bass_swap": {
+  "kind": "right",
+  "sound": "bass swapped on the downbeat: one bassline at a time"
+ },
+ "drift": {
+  "kind": "wrong",
+  "sound": "Deck B a hair fast: the kicks start galloping"
+ },
+ "locked": {
+  "kind": "right",
+  "sound": "beatmatched: the kicks land as one"
+ },
+ "slam": {
+  "kind": "wrong",
+  "sound": "new track's fader slammed up: a jump in volume and a mess"
+ },
+ "ease_in": {
+  "kind": "right",
+  "sound": "fader eased up over the blend: smooth"
+ },
+ "dead_stop": {
+  "kind": "wrong",
+  "sound": "old track cut dead: a gap of silence before the next one"
+ },
+ "echo_out": {
+  "kind": "right",
+  "sound": "old track echoed out under the new one"
+ },
+ "clipping": {
+  "kind": "wrong",
+  "sound": "gain too hot: distorted and crunchy"
+ },
+ "clean_gain": {
+  "kind": "right",
+  "sound": "gain out of the red: clean and punchy"
+ },
+ "key_clash": {
+  "kind": "wrong",
+  "sound": "two tracks in clashing keys: sour chords"
+ },
+ "key_match": {
+  "kind": "right",
+  "sound": "compatible keys: the chords fit"
+ },
+ "harsh_highs": {
+  "kind": "wrong",
+  "sound": "both tracks' hi-hats at full: harsh and messy"
+ },
+ "highs_cut": {
+  "kind": "right",
+  "sound": "one deck's highs cut: crisp"
+ },
+ "run_out": {
+  "kind": "wrong",
+  "sound": "track runs out before the next one is ready: silence"
+ },
+ "loop_roll": {
+  "kind": "right",
+  "sound": "loop roll halving into the drop: buys time and sounds intentional"
+ }
+}

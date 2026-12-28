@@ -1,7 +1,7 @@
 # Autonomous Instagram agent: setup
 
-Runs free on GitHub Actions (checks twice an hour; Reels at the times in `config.json`, two trial Reels a day,
-plus a carousel every other day). It thinks, makes a post, publishes it, then scores its old posts by engagement
+Runs free on GitHub Actions (checks twice an hour; four Reels a day at the times in `config.json`, plus two
+trial Reels a day once the account has 200 followers; carousels are off because they reached 1-2 people). It thinks, makes a post, publishes it, then scores its old posts by engagement
 and the followers they won, and learns from them.
 
 ## How it learns what wins followers
@@ -16,7 +16,22 @@ and the followers they won, and learns from them.
   series episode...), so concepts can be compared. Every Reel ends on a "FOLLOW @cuepoint.daily" card with a
   reason to follow; series posts promise a next part, and open series are handed back until they're finished.
 
+## Built for reach
+- **Sends:** a DM send is one of Instagram's three top signals, weighted a little more for strangers. Every
+  Reel ends with a yellow "Send this to the DJ who..." chip (`share_line`), and the agent sees which share lines
+  got sent.
+- **Hear the difference:** `demos.py` builds two original tracks and mixes them the wrong way and the right way
+  (basslines clashing, kicks drifting, a slammed fader, a dead stop, clipping, a key clash, harsh highs, a track
+  running out). A scene's `demo` plays one after its line with the beat cut, under a red WRONG or yellow RIGHT
+  badge and a level meter; the hook gets a SOUND ON tag. Run `python demos.py` (needs numpy) to rebuild
+  `assets/audio/demos/`.
+- **Timely:** `moments` in `config.json` lists dated angles (post-Christmas first controllers, NYE gigs, new-year
+  goals) that go into the prompt while they're live.
+- **Search and hashtags:** captions open with the words people search for; at most 5 hashtags (Instagram's cap).
+  No "comment a word" bait, which Instagram limits.
+
 ## Trial Reels
+- Instagram only offers trial Reels from about 200 followers, so they wait for `trials.min_followers`.
 - Two a day (`trials` in `config.json`), only shown to non-followers and kept off the grid unless they do well,
   when Instagram graduates them to the profile (`SS_PERFORMANCE`). They're for bolder experiments.
 - If Instagram won't make a trial for this account, that post goes out as a normal Reel and trials pause 3 days.

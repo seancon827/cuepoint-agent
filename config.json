@@ -46,10 +46,11 @@
   "post_times_local": [
     "08:00",
     "12:00",
-    "18:00"
+    "18:00",
+    "15:00"
   ],
   "carousels": {
-    "enabled": true,
+    "enabled": false,
     "time_local": "15:00",
     "until_local": "21:00",
     "every_days": 2,
@@ -66,6 +67,24 @@
     "start_local": "09:00",
     "until_local": "22:30",
     "min_gap_hours": 2,
-    "graduation": "SS_PERFORMANCE"
-  }
+    "graduation": "SS_PERFORMANCE",
+    "min_followers": 200
+  },
+  "moments": [
+    {
+      "from": "2026-12-25",
+      "to": "2027-01-10",
+      "angle": "Lots of people just got their first DJ controller for Christmas. Beginner-first angles they'd search for and send to a friend: the first things to do with a new controller, the first mix to learn, beginner mistakes to skip, a 'day 1' series."
+    },
+    {
+      "from": "2026-12-27",
+      "to": "2026-12-31",
+      "angle": "New Year's Eve is the biggest gig night of the year. Timely, useful angles: landing the drop exactly at midnight (start the track early and count back), the countdown going wrong and how to save it, reading a party crowd, prepping a NYE set."
+    },
+    {
+      "from": "2027-01-01",
+      "to": "2027-01-14",
+      "angle": "New year, new skills: people setting a goal to learn to DJ in 2027. Angles: where to start, a learn-to-DJ series from day 1, how to practise in 15 minutes a day."
+    }
+  ]
 }

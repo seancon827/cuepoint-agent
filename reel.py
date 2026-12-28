@@ -6,12 +6,15 @@ Makes a 1080x1920 Reel from a list of scenes:
     one per scene, chosen by the scene's "action"
   - animated overlay drawn here with Pillow: pop-in headline, control label, captions,
     progress bar, swipe transitions, and 2D diagrams for ideas a controller shot can't show
-  - audio: Piper voiceover per scene + an original 124 BPM house loop that ducks under the voice
+  - audio: Piper voiceover per scene + an original 124 BPM house loop that ducks under the voice,
+    and "hear the difference" ear demos (assets/audio/demos, made by demos.py) that play after a
+    scene's line with the loop cut, so viewers hear the mistake and the fix
 
 Only needs Pillow and ffmpeg, so it runs on the free GitHub runner in a minute or two.
 """
 
 import array
+import json
 import math
 import os
 import pathlib
@@ -25,6 +28,7 @@ from PIL import Image, ImageDraw, ImageFilter, ImageFont
 ROOT = pathlib.Path(__file__).parent
 CLIP_DIR = ROOT / "assets" / "clips"
 BED_PATH = ROOT / "assets" / "audio" / "bed_124.wav"
+DEMO_DIR = ROOT / "assets" / "audio" / "demos"
 W, H, FPS = 1080, 1920, 30
 BPM = 124
 SR = 44100
@@ -58,6 +62,19 @@ DIAGRAM_ACTIONS = {
             "runs a 3-2-1 countdown, and one with \"answer\" set lights up the right card (quiz reels only)",
 }
 ACTIONS = {**CLIP_ACTIONS, **DIAGRAM_ACTIONS}
+
+
+def _load_demos():
+    try:
+        return json.loads((DEMO_DIR / "index.json").read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        return {}
+
+
+DEMOS = _load_demos()     # name -> {"kind": "wrong" | "right", "sound": what you hear}
+DEMO_LEAD = 0.15          # pause between the end of the line and the demo
+DEMO_TAIL = 0.25          # pause after the demo before the next scene
+RED = (255, 72, 60, 255)
 
 YELLOW = (245, 197, 24, 255)
 WHITE = (255, 255, 255, 255)
@@ -251,8 +268,9 @@ def make_bed(path=BED_PATH, bars=4):
     return path
 
 
-def build_music_track(total, boundaries, out_path):
-    """Loop the bed to the reel's length, add a whoosh into each scene change, fade the end."""
+def build_music_track(total, boundaries, out_path, quiet=()):
+    """Loop the bed to the reel's length, add a whoosh into each scene change, fade the end.
+    `quiet` is a list of (start, end) seconds where the loop drops out so an ear demo plays alone."""
     if not BED_PATH.exists():
         make_bed()
     with wave.open(str(BED_PATH)) as w:
@@ -272,9 +290,50 @@ def build_music_track(total, boundaries, out_path):
                 lp += cutoff * (rng.uniform(-1, 1) - lp)
                 env = (p / 0.7) ** 2 if p < 0.7 else (1 - p) / 0.3
                 out[j] += lp * 0.55 * env
+    edge = int(0.06 * SR)
+    for a, b in quiet:
+        i0, i1 = max(0, int(a * SR) - edge), min(n, int(b * SR) + edge)
+        for i in range(i0, i1):
+            g = min(1.0, max(0.0, (int(a * SR) - i) / edge, (i - int(b * SR)) / edge))
+            out[i] *= g
     fade = min(n, int(0.6 * SR))
     for i in range(fade):
         out[n - fade + i] *= 1 - i / fade
+    _write_wav(out_path, out)
+
+
+def read_demo(name):
+    """A demo's samples (floats) at 44.1 kHz."""
+    with wave.open(str(DEMO_DIR / f"{name}.wav")) as w:
+        assert w.getframerate() == SR and w.getnchannels() == 1
+        data = array.array("h", w.readframes(w.getnframes()))
+    return [v / 32767 for v in data]
+
+
+def demo_envelope(samples):
+    """Loudness per video frame (0..1) for the level meter."""
+    step = SR // FPS
+    env = []
+    for f in range(0, len(samples), step):
+        chunk = samples[f:f + step]
+        env.append(math.sqrt(sum(v * v for v in chunk) / max(1, len(chunk))))
+    peak = max(env) if env else 1
+    smooth, held = [], 0.0
+    for e in env:               # fast attack, slow release, like a real meter
+        held = max(e / (peak or 1), held * 0.8)
+        smooth.append(min(1.0, math.sqrt(held)))
+    return smooth
+
+
+def build_demo_track(total, placed, out_path):
+    """Put each demo at its start time on an otherwise silent track. placed = [(start_seconds, samples)]."""
+    n = int(total * SR)
+    out = [0.0] * n
+    for start, samples in placed:
+        i0 = int(start * SR)
+        for i, v in enumerate(samples):
+            if i0 + i < n:
+                out[i0 + i] += v
     _write_wav(out_path, out)
 
 
@@ -284,7 +343,7 @@ def build_music_track(total, boundaries, out_path):
 class SceneArt:
     """Pre-rendered pieces for one scene's overlay."""
 
-    def __init__(self, scene, index, total, start, dur, voice_dur):
+    def __init__(self, scene, index, total, start, dur, voice_dur, demo_env=None):
         self.i, self.total, self.start, self.dur, self.voice_dur = index, total, start, dur, voice_dur
         self.is_rule = index == total - 1 and total > 1
         self.action = scene.get("action", "overview")
@@ -296,6 +355,10 @@ class SceneArt:
         ans = scene.get("answer", -1)
         self.answer = ans if isinstance(ans, int) and 0 <= ans < len(self.options) else -1
         self.quiz_rows = self._quiz_rows() if self.options else []
+        self.demo = scene.get("demo") if scene.get("demo") in DEMOS and not self.is_rule else ""
+        self.demo_env = demo_env or []
+        self.demo_at = voice_dur + DEMO_LEAD          # when the demo starts, in scene time
+        self.verdict = self._verdict(DEMOS[self.demo]["kind"]) if self.demo else None
         if self.is_rule:
             self.card = self._rule_card(text)
 
@@ -331,6 +394,23 @@ class SceneArt:
                 looks[look] = card
             rows.append(looks)
         return rows
+
+    def _verdict(self, kind):
+        """Big badge shown while a demo plays: a red X 'WRONG' or a yellow check 'RIGHT'."""
+        right = kind == "right"
+        word = "RIGHT" if right else "WRONG"
+        f = font(72)
+        card = rounded((int(f.getlength(word)) + 190, 128), 64, YELLOW if right else RED)
+        d = ImageDraw.Draw(card)
+        cx, cy, r = 70, 64, 40
+        d.ellipse([cx - r, cy - r, cx + r, cy + r], fill=BLACK if right else WHITE)
+        if right:
+            d.line([(cx - 18, cy + 1), (cx - 5, cy + 15), (cx + 20, cy - 14)], fill=YELLOW, width=9, joint="curve")
+        else:
+            for a, b in (((-14, -14), (14, 14)), ((-14, 14), (14, -14))):
+                d.line([(cx + a[0], cy + a[1]), (cx + b[0], cy + b[1])], fill=RED, width=9)
+        d.text((134, cy), word, font=f, fill=BLACK if right else WHITE, anchor="lm")
+        return card
 
     def _layout_headline(self, text):
         tokens, emph = [], False
@@ -455,10 +535,49 @@ def follow_card(line):
     return card
 
 
+def sound_on_tag():
+    """'SOUND ON' pill with a speaker icon, shown on the hook of Reels that have ear demos."""
+    f = font(34)
+    text = "SOUND ON"
+    tag = rounded((int(f.getlength(text)) + 118, 66), 33, (10, 10, 12, 225))
+    d = ImageDraw.Draw(tag)
+    d.rounded_rectangle([0, 0, tag.width - 1, tag.height - 1], 33, outline=YELLOW, width=3)
+    x, cy = 28, 33
+    d.rectangle([x, cy - 8, x + 10, cy + 8], fill=YELLOW)
+    d.polygon([(x + 10, cy - 8), (x + 24, cy - 18), (x + 24, cy + 18), (x + 10, cy + 8)], fill=YELLOW)
+    for r in (10, 18):
+        d.arc([x + 22 - r, cy - r, x + 22 + r, cy + r], -50, 50, fill=YELLOW, width=4)
+    d.text((x + 56, cy), text, font=f, fill=WHITE, anchor="lm")
+    return tag
+
+
+def share_chip(line):
+    """'Send this to the DJ who...' chip with a paper-plane icon, under the follow card."""
+    line = (line or "").strip()
+    if not line:
+        return None
+    size = 36
+    while size > 26 and font(size).getlength(line) > W - 2 * M - 100:      # shrink before cutting words
+        size -= 2
+    f = font(size)
+    while f.getlength(line) > W - 2 * M - 100 and " " in line:
+        line = line.rsplit(" ", 1)[0]
+    chip = rounded((int(f.getlength(line)) + 112, 76), 38, YELLOW)
+    d = ImageDraw.Draw(chip)
+    x, cy = 30, 38
+    d.polygon([(x, cy - 2), (x + 38, cy - 16), (x + 26, cy + 16)], fill=BLACK)      # paper plane
+    d.polygon([(x + 12, cy + 2), (x + 38, cy - 16), (x + 18, cy + 14)], fill=(60, 50, 10, 255))
+    d.text((x + 56, cy), line, font=f, fill=BLACK, anchor="lm")
+    return chip
+
+
 class Overlay:
-    def __init__(self, arts, follow_line=""):
+    def __init__(self, arts, follow_line="", share_line=""):
         self.arts = arts
         self.follow = follow_card(follow_line)
+        self.share = share_chip(share_line)
+        self.sound_on = sound_on_tag() if any(a.demo for a in arts) else None
+        self.listen, _ = text_sprite("LISTEN", font(40), (255, 255, 255, 230))
         self.grad = _top_gradient()
         self.brand, _ = text_sprite("CUE POINT", font(34), YELLOW, shadow=False)
         self.counters = [text_sprite(f"{a.i + 1}/{a.total}", font(32), (255, 255, 255, 170), shadow=False)[0]
@@ -480,6 +599,9 @@ class Overlay:
             self._headline(img, art, lt)
         self._label(img, art, lt)
         self._caption(img, art, lt)
+        self._demo(img, art, lt)
+        if self.sound_on is not None and art.i == 0:
+            paste(img, self.sound_on, W - M - self.sound_on.width, 246)
         self._swipe(img, t)
         return img
 
@@ -534,8 +656,15 @@ class Overlay:
         top = 370 + art.card["card"].height + 60
         if art.label is not None and art.action not in DIAGRAM_ACTIONS:
             top += art.label.height + 10
-        top = min(top, 1150 - self.follow.height)       # stay clear of the captions
+        share_h = self.share.height + 24 if self.share is not None else 0
+        top = min(top, 1150 - self.follow.height - share_h)       # stay clear of the captions
         paste(img, self.follow, W / 2 - self.follow.width / 2, top + 40 * (1 - p), p)
+        if self.share is not None:
+            q = ease_out_back(clamp((lt - 0.8) / 0.35))
+            if q > 0:
+                chip = scaled(self.share, 0.85 + 0.15 * q)
+                y = top + self.follow.height + 24 + (self.share.height - chip.height) / 2
+                paste(img, chip, W / 2 - chip.width / 2, y, clamp(q * 2))
 
     def _label(self, img, art, lt):
         if art.label is None or art.action in DIAGRAM_ACTIONS:
@@ -544,6 +673,31 @@ class Overlay:
         x = -art.label.width + (M + art.label.width) * p
         top = max(art.headline_bottom + 70, 760) if not art.is_rule else 370 + art.card["card"].height + 50
         paste(img, art.label, x, top, clamp(p * 2))
+
+    def _demo(self, img, art, lt):
+        """While an ear demo plays: the WRONG/RIGHT badge and a level meter that moves with the sound."""
+        if not art.demo:
+            return
+        u = lt - art.demo_at
+        if u < -0.05 or u > len(art.demo_env) / FPS + 0.1:
+            return
+        p = ease_out_back(clamp((u + 0.05) / 0.3))
+        badge = scaled(art.verdict, 0.7 + 0.3 * p)
+        top = 1140
+        paste(img, badge, W / 2 - badge.width / 2, top + (art.verdict.height - badge.height) / 2, clamp(p * 2))
+        d = ImageDraw.Draw(img)
+        f = int(clamp(u, 0, 99) * FPS)
+        level = art.demo_env[min(f, len(art.demo_env) - 1)] if art.demo_env and u >= 0 else 0
+        bars, gap, x0, base, tall = 21, 12, M + 40, 1400, 170
+        bw = (W - 2 * x0 - (bars - 1) * gap) / bars
+        col = YELLOW if DEMOS[art.demo]["kind"] == "right" else RED
+        for k in range(bars):
+            shape = 0.35 + 0.65 * math.sin(math.pi * (k + 0.5) / bars)          # taller in the middle
+            wob = 0.75 + 0.25 * math.sin(k * 2.3 + f * 0.9)
+            h = max(14, tall * (0.12 + 0.88 * level) * shape * wob)
+            x = x0 + k * (bw + gap)
+            d.rounded_rectangle([x, base - h / 2, x + bw, base + h / 2], int(bw / 2), fill=col)
+        paste(img, self.listen, W / 2 - self.listen.width / 2, base + tall / 2 + 10, clamp(p * 2))
 
     def _caption(self, img, art, lt):
         cur = None
@@ -714,7 +868,7 @@ def clip_for(action):
     return CLIP_DIR / "overview.mp4", action in DIAGRAM_ACTIONS
 
 
-def render(scenes, stem, out_dir, cfg, follow_line=""):
+def render(scenes, stem, out_dir, cfg, follow_line="", share_line=""):
     """Render the reel. Returns the path of the MP4."""
     reels_cfg = cfg.get("reels", {})
     build = ROOT / "build" / stem
@@ -727,17 +881,27 @@ def render(scenes, stem, out_dir, cfg, follow_line=""):
         tts(sc.get("voice", ""), p, reels_cfg)
         wavs.append(p)
         voice_durs.append(wav_seconds(p))
+    demos = [sc.get("demo") if sc.get("demo") in DEMOS and i < len(scenes) - 1 else ""
+             for i, sc in enumerate(scenes)]
+    demo_audio = {name: read_demo(name) for name in set(demos) if name}
     durs = [v + GAP for v in voice_durs]
+    for i, name in enumerate(demos):
+        if name:        # the line, a beat, the demo on its own, a beat
+            durs[i] = voice_durs[i] + DEMO_LEAD + len(demo_audio[name]) / SR + DEMO_TAIL
     durs[-1] += END_HOLD
     starts = [sum(durs[:i]) for i in range(len(durs))]
     total = sum(durs)
 
-    voice_path, music_path = build / "voice.wav", build / "music.wav"
+    voice_path, music_path, demo_path = build / "voice.wav", build / "music.wav", build / "demo.wav"
     build_voice_track(wavs, durs, voice_path)
-    build_music_track(total, starts[1:], music_path)
+    placed = [(starts[i] + voice_durs[i] + DEMO_LEAD, demo_audio[name]) for i, name in enumerate(demos) if name]
+    build_music_track(total, starts[1:], music_path,
+                      quiet=[(a, a + len(x) / SR) for a, x in placed])
+    build_demo_track(total, placed, demo_path)
 
-    overlay = Overlay([SceneArt(sc, i, len(scenes), starts[i], durs[i], voice_durs[i])
-                       for i, sc in enumerate(scenes)], follow_line)
+    overlay = Overlay([SceneArt(sc, i, len(scenes), starts[i], durs[i], voice_durs[i],
+                                demo_envelope(demo_audio[demos[i]]) if demos[i] else None)
+                       for i, sc in enumerate(scenes)], follow_line, share_line)
 
     # background: one Blender clip per scene, sped up a little for short scenes so the move lands
     inputs, filters = [], []
@@ -757,11 +921,12 @@ def render(scenes, stem, out_dir, cfg, follow_line=""):
     filters.append(f"[bg][{k}:v]overlay=0:0:format=auto,format=yuv420p[vout]")
     filters.append(f"[{k + 2}:a]volume=0.45[m];[{k + 1}:a]asplit=2[v1][v2];"
                    f"[m][v2]sidechaincompress=threshold=0.015:ratio=10:attack=10:release=400[md];"
-                   f"[v1][md]amix=inputs=2:normalize=0,alimiter=limit=0.95[aout]")
+                   f"[{k + 3}:a]volume=0.75[dm];"
+                   f"[v1][md][dm]amix=inputs=3:normalize=0,alimiter=limit=0.95[aout]")
     out = out_dir / f"{stem}.mp4"
     cmd = ["ffmpeg", "-v", "error", "-y", *inputs,
            "-f", "rawvideo", "-pix_fmt", "rgba", "-s", f"{W}x{H}", "-r", str(FPS), "-i", "pipe:0",
-           "-i", str(voice_path), "-i", str(music_path),
+           "-i", str(voice_path), "-i", str(music_path), "-i", str(demo_path),
            "-filter_complex", ";".join(filters), "-map", "[vout]", "-map", "[aout]",
            "-t", f"{total:.3f}", "-c:v", "libx264", "-preset", "veryfast", "-crf", "21",
            "-c:a", "aac", "-b:a", "160k", "-ar", "44100", "-movflags", "+faststart", str(out)]
