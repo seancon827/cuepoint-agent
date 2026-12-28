@@ -14,7 +14,8 @@
     "2026-12-24": 0.156944,
     "2026-12-25": 0.15086,
     "2026-12-26": 0.39484,
-    "2026-12-27": 0.77396
+    "2026-12-27": 0.77396,
+    "2026-12-28": 0.27984
   },
   "posts": [
     {
@@ -1124,16 +1125,16 @@
       "metrics": {
         "likes": 0,
         "comments": 0,
-        "reach": 99,
+        "reach": 101,
         "saved": 0,
         "shares": 0,
-        "views": 118,
-        "ig_reels_avg_watch_time": 5351,
-        "reels_skip_rate": 72.4
+        "views": 120,
+        "ig_reels_avg_watch_time": 5699,
+        "reels_skip_rate": 71
       },
       "permalink": "https://www.instagram.com/reel/DhYV0RhpX71/",
-      "score": 8.7,
-      "scored_at": 1798410905.9451263,
+      "score": 8.8,
+      "scored_at": 1798427976.8165295,
       "follows_est": 0.15
     },
     {
@@ -1189,13 +1190,13 @@
         "reach": 1434,
         "saved": 24,
         "shares": 1,
-        "views": 1744,
-        "ig_reels_avg_watch_time": 15878,
-        "reels_skip_rate": 48.2
+        "views": 1749,
+        "ig_reels_avg_watch_time": 15905,
+        "reels_skip_rate": 48.1
       },
       "permalink": "https://www.instagram.com/reel/DhZZxZrhW8H/",
       "score": 338.2,
-      "scored_at": 1798410905.9451263,
+      "scored_at": 1798427976.8165295,
       "follows_est": 4.78
     },
     {
@@ -1248,16 +1249,16 @@
       "metrics": {
         "likes": 7,
         "comments": 0,
-        "reach": 555,
+        "reach": 559,
         "saved": 4,
         "shares": 0,
-        "views": 687,
-        "ig_reels_avg_watch_time": 10616,
-        "reels_skip_rate": 44.7
+        "views": 693,
+        "ig_reels_avg_watch_time": 10806,
+        "reels_skip_rate": 44.5
       },
       "permalink": "https://www.instagram.com/reel/DhaxHoCBCgf/",
-      "score": 69.0,
-      "scored_at": 1798410905.9451263,
+      "score": 69.2,
+      "scored_at": 1798427976.8165295,
       "follows_est": 0.57
     },
     {
@@ -1316,16 +1317,16 @@
       "metrics": {
         "likes": 12,
         "comments": 0,
-        "reach": 1073,
+        "reach": 1079,
         "saved": 11,
         "shares": 1,
-        "views": 1301,
-        "ig_reels_avg_watch_time": 9284,
-        "reels_skip_rate": 44.4
+        "views": 1311,
+        "ig_reels_avg_watch_time": 9316,
+        "reels_skip_rate": 44.3
       },
       "permalink": "https://www.instagram.com/reel/DhbQOZUuFhb/",
-      "score": 216.4,
-      "scored_at": 1798410905.9451263,
+      "score": 216.7,
+      "scored_at": 1798427976.8165295,
       "follows_est": 3.51
     },
     {
@@ -1432,7 +1433,7 @@
         "profile_visits": 0
       },
       "permalink": "https://www.instagram.com/p/DhdJTHvDkkb/",
-      "scored_at": 1798410905.9451263,
+      "scored_at": 1798427976.8165295,
       "score": 0.1,
       "follows_est": 0.0
     },
@@ -1483,19 +1484,19 @@
       "media_id": "18509802490111468",
       "posted_ts": 1798398792,
       "metrics": {
-        "likes": 8,
+        "likes": 25,
         "comments": 0,
-        "reach": 444,
-        "saved": 11,
-        "shares": 1,
-        "views": 539,
-        "ig_reels_avg_watch_time": 10932,
-        "reels_skip_rate": 43.6
+        "reach": 1051,
+        "saved": 24,
+        "shares": 2,
+        "views": 1227,
+        "ig_reels_avg_watch_time": 11351,
+        "reels_skip_rate": 48.7
       },
       "permalink": "https://www.instagram.com/reel/DhdpoGDCwU3/",
-      "scored_at": 1798410905.9451263,
-      "score": 120.7,
-      "follows_est": 1.1
+      "scored_at": 1798427976.8165295,
+      "score": 253.05,
+      "follows_est": 1.58
     },
     {
       "date": "2026-12-27",
@@ -1553,17 +1554,17 @@
       "metrics": {
         "likes": 4,
         "comments": 0,
-        "reach": 355,
+        "reach": 396,
         "saved": 0,
         "shares": 0,
-        "views": 417,
-        "ig_reels_avg_watch_time": 9136,
-        "reels_skip_rate": 48.4
+        "views": 461,
+        "ig_reels_avg_watch_time": 9046,
+        "reels_skip_rate": 49.6
       },
       "permalink": "https://www.instagram.com/reel/Dhdp9u4zvVt/",
-      "scored_at": 1798410905.9451263,
-      "follows_est": 0.88,
-      "score": 43.75
+      "scored_at": 1798427976.8165295,
+      "follows_est": 0.91,
+      "score": 46.55
     },
     {
       "date": "2026-12-27",
@@ -1636,18 +1637,19 @@
       "media_id": "18138083854771702",
       "posted_ts": 1798411059,
       "metrics": {
-        "likes": 0,
+        "likes": 2,
         "comments": 0,
-        "reach": 0,
+        "reach": 141,
         "saved": 0,
         "shares": 0,
-        "views": 2,
-        "ig_reels_avg_watch_time": 0,
-        "reels_skip_rate": 0
+        "views": 165,
+        "ig_reels_avg_watch_time": 5610,
+        "reels_skip_rate": 79.3
       },
       "permalink": "https://www.instagram.com/reel/DheBBb0vDo0/",
-      "scored_at": 1798411490.9457364,
-      "score": 0.0
+      "scored_at": 1798427976.8165295,
+      "score": 11.8,
+      "follows_est": 0.11
     },
     {
       "date": "2026-12-27",
@@ -1700,22 +1702,36 @@
       ],
       "video": "images/2026-12-27_31.mp4",
       "media_id": "18009005043011910",
-      "posted_ts": 1798411630
+      "posted_ts": 1798411630,
+      "metrics": {
+        "likes": 6,
+        "comments": 0,
+        "reach": 456,
+        "saved": 5,
+        "shares": 1,
+        "views": 586,
+        "ig_reels_avg_watch_time": 10914,
+        "reels_skip_rate": 49.1
+      },
+      "permalink": "https://www.instagram.com/reel/DheCG-yPFTU/",
+      "scored_at": 1798427976.8165295,
+      "follows_est": 0.36,
+      "score": 70.8
     }
   ],
   "lessons": [
-    "The 3D-animation reels changed the scale: they reached 555-1,434, against 59-172 for the old text-on-black reels. Judge everything against 3D reels; the old plain formats are history.",
-    "The fix list is the best concept so far: '3 habits that make your mix sound amateur' scored 338 (1,434 reach, 24 saves, 1 share, 15.9s average watch). Three recognizable mistakes with a one-line fix each holds attention longest.",
-    "The rescue trick is second: the panic loop scored 216 (1,071 reach, 11 saves, 1 share). Its average watch was only 9.3s, so rescue reels need the fix up front and fewer steps.",
-    "A single narrow fix has a lower ceiling: beatmatch drift got 555 reach, 4 saves and about 1 follow per 1k reach. One-symptom lessons need a stronger wrapper (a list, a panic moment or a puzzle) to compete.",
-    "Saves track reach and score: 24 saves on the 338 post, 11 on the 216, 4 on the 69. Every save-earning post fixed an audible problem and ended on a compact rule.",
-    "Short hooks that name the problem or what the listener hears keep working ('Track ending? Loop it.', '3 habits that make your mix sound amateur'). Keep them under 8 words.",
-    "Skip rate is 44-48% on every 3D reel, so about half of viewers leave at the hook. Payoff-first hooks haven't moved that number, so a different hook style (curiosity gap, guess-first) is worth a trial.",
-    "The first shares (1 each) came from the relatable habits list and the panic loop. 'We've all done this' lists and get-out-of-trouble moves are the shareable angles. Still zero comments on any post, and nothing has yet given viewers a reason to comment.",
-    "Conversion is the bottleneck: about 3.3 follows per 1k reach, with 14 followers against a goal of 50. Followers rose by 4 and then 5 on the two days since the 3D reels started, so reach helps but won't close the gap alone. Keep testing stronger reasons to follow (a named series, a daily promise).",
-    "Gig logistics checklists and habit or routine advice earned 0 saves in the old format. Stay on concrete technique with named controls and positions.",
-    "Best structure so far: a pain-point hook, then fixes naming exact controls, then a short rhythmic rule on the end card ('One vocal. Same level. Same key.').",
-    "Unscored, judge fresh once numbers arrive: the 3D carousel (12-27, muddy blend bar by bar) and 'Amateur habits, part 2' (12-27, the first named-series test). Old singles and carousels reached 0-1 and say nothing about the new design."
+    "Judge everything against the 3D-animation reels: they reach roughly 400-1,430, against 59-172 for the old text-on-black reels. Singles and carousels are dead, and even the 3D carousel (12-27) reached 2. Reels only.",
+    "The fix list is the proven winner and it repeats: '3 habits that make your mix sound amateur' scored 338 (1,434 reach, 24 saves), and part 2 scored 253 while still growing (1,051 reach, 24 saves, 2 shares, 25 likes). Three recognizable mistakes with a one-line fix each is the default main reel.",
+    "The rescue trick is second: the panic loop scored 216 (1,079 reach, 11 saves, 1 share). Its average watch was only 9.3s, so rescue reels need the fix up front and fewer steps.",
+    "Narrow single-problem reels have a lower ceiling whatever the wrapper: beatmatch drift got 559 reach and 4 saves, and 'Guess what's wrong' got 396 reach and 0 saves. Bundle narrow fixes into lists.",
+    "Beginner vs pro is mid-tier so far (456 reach, 5 saves, 1 share, score 71). It's worth another try later but it's well behind the fix list.",
+    "The quiz hook failed on its first try: 79% skip rate, 141 reach, 5.6s average watch and 0 comments. A/B/C cards on the first frame lose viewers. The owed part 2 should lead with the emergency and payoff and keep the cards short.",
+    "Curiosity-gap and guess-first hooks did not lower the skip rate (49-50%, against 44-48% for payoff-first), and they earned fewer saves. Stick with short payoff-first hooks under 8 words that name the problem ('3 habits that...', 'Track ending? Loop it.').",
+    "Saves track reach and score: 24, 24 and 11 on the top three, 0-5 on the rest. Every save-earning post fixed an audible problem with named controls and ended on a compact rhythmic rule ('One vocal. Same level. Same key.').",
+    "Shares come from 'we've all done this' lists (1 and 2 shares) and get-out-of-trouble moves (1). Still zero comments on any post, the quiz included, so don't design around comments for now.",
+    "Watch time is the lever inside the fix list: part 1 held 15.9s and scored 338, part 2 held 11.4s and scored 253. Test tighter pacing (habit and fix in the same scene, fewer scenes) to keep people through all three.",
+    "Conversion is still the bottleneck: about 2.7 follows per 1k reach, with 17 followers against a goal of 50. The first series promise (part 2, 'Part 3 next') converted at only 1.5 per 1k so far, so a named series alone doesn't lift follows. Followers rise on high-reach days (+4, +7), so reach from fix lists is the most reliable follower source for now.",
+    "Gig logistics checklists and habit or routine advice earned 0 saves. Stay on concrete technique with named controls and positions."
   ],
   "followers": {
     "2026-12-11": 0,
@@ -1732,9 +1748,54 @@
     "2026-12-24": 5,
     "2026-12-25": 5,
     "2026-12-26": 9,
-    "2026-12-27": 16
+    "2026-12-27": 16,
+    "2026-12-28": 17
   },
-  "pending": null,
+  "pending": {
+    "date": "2026-12-28",
+    "slot": "2026-12-27#2",
+    "theme": "Three transition habits that make a mix sound amateur, each with its fix: slamming the new track's fader up (ease in over 8 bars from the phrase), letting the old track stop dead (echo out over one bar), and forgetting to reset EQ and filter so the next track comes in thin (everything back to 12 o'clock after every mix).",
+    "caption": "Part 3: the transition habits. We've all done every one of these.\n\n1. Slamming the fader up \u2192 start on the phrase, ease in over 8 bars\n2. Old track stops dead \u2192 echo on 1 beat, fade out over a bar\n3. Forgetting to reset \u2192 EQs back to 12, filter centered, after every mix\n\nEase in. Echo out. Reset to twelve.\n\nSave this for your next practice session and send it to the friend whose next track always comes in with no bass.\n\n#djtips #beginnerdj #djtransitions #learntodj #ddjflx4 #djlife #mixingtips #bedroomdj",
+    "hypothesis": "Builds on what works (70%): the fix-list concept and the hook formula of the two best posts (338 and 253, 24 saves each), and it delivers the promised part 3 on transition habits. The one change: tighter pacing, with each habit and its fix in a single scene (5 scenes, about 80 words) and on-screen text that pairs problem and fix. I'm checking whether this lifts average watch from part 2's 11.4s back toward part 1's 15.9s, and reach and saves with it. The follow line goes back to a daily promise instead of a next-part promise, because the series promise converted at only 1.5 follows per 1k.",
+    "format": "reel",
+    "trial": false,
+    "concept": "Fix list",
+    "series": "Amateur habits, part 3",
+    "follow_line": "A new fix every day",
+    "scenes": [
+      {
+        "text": "3 *transition* habits that sound amateur",
+        "voice": "Three transition habits that make your mix sound amateur. And the fix for each.",
+        "action": "overview",
+        "label": ""
+      },
+      {
+        "text": "*Slamming* it in? Ease up over 8 bars",
+        "voice": "One: slamming the new track in. Start on the phrase, then ease the fader up over eight bars.",
+        "action": "channel_fader",
+        "label": "CHANNEL FADER"
+      },
+      {
+        "text": "Old track *stops dead*? Echo it out",
+        "voice": "Two: the old track just stops dead. Set echo to one beat, then fade it out over a bar.",
+        "action": "fx_echo",
+        "label": "ECHO FX"
+      },
+      {
+        "text": "Next track sounds *thin*? Reset to 12",
+        "voice": "Three: forgetting to reset, so the next track sounds thin. After every mix, EQs back to twelve, filter centered.",
+        "action": "eq_low",
+        "label": "LOW EQ"
+      },
+      {
+        "text": "*Ease in.* Echo out. *Reset to twelve.*",
+        "voice": "Ease in. Echo out. Reset to twelve. New fix every day.",
+        "action": "overview",
+        "label": ""
+      }
+    ],
+    "video": "images/2026-12-28_32.mp4"
+  },
   "failed_posts": [
     {
       "date": "2026-12-23",
@@ -1878,6 +1939,10 @@
     [
       1798411491,
       16
+    ],
+    [
+      1798427977,
+      17
     ]
   ],
   "trials_paused_until": 1798658119.1174402,
