@@ -15,7 +15,7 @@
     "2026-12-25": 0.15086,
     "2026-12-26": 0.39484,
     "2026-12-27": 0.77396,
-    "2026-12-28": 1.015784
+    "2026-12-28": 1.389432
   },
   "posts": [
     {
@@ -1908,22 +1908,35 @@
       ],
       "video": "images/2026-12-28_34.mp4",
       "media_id": "18658965817029603",
-      "posted_ts": 1798499007
+      "posted_ts": 1798499007,
+      "metrics": {
+        "likes": 0,
+        "comments": 0,
+        "reach": 0,
+        "saved": 0,
+        "shares": 0,
+        "views": 0,
+        "ig_reels_avg_watch_time": 0,
+        "reels_skip_rate": 0
+      },
+      "permalink": "https://www.instagram.com/reel/DhgoxbBv6bl/",
+      "scored_at": 1798499009.251064,
+      "score": 0.0
     }
   ],
   "lessons": [
-    "Judge everything against the 3D-animation reels: they reach roughly 500-1,440, against 59-174 for the old text-on-black reels. Singles and carousels are dead (reach 1). Reels only.",
-    "The fix list is the proven winner and it has repeated three times: part 1 scored 338 (1,438 reach, 24 saves), part 2 scored 267 (1,095 reach, 24 saves, 3 shares), and part 3 is at 218 and still growing (1,171 reach, 8 saves, 3.1 follows per 1k). Three recognizable mistakes with a one-line fix each is the default main reel.",
-    "Returns inside the fix list are sliding (338, 267, 218), and part 3 has 8 saves against 24 on the first two. Don't run it in back-to-back main slots; alternate with rescue tricks and keep each list on clearly audible problems such as red meters, two basslines, two vocals and volume jumps.",
-    "The rescue trick is level with the fix list on conversion: the panic loop scored 216 (1,079 reach, 11 saves, 3.3 follows per 1k, lowest skip rate at 44%). Its average watch was only 9.4s, so put the fix up front and use fewer steps.",
-    "Beginner vs pro is a solid third: 1,061 reach, 8 saves, 1 share and a score of 170. Its curiosity hook had the worst non-quiz skip rate (54.5%) and it converted at 2.1 follows per 1k. It's worth repeating with a payoff-first hook.",
-    "Narrow single-problem reels have a lower ceiling when framed as a diagnosis: beatmatch drift got 559 reach and 4 saves, and 'Guess what's wrong' got 529 reach and 1 save. The panic loop is the one single-problem reel that passed 1,000 reach, and it was a universal panic moment with a command hook. Bundle narrow fixes into lists.",
-    "The quiz is retired. It failed twice: skip rates of 79% and 74%, reach of 161 and 110, average watch under 6s, 0 comments, even with a named emergency and short cards. The 3-Second Save series is closed; emergency content goes in the normal rescue format.",
-    "Payoff-first hooks under 8 words that name the problem win ('3 habits that...', 'Track ending? Loop it.'): skip rate 44-48%, against 49-55% for curiosity or guess-first hooks, and they earn more saves.",
-    "Saves track reach and score: 24, 24 and 11 on the top posts, 0-8 on the rest. Every save-earning post fixed an audible problem with named controls and ended on a compact rhythmic rule ('One vocal. Same level. Same key.').",
-    "Shares come from 'we've all done this' lists (1-3 shares) and get-out-of-trouble moves (1). Still zero comments on any post, both quizzes included, so don't design around comments.",
-    "Tighter pacing helped watch time in the fix list: part 3, with habit and fix in the same scene, held 13.1s against 11.3s for part 2. Part 1 held 15.8s. Keep the problem and fix together and keep the scene count low (5 is enough).",
-    "Conversion is about 2.7-3 follows per 1k reach, so reach is the follower lever: +4, +7 and +7 on the days with 1,000+ reach reels. At 23 followers, the goal of 50 would need roughly 10k more reach, so don't burn a slot on low-reach experiments. A series promise alone doesn't lift follows (part 2 converted at 1.6 per 1k). Gig checklists and routine advice earned 0 saves, so stay on concrete technique."
+    "The 3D-animation reels are the benchmark: they reach roughly 500-1,440, against 59-174 for the old text-on-black reels. The old text-on-black carousels and singles reached 1, but the new 3D carousel is untested, so judge it fresh against the 3D reels on reach and saves per reach.",
+    "The fix list is the proven winner and has repeated three times: part 1 scored 338 (1,438 reach, 24 saves), part 2 scored 267 (1,095 reach, 24 saves, 3 shares), and part 3 is at 218 and still growing (1,171 reach, 8 saves, 3.1 follows per 1k). Three recognizable mistakes with a one-line fix each is the default main reel.",
+    "Returns inside the fix list are sliding (338, 267, 218), and saves fell from 24 to 8 on part 3. Don't run it in back-to-back main slots; alternate with rescue tricks and copy-this technique, and keep lists on clearly audible problems such as red meters, two basslines, two vocals and volume jumps.",
+    "The rescue trick is level with the fix list on conversion: the panic loop scored 216 (1,079 reach, 11 saves, 3.3 follows per 1k, lowest skip rate at 44%). Its average watch was only 9.4s, so put the fix up front and use fewer steps. The echo-out rescue has no data yet.",
+    "Beginner vs pro is a solid third: 1,061 reach, 8 saves, 1 share and a score of 170. Its curiosity hook had the worst non-quiz skip rate (54.5%) and it converted at 2.1 follows per 1k. Repeat it only with a payoff-first hook.",
+    "Narrow single-problem reels framed as a diagnosis have a lower ceiling: beatmatch drift got 559 reach and 4 saves, and 'Guess what's wrong' got 529 reach and 1 save. The panic loop is the one single-problem reel that passed 1,000 reach, and it was a universal panic moment with a command hook. Bundle narrow fixes into lists.",
+    "The quiz is retired. It failed twice: skip rates of 79% and 74%, reach of 161 and 110, average watch under 6s and 0 comments. Emergency content goes in the normal rescue format.",
+    "Payoff-first hooks under 8 words that name the problem or the payoff win ('3 habits that...', 'Track ending? Loop it.'): skip rate 44-48%, against 49-55% for curiosity or guess-first hooks, and they earn more saves.",
+    "Saves track reach and score: 24, 24 and 11 on the top posts, 0-8 on the rest. Every save-earning post used named controls with exact positions or counts and ended on a compact rhythmic rule ('One vocal. Same level. Same key.').",
+    "Shares come from 'we've all done this' lists (1-3 shares) and get-out-of-trouble moves (1). There are still zero comments on any post, so don't design around comments.",
+    "Tighter pacing helps: part 3, with problem and fix in the same scene, held 13.1s against 11.3s for part 2. Keep one move per scene or slide and keep the count low (5-7).",
+    "Conversion is about 2.7-3 follows per 1k reach, so reach is the follower lever: +4, +7 and +7 on the days with 1,000+ reach reels. At 23 followers, 50 by tomorrow would need roughly 10k more reach, so the goal is out of range without a breakout; don't chase it with bait. A series promise alone doesn't lift follows (part 2 converted at 1.6 per 1k). Gig checklists and routine advice earned 0 saves, so stay on concrete technique."
   ],
   "followers": {
     "2026-12-11": 0,
@@ -1943,7 +1956,89 @@
     "2026-12-27": 16,
     "2026-12-28": 23
   },
-  "pending": null,
+  "pending": {
+    "date": "2026-12-28",
+    "slot": "2026-12-28#carousel",
+    "theme": "Controller workflow: a fixed 4-pad hot cue layout to set on every track (Pad 1 first kick of the intro, Pad 2 16 bars before the drop, Pad 3 the drop, Pad 4 first beat of the outro), and how to chain two tracks with it: when the live track hits its Pad 4, start the next track from Pad 1.",
+    "caption": "Stop scrolling the waveform mid-mix.\n\nPut the same 4 hot cues on every track:\nPad 1: first kick of the intro\nPad 2: 16 bars before the drop\nPad 3: the drop\nPad 4: first beat of the outro\n\nThen the mix runs itself. When the live track hits Pad 4, start the next one from Pad 1.\n\nSave this and prep 10 tracks tonight. Follow @cuepoint.daily for a new move to copy every day.\n\n#djtips #beginnerdj #hotcues #djtutorial #ddjflx4 #learntodj #djworkflow #bedroomdj #mixingtips #djlife",
+    "hypothesis": "Exploration (30%): the first carousel in the new 3D design, using the 'Copy these settings' concept on a new theme (a fixed 4-pad hot cue layout). It keeps what earns saves on reels: a payoff-first hook under 8 words, named controls with exact counts, one move per slide and a compact rhythmic rule. It tests whether a 3D carousel gets real distribution (reach over 100, against 1 for the old text carousels) and whether a copy-this cheat sheet earns saves at or above the fix-list rate (about 2% of reach).",
+    "format": "carousel",
+    "concept": "Copy these settings",
+    "slides": [
+      {
+        "kind": "cover",
+        "title": "The 4 hot cues *every track* needs",
+        "body": "Same pads on every track. Set them once, mix faster.",
+        "visual": "overview",
+        "label": "COPY THIS",
+        "wrong": "",
+        "right": ""
+      },
+      {
+        "kind": "step",
+        "title": "Pad 1: the *first kick*",
+        "body": "Hot Cue mode on. Pause on the first kick of the intro and tap Pad 1. Every mix-in starts here, on the one.",
+        "visual": "hot_cue",
+        "label": "PAD 1",
+        "wrong": "",
+        "right": ""
+      },
+      {
+        "kind": "step",
+        "title": "Pad 2: *16 bars* before the drop",
+        "body": "From the drop, count back two 8-bar phrases (64 beats). Tap Pad 2 on beat 1. Start here for a short blend that lands on the drop.",
+        "visual": "phrase",
+        "label": "",
+        "wrong": "",
+        "right": ""
+      },
+      {
+        "kind": "step",
+        "title": "Pad 3: the *drop*",
+        "body": "Park on the first kick of the drop and tap Pad 3. One press gives you full energy for quick cuts and dead-air saves.",
+        "visual": "hot_cue",
+        "label": "PAD 3",
+        "wrong": "",
+        "right": ""
+      },
+      {
+        "kind": "step",
+        "title": "Pad 4: your *way out*",
+        "body": "First beat of the outro, where the bass and vocal leave. Tap Pad 4. Next track not ready? Hit a 4-beat loop here.",
+        "visual": "loop",
+        "label": "4-BEAT LOOP",
+        "wrong": "",
+        "right": ""
+      },
+      {
+        "kind": "step",
+        "title": "Now *chain* the two tracks",
+        "body": "When the live track hits its Pad 4, press play on the next track from Pad 1. Outro over intro, phrases lined up.",
+        "visual": "play_cue",
+        "label": "PLAY",
+        "wrong": "",
+        "right": ""
+      },
+      {
+        "kind": "rule",
+        "title": "Same four pads. Every track. No hunting mid-mix.",
+        "body": "Save this, then cue up 10 tracks tonight.",
+        "visual": "overview",
+        "label": "",
+        "wrong": "",
+        "right": ""
+      }
+    ],
+    "images": [
+      "images/2026-12-28_35_1.jpg",
+      "images/2026-12-28_35_2.jpg",
+      "images/2026-12-28_35_3.jpg",
+      "images/2026-12-28_35_4.jpg",
+      "images/2026-12-28_35_5.jpg",
+      "images/2026-12-28_35_6.jpg",
+      "images/2026-12-28_35_7.jpg"
+    ]
+  },
   "failed_posts": [
     {
       "date": "2026-12-23",
@@ -2098,6 +2193,10 @@
     ],
     [
       1798498793,
+      23
+    ],
+    [
+      1798499009,
       23
     ]
   ],
