@@ -1862,6 +1862,53 @@
       "permalink": "https://www.instagram.com/reel/Dhf77Jnh3xY/",
       "scored_at": 1798498793.227899,
       "score": 14.5
+    },
+    {
+      "date": "2026-12-28",
+      "slot": "2026-12-28#1",
+      "theme": "Mistake recovery / in-the-moment rescue: the next track is far too fast or slow to beatmatch. Don't force a blend. Echo the old track out over the last bar of the phrase and start the new one on the one of the next phrase from a hot cue, with trims matched.",
+      "caption": "Next track is way faster or slower and the tempo slider won't get you there? Stop forcing the blend.\n\n1. Hot cue a strong first beat on the new track. Match the trims.\n2. Last bar of the phrase: echo on the old track, ease its fader down.\n3. Next phrase starts: press play on the new one, fader up, on the one.\n\nNo overlap, no clashing kicks. Save this for the next time your tracks are miles apart.\n\nFollow @cuepoint.daily for a new fix every day.\n\n#djtips #beginnerdj #djtransitions #learntodj #echoout #ddjflx4 #djlife #bedroomdj #mixingtips #djtutorial",
+      "hypothesis": "Builds on what works (70%): the rescue trick is the account's best converter (panic loop: 1,079 reach, 11 saves, 3.3 follows per 1k, 44% skip), so this reuses its hook formula of a problem question plus a two-word command, with named controls and a compact closing rule. The test (30%): a new rescue moment (BPM gap too big to beatmatch) with the full fix finished by scene 3 and only 5 scenes. I'm checking whether fix-first pacing lifts average watch above the panic loop's 9.4s while keeping the skip rate under 48% and reach above 1,000.",
+      "format": "reel",
+      "trial": false,
+      "concept": "Rescue trick",
+      "series": null,
+      "follow_line": "A new fix every day",
+      "scenes": [
+        {
+          "text": "BPM gap too big? *Echo out.*",
+          "voice": "Next track's way faster? Don't force the beatmatch. Echo out and drop it in.",
+          "action": "tempo",
+          "label": "TEMPO"
+        },
+        {
+          "text": "Last bar: *echo on*, fader down",
+          "voice": "Last bar of the phrase: echo on the old track, then ease its fader down across the bar.",
+          "action": "fx_echo",
+          "label": "ECHO FX"
+        },
+        {
+          "text": "New track: play *on the one*",
+          "voice": "As the next phrase starts, press play on the new track. Fader up, right on the one.",
+          "action": "play_cue",
+          "label": "PLAY"
+        },
+        {
+          "text": "Prep: *hot cue* a strong first beat",
+          "voice": "Prep it first: hot cue on a strong first beat, trims matched so the volume doesn't jump.",
+          "action": "hot_cue",
+          "label": "HOT CUE"
+        },
+        {
+          "text": "Can't match it? *Don't blend it.*",
+          "voice": "Can't match it? Don't blend it. Echo out, drop on the one. Follow for a new fix every day.",
+          "action": "overview",
+          "label": ""
+        }
+      ],
+      "video": "images/2026-12-28_34.mp4",
+      "media_id": "18658965817029603",
+      "posted_ts": 1798499007
     }
   ],
   "lessons": [
@@ -1896,51 +1943,7 @@
     "2026-12-27": 16,
     "2026-12-28": 23
   },
-  "pending": {
-    "date": "2026-12-28",
-    "slot": "2026-12-28#1",
-    "theme": "Mistake recovery / in-the-moment rescue: the next track is far too fast or slow to beatmatch. Don't force a blend. Echo the old track out over the last bar of the phrase and start the new one on the one of the next phrase from a hot cue, with trims matched.",
-    "caption": "Next track is way faster or slower and the tempo slider won't get you there? Stop forcing the blend.\n\n1. Hot cue a strong first beat on the new track. Match the trims.\n2. Last bar of the phrase: echo on the old track, ease its fader down.\n3. Next phrase starts: press play on the new one, fader up, on the one.\n\nNo overlap, no clashing kicks. Save this for the next time your tracks are miles apart.\n\nFollow @cuepoint.daily for a new fix every day.\n\n#djtips #beginnerdj #djtransitions #learntodj #echoout #ddjflx4 #djlife #bedroomdj #mixingtips #djtutorial",
-    "hypothesis": "Builds on what works (70%): the rescue trick is the account's best converter (panic loop: 1,079 reach, 11 saves, 3.3 follows per 1k, 44% skip), so this reuses its hook formula of a problem question plus a two-word command, with named controls and a compact closing rule. The test (30%): a new rescue moment (BPM gap too big to beatmatch) with the full fix finished by scene 3 and only 5 scenes. I'm checking whether fix-first pacing lifts average watch above the panic loop's 9.4s while keeping the skip rate under 48% and reach above 1,000.",
-    "format": "reel",
-    "trial": false,
-    "concept": "Rescue trick",
-    "series": null,
-    "follow_line": "A new fix every day",
-    "scenes": [
-      {
-        "text": "BPM gap too big? *Echo out.*",
-        "voice": "Next track's way faster? Don't force the beatmatch. Echo out and drop it in.",
-        "action": "tempo",
-        "label": "TEMPO"
-      },
-      {
-        "text": "Last bar: *echo on*, fader down",
-        "voice": "Last bar of the phrase: echo on the old track, then ease its fader down across the bar.",
-        "action": "fx_echo",
-        "label": "ECHO FX"
-      },
-      {
-        "text": "New track: play *on the one*",
-        "voice": "As the next phrase starts, press play on the new track. Fader up, right on the one.",
-        "action": "play_cue",
-        "label": "PLAY"
-      },
-      {
-        "text": "Prep: *hot cue* a strong first beat",
-        "voice": "Prep it first: hot cue on a strong first beat, trims matched so the volume doesn't jump.",
-        "action": "hot_cue",
-        "label": "HOT CUE"
-      },
-      {
-        "text": "Can't match it? *Don't blend it.*",
-        "voice": "Can't match it? Don't blend it. Echo out, drop on the one. Follow for a new fix every day.",
-        "action": "overview",
-        "label": ""
-      }
-    ],
-    "video": "images/2026-12-28_34.mp4"
-  },
+  "pending": null,
   "failed_posts": [
     {
       "date": "2026-12-23",
