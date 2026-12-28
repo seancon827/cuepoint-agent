@@ -1717,6 +1717,53 @@
       "scored_at": 1798427976.8165295,
       "follows_est": 0.36,
       "score": 70.8
+    },
+    {
+      "date": "2026-12-28",
+      "slot": "2026-12-27#2",
+      "theme": "Three transition habits that make a mix sound amateur, each with its fix: slamming the new track's fader up (ease in over 8 bars from the phrase), letting the old track stop dead (echo out over one bar), and forgetting to reset EQ and filter so the next track comes in thin (everything back to 12 o'clock after every mix).",
+      "caption": "Part 3: the transition habits. We've all done every one of these.\n\n1. Slamming the fader up \u2192 start on the phrase, ease in over 8 bars\n2. Old track stops dead \u2192 echo on 1 beat, fade out over a bar\n3. Forgetting to reset \u2192 EQs back to 12, filter centered, after every mix\n\nEase in. Echo out. Reset to twelve.\n\nSave this for your next practice session and send it to the friend whose next track always comes in with no bass.\n\n#djtips #beginnerdj #djtransitions #learntodj #ddjflx4 #djlife #mixingtips #bedroomdj",
+      "hypothesis": "Builds on what works (70%): the fix-list concept and the hook formula of the two best posts (338 and 253, 24 saves each), and it delivers the promised part 3 on transition habits. The one change: tighter pacing, with each habit and its fix in a single scene (5 scenes, about 80 words) and on-screen text that pairs problem and fix. I'm checking whether this lifts average watch from part 2's 11.4s back toward part 1's 15.9s, and reach and saves with it. The follow line goes back to a daily promise instead of a next-part promise, because the series promise converted at only 1.5 follows per 1k.",
+      "format": "reel",
+      "trial": false,
+      "concept": "Fix list",
+      "series": "Amateur habits, part 3",
+      "follow_line": "A new fix every day",
+      "scenes": [
+        {
+          "text": "3 *transition* habits that sound amateur",
+          "voice": "Three transition habits that make your mix sound amateur. And the fix for each.",
+          "action": "overview",
+          "label": ""
+        },
+        {
+          "text": "*Slamming* it in? Ease up over 8 bars",
+          "voice": "One: slamming the new track in. Start on the phrase, then ease the fader up over eight bars.",
+          "action": "channel_fader",
+          "label": "CHANNEL FADER"
+        },
+        {
+          "text": "Old track *stops dead*? Echo it out",
+          "voice": "Two: the old track just stops dead. Set echo to one beat, then fade it out over a bar.",
+          "action": "fx_echo",
+          "label": "ECHO FX"
+        },
+        {
+          "text": "Next track sounds *thin*? Reset to 12",
+          "voice": "Three: forgetting to reset, so the next track sounds thin. After every mix, EQs back to twelve, filter centered.",
+          "action": "eq_low",
+          "label": "LOW EQ"
+        },
+        {
+          "text": "*Ease in.* Echo out. *Reset to twelve.*",
+          "voice": "Ease in. Echo out. Reset to twelve. New fix every day.",
+          "action": "overview",
+          "label": ""
+        }
+      ],
+      "video": "images/2026-12-28_32.mp4",
+      "media_id": "18463230415125775",
+      "posted_ts": 1798428184
     }
   ],
   "lessons": [
@@ -1751,51 +1798,7 @@
     "2026-12-27": 16,
     "2026-12-28": 17
   },
-  "pending": {
-    "date": "2026-12-28",
-    "slot": "2026-12-27#2",
-    "theme": "Three transition habits that make a mix sound amateur, each with its fix: slamming the new track's fader up (ease in over 8 bars from the phrase), letting the old track stop dead (echo out over one bar), and forgetting to reset EQ and filter so the next track comes in thin (everything back to 12 o'clock after every mix).",
-    "caption": "Part 3: the transition habits. We've all done every one of these.\n\n1. Slamming the fader up \u2192 start on the phrase, ease in over 8 bars\n2. Old track stops dead \u2192 echo on 1 beat, fade out over a bar\n3. Forgetting to reset \u2192 EQs back to 12, filter centered, after every mix\n\nEase in. Echo out. Reset to twelve.\n\nSave this for your next practice session and send it to the friend whose next track always comes in with no bass.\n\n#djtips #beginnerdj #djtransitions #learntodj #ddjflx4 #djlife #mixingtips #bedroomdj",
-    "hypothesis": "Builds on what works (70%): the fix-list concept and the hook formula of the two best posts (338 and 253, 24 saves each), and it delivers the promised part 3 on transition habits. The one change: tighter pacing, with each habit and its fix in a single scene (5 scenes, about 80 words) and on-screen text that pairs problem and fix. I'm checking whether this lifts average watch from part 2's 11.4s back toward part 1's 15.9s, and reach and saves with it. The follow line goes back to a daily promise instead of a next-part promise, because the series promise converted at only 1.5 follows per 1k.",
-    "format": "reel",
-    "trial": false,
-    "concept": "Fix list",
-    "series": "Amateur habits, part 3",
-    "follow_line": "A new fix every day",
-    "scenes": [
-      {
-        "text": "3 *transition* habits that sound amateur",
-        "voice": "Three transition habits that make your mix sound amateur. And the fix for each.",
-        "action": "overview",
-        "label": ""
-      },
-      {
-        "text": "*Slamming* it in? Ease up over 8 bars",
-        "voice": "One: slamming the new track in. Start on the phrase, then ease the fader up over eight bars.",
-        "action": "channel_fader",
-        "label": "CHANNEL FADER"
-      },
-      {
-        "text": "Old track *stops dead*? Echo it out",
-        "voice": "Two: the old track just stops dead. Set echo to one beat, then fade it out over a bar.",
-        "action": "fx_echo",
-        "label": "ECHO FX"
-      },
-      {
-        "text": "Next track sounds *thin*? Reset to 12",
-        "voice": "Three: forgetting to reset, so the next track sounds thin. After every mix, EQs back to twelve, filter centered.",
-        "action": "eq_low",
-        "label": "LOW EQ"
-      },
-      {
-        "text": "*Ease in.* Echo out. *Reset to twelve.*",
-        "voice": "Ease in. Echo out. Reset to twelve. New fix every day.",
-        "action": "overview",
-        "label": ""
-      }
-    ],
-    "video": "images/2026-12-28_32.mp4"
-  },
+  "pending": null,
   "failed_posts": [
     {
       "date": "2026-12-23",
