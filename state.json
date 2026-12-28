@@ -1778,6 +1778,77 @@
       "scored_at": 1798475255.864446,
       "follows_est": 3.59,
       "score": 217.95
+    },
+    {
+      "date": "2026-12-28",
+      "slot": "2026-12-28#0",
+      "theme": "Mistake recovery quiz: dead air mid-set (the music stops and nothing is playing). The save is to hit a hot cue on the next track's drop with the fader up, not a slow fade-in and not restarting the old track. Prep habit: one hot cue on the first drop of every track, always on the same pad.",
+      "caption": "Dead air happens to everyone. The save: fader up, hot cue the drop of your next track, and commit. A slow fade just makes the silence longer. Prep tonight: put one hot cue on the first drop of every track, always on the same pad, so you're one press from a save. Which one did you pick? Follow @cuepoint.daily for a new fix every day.\n\n#djtips #beginnerdj #djlife #learntodj #ddjflx4 #djtutorial #hotcues #bedroomdj",
+      "hypothesis": "Delivers the promised 3-Second Save part 2 and gives the quiz one fair retest. The content is a rescue moment with named controls, a prep step worth saving and a compact rule, which is what earned saves on the panic loop. The one change is the hook: a named emergency in the first two words ('Dead air mid-set') with two-to-four-word cards, instead of part 1's open question. If the skip rate drops from 79% to under about 55% and reach passes 500, the quiz stays in rotation. If not, the series ends here, which is why the follow line promises daily fixes and not a part 3.",
+      "format": "reel",
+      "trial": false,
+      "concept": "3-second save quiz",
+      "series": "3-Second Save, part 2",
+      "follow_line": "A new fix every day",
+      "scenes": [
+        {
+          "text": "*Dead air* mid-set. 3 seconds. Your move?",
+          "voice": "Dead air mid-set. The music just stopped. Fade in slow, hot cue the drop, or restart the old track?",
+          "action": "quiz",
+          "label": "",
+          "options": [
+            "Fade in slow",
+            "Hot cue the drop",
+            "Restart old track"
+          ],
+          "answer": -1
+        },
+        {
+          "text": "*Lock it in*",
+          "voice": "Three. Two. One.",
+          "action": "quiz",
+          "label": "",
+          "options": [
+            "Fade in slow",
+            "Hot cue the drop",
+            "Restart old track"
+          ],
+          "answer": -1
+        },
+        {
+          "text": "*Hot cue* the drop",
+          "voice": "Hot cue the drop. Fader up, hit the pad, and the silence sounds planned.",
+          "action": "quiz",
+          "label": "",
+          "options": [
+            "Fade in slow",
+            "Hot cue the drop",
+            "Restart old track"
+          ],
+          "answer": 1
+        },
+        {
+          "text": "Slow fade = *longer silence*",
+          "voice": "A slow fade stretches the silence. Restarting the old track replays what they just heard.",
+          "action": "channel_fader",
+          "label": "CHANNEL FADER"
+        },
+        {
+          "text": "Prep: one *hot cue* on every drop",
+          "voice": "Prep it at home: one hot cue on the first drop of every track, same pad every time.",
+          "action": "hot_cue",
+          "label": "HOT CUE"
+        },
+        {
+          "text": "Dead air? *Drop*, don't fade.",
+          "voice": "Dead air? Drop, don't fade. Follow for a new fix daily.",
+          "action": "overview",
+          "label": ""
+        }
+      ],
+      "video": "images/2026-12-28_33.mp4",
+      "media_id": "17974446402251194",
+      "posted_ts": 1798475500
     }
   ],
   "lessons": [
@@ -1812,75 +1883,7 @@
     "2026-12-27": 16,
     "2026-12-28": 23
   },
-  "pending": {
-    "date": "2026-12-28",
-    "slot": "2026-12-28#0",
-    "theme": "Mistake recovery quiz: dead air mid-set (the music stops and nothing is playing). The save is to hit a hot cue on the next track's drop with the fader up, not a slow fade-in and not restarting the old track. Prep habit: one hot cue on the first drop of every track, always on the same pad.",
-    "caption": "Dead air happens to everyone. The save: fader up, hot cue the drop of your next track, and commit. A slow fade just makes the silence longer. Prep tonight: put one hot cue on the first drop of every track, always on the same pad, so you're one press from a save. Which one did you pick? Follow @cuepoint.daily for a new fix every day.\n\n#djtips #beginnerdj #djlife #learntodj #ddjflx4 #djtutorial #hotcues #bedroomdj",
-    "hypothesis": "Delivers the promised 3-Second Save part 2 and gives the quiz one fair retest. The content is a rescue moment with named controls, a prep step worth saving and a compact rule, which is what earned saves on the panic loop. The one change is the hook: a named emergency in the first two words ('Dead air mid-set') with two-to-four-word cards, instead of part 1's open question. If the skip rate drops from 79% to under about 55% and reach passes 500, the quiz stays in rotation. If not, the series ends here, which is why the follow line promises daily fixes and not a part 3.",
-    "format": "reel",
-    "trial": false,
-    "concept": "3-second save quiz",
-    "series": "3-Second Save, part 2",
-    "follow_line": "A new fix every day",
-    "scenes": [
-      {
-        "text": "*Dead air* mid-set. 3 seconds. Your move?",
-        "voice": "Dead air mid-set. The music just stopped. Fade in slow, hot cue the drop, or restart the old track?",
-        "action": "quiz",
-        "label": "",
-        "options": [
-          "Fade in slow",
-          "Hot cue the drop",
-          "Restart old track"
-        ],
-        "answer": -1
-      },
-      {
-        "text": "*Lock it in*",
-        "voice": "Three. Two. One.",
-        "action": "quiz",
-        "label": "",
-        "options": [
-          "Fade in slow",
-          "Hot cue the drop",
-          "Restart old track"
-        ],
-        "answer": -1
-      },
-      {
-        "text": "*Hot cue* the drop",
-        "voice": "Hot cue the drop. Fader up, hit the pad, and the silence sounds planned.",
-        "action": "quiz",
-        "label": "",
-        "options": [
-          "Fade in slow",
-          "Hot cue the drop",
-          "Restart old track"
-        ],
-        "answer": 1
-      },
-      {
-        "text": "Slow fade = *longer silence*",
-        "voice": "A slow fade stretches the silence. Restarting the old track replays what they just heard.",
-        "action": "channel_fader",
-        "label": "CHANNEL FADER"
-      },
-      {
-        "text": "Prep: one *hot cue* on every drop",
-        "voice": "Prep it at home: one hot cue on the first drop of every track, same pad every time.",
-        "action": "hot_cue",
-        "label": "HOT CUE"
-      },
-      {
-        "text": "Dead air? *Drop*, don't fade.",
-        "voice": "Dead air? Drop, don't fade. Follow for a new fix daily.",
-        "action": "overview",
-        "label": ""
-      }
-    ],
-    "video": "images/2026-12-28_33.mp4"
-  },
+  "pending": null,
   "failed_posts": [
     {
       "date": "2026-12-23",
