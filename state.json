@@ -16,7 +16,7 @@
     "2026-12-26": 0.39484,
     "2026-12-27": 0.77396,
     "2026-12-28": 1.389432,
-    "2026-12-29": 0.254272
+    "2026-12-29": 0.573048
   },
   "posts": [
     {
@@ -1135,7 +1135,7 @@
       },
       "permalink": "https://www.instagram.com/reel/DhYV0RhpX71/",
       "score": 8.8,
-      "scored_at": 1798475255.864446,
+      "scored_at": 1798564289.9516687,
       "follows_est": 0.15
     },
     {
@@ -1188,17 +1188,17 @@
       "metrics": {
         "likes": 19,
         "comments": 0,
-        "reach": 1438,
+        "reach": 1442,
         "saved": 24,
         "shares": 1,
-        "views": 1755,
-        "ig_reels_avg_watch_time": 15850,
-        "reels_skip_rate": 48.2
+        "views": 1759,
+        "ig_reels_avg_watch_time": 15833,
+        "reels_skip_rate": 48.3
       },
       "permalink": "https://www.instagram.com/reel/DhZZxZrhW8H/",
-      "score": 338.65,
-      "scored_at": 1798498793.227899,
-      "follows_est": 4.79
+      "score": 339.1,
+      "scored_at": 1798564289.9516687,
+      "follows_est": 4.8
     },
     {
       "date": "2026-12-26",
@@ -1250,7 +1250,7 @@
       "metrics": {
         "likes": 7,
         "comments": 0,
-        "reach": 559,
+        "reach": 560,
         "saved": 4,
         "shares": 0,
         "views": 694,
@@ -1258,8 +1258,8 @@
         "reels_skip_rate": 44.6
       },
       "permalink": "https://www.instagram.com/reel/DhaxHoCBCgf/",
-      "score": 69.2,
-      "scored_at": 1798498793.227899,
+      "score": 69.25,
+      "scored_at": 1798564289.9516687,
       "follows_est": 0.57
     },
     {
@@ -1321,13 +1321,13 @@
         "reach": 1079,
         "saved": 11,
         "shares": 1,
-        "views": 1315,
-        "ig_reels_avg_watch_time": 9351,
+        "views": 1316,
+        "ig_reels_avg_watch_time": 9355,
         "reels_skip_rate": 44.2
       },
       "permalink": "https://www.instagram.com/reel/DhbQOZUuFhb/",
       "score": 216.7,
-      "scored_at": 1798498793.227899,
+      "scored_at": 1798564289.9516687,
       "follows_est": 3.51
     },
     {
@@ -1427,15 +1427,15 @@
       "metrics": {
         "likes": 0,
         "comments": 0,
-        "reach": 2,
+        "reach": 3,
         "saved": 0,
         "shares": 0,
         "follows": 0,
         "profile_visits": 0
       },
       "permalink": "https://www.instagram.com/p/DhdJTHvDkkb/",
-      "scored_at": 1798498793.227899,
-      "score": 0.1,
+      "scored_at": 1798564289.9516687,
+      "score": 0.15,
       "follows_est": 0.0
     },
     {
@@ -1490,12 +1490,12 @@
         "reach": 1095,
         "saved": 24,
         "shares": 3,
-        "views": 1278,
-        "ig_reels_avg_watch_time": 11277,
-        "reels_skip_rate": 49.5
+        "views": 1281,
+        "ig_reels_avg_watch_time": 11273,
+        "reels_skip_rate": 49.6
       },
       "permalink": "https://www.instagram.com/reel/DhdpoGDCwU3/",
-      "scored_at": 1798498793.227899,
+      "scored_at": 1798564289.9516687,
       "score": 267.25,
       "follows_est": 1.7
     },
@@ -1555,17 +1555,17 @@
       "metrics": {
         "likes": 6,
         "comments": 0,
-        "reach": 529,
+        "reach": 530,
         "saved": 1,
         "shares": 0,
-        "views": 617,
-        "ig_reels_avg_watch_time": 8982,
-        "reels_skip_rate": 49
+        "views": 618,
+        "ig_reels_avg_watch_time": 9004,
+        "reels_skip_rate": 48.9
       },
       "permalink": "https://www.instagram.com/reel/Dhdp9u4zvVt/",
-      "scored_at": 1798498793.227899,
+      "scored_at": 1798564289.9516687,
       "follows_est": 1.27,
-      "score": 69.2
+      "score": 69.25
     },
     {
       "date": "2026-12-27",
@@ -1648,7 +1648,7 @@
         "reels_skip_rate": 79.9
       },
       "permalink": "https://www.instagram.com/reel/DheBBb0vDo0/",
-      "scored_at": 1798498793.227899,
+      "scored_at": 1798564289.9516687,
       "score": 14.5,
       "follows_est": 0.17
     },
@@ -1707,17 +1707,17 @@
       "metrics": {
         "likes": 14,
         "comments": 0,
-        "reach": 1061,
+        "reach": 1065,
         "saved": 8,
         "shares": 1,
-        "views": 1267,
-        "ig_reels_avg_watch_time": 11279,
-        "reels_skip_rate": 54.5
+        "views": 1273,
+        "ig_reels_avg_watch_time": 11337,
+        "reels_skip_rate": 54.3
       },
       "permalink": "https://www.instagram.com/reel/DheCG-yPFTU/",
-      "scored_at": 1798498793.227899,
-      "follows_est": 2.22,
-      "score": 170.55
+      "scored_at": 1798564289.9516687,
+      "follows_est": 2.23,
+      "score": 171.0
     },
     {
       "date": "2026-12-28",
@@ -1768,17 +1768,17 @@
       "metrics": {
         "likes": 22,
         "comments": 0,
-        "reach": 1171,
+        "reach": 1173,
         "saved": 8,
         "shares": 1,
-        "views": 1394,
-        "ig_reels_avg_watch_time": 13053,
-        "reels_skip_rate": 46.9
+        "views": 1396,
+        "ig_reels_avg_watch_time": 13046,
+        "reels_skip_rate": 47
       },
       "permalink": "https://www.instagram.com/reel/Dhehr3sMhms/",
-      "scored_at": 1798498793.227899,
-      "follows_est": 3.59,
-      "score": 218.3
+      "scored_at": 1798564289.9516687,
+      "follows_est": 3.6,
+      "score": 218.65
     },
     {
       "date": "2026-12-28",
@@ -1853,16 +1853,17 @@
       "metrics": {
         "likes": 1,
         "comments": 0,
-        "reach": 110,
+        "reach": 127,
         "saved": 0,
         "shares": 1,
-        "views": 126,
-        "ig_reels_avg_watch_time": 4754,
-        "reels_skip_rate": 74.1
+        "views": 144,
+        "ig_reels_avg_watch_time": 4778,
+        "reels_skip_rate": 72.7
       },
       "permalink": "https://www.instagram.com/reel/Dhf77Jnh3xY/",
-      "scored_at": 1798498793.227899,
-      "score": 14.5
+      "scored_at": 1798564289.9516687,
+      "score": 16.85,
+      "follows_est": 0.06
     },
     {
       "date": "2026-12-28",
@@ -1911,18 +1912,19 @@
       "media_id": "18658965817029603",
       "posted_ts": 1798499007,
       "metrics": {
-        "likes": 0,
+        "likes": 26,
         "comments": 0,
-        "reach": 0,
-        "saved": 0,
-        "shares": 0,
-        "views": 0,
-        "ig_reels_avg_watch_time": 0,
-        "reels_skip_rate": 0
+        "reach": 1016,
+        "saved": 19,
+        "shares": 1,
+        "views": 1185,
+        "ig_reels_avg_watch_time": 10070,
+        "reels_skip_rate": 38.5
       },
       "permalink": "https://www.instagram.com/reel/DhgoxbBv6bl/",
-      "scored_at": 1798499009.251064,
-      "score": 0.0
+      "scored_at": 1798564289.9516687,
+      "score": 274.55,
+      "follows_est": 3.79
     },
     {
       "date": "2026-12-28",
@@ -2011,15 +2013,16 @@
       "metrics": {
         "likes": 0,
         "comments": 0,
-        "reach": 0,
+        "reach": 5,
         "saved": 0,
         "shares": 0,
         "follows": 0,
         "profile_visits": 0
       },
       "permalink": "https://www.instagram.com/p/DhgpK4ND1k-/",
-      "scored_at": 1798506232.757928,
-      "score": 0.0
+      "scored_at": 1798564289.9516687,
+      "score": 0.75,
+      "follows_est": 0.02
     },
     {
       "date": "2026-12-29",
@@ -2066,22 +2069,36 @@
       ],
       "video": "images/2026-12-29_36.mp4",
       "media_id": "18124600375800161",
-      "posted_ts": 1798506450
+      "posted_ts": 1798506450,
+      "metrics": {
+        "likes": 20,
+        "comments": 0,
+        "reach": 1362,
+        "saved": 26,
+        "shares": 7,
+        "views": 1551,
+        "ig_reels_avg_watch_time": 9782,
+        "reels_skip_rate": 46.9
+      },
+      "permalink": "https://www.instagram.com/reel/Dhg27zHhXoI/",
+      "scored_at": 1798564289.9516687,
+      "follows_est": 5.08,
+      "score": 401.1
     }
   ],
   "lessons": [
-    "The 3D-animation reels are the benchmark: they reach roughly 500-1,440, against 59-174 for the old text-on-black reels. The first 3D carousel (4 hot cues) has no data yet, so judge it fresh on reach and saves per reach once numbers arrive.",
-    "The fix list is the proven winner and has repeated three times: part 1 scored 338 (1,438 reach, 24 saves), part 2 scored 267 (1,095 reach, 24 saves, 3 shares), part 3 scored 218 (1,171 reach, 8 saves, 3.1 follows per 1k). A list of three with one line each is the default main reel structure.",
-    "Returns inside the 'amateur habits' list are sliding (338, 267, 218), and saves fell from 24 to 8 on part 3. Don't repeat the same hook wording a fourth time in a row; keep the three-item list but change the framing or topic, and alternate with rescue tricks and copy-this technique.",
-    "The rescue trick is level with the fix list on conversion: the panic loop scored 216 (1,079 reach, 11 saves, 3.3 follows per 1k, lowest skip rate at 44%). Its average watch was only 9.4s, so put the fix up front and use fewer steps. The echo-out rescue has no data yet.",
-    "Beginner vs pro is a solid third: 1,061 reach, 8 saves, 1 share and a score of 170. Its curiosity hook had the worst non-quiz skip rate (54.5%) and it converted at 2.1 follows per 1k. Repeat it only with a payoff-first hook.",
-    "Narrow single-problem reels framed as a diagnosis have a lower ceiling: beatmatch drift got 559 reach and 4 saves, and 'Guess what's wrong' got 529 reach and 1 save. The panic loop is the one single-problem reel that passed 1,000 reach, and it was a universal panic moment with a command hook. Bundle narrow fixes into lists.",
-    "The quiz is retired and the 3-Second Save series is closed. It failed twice: skip rates of 79% and 74%, reach of 161 and 110, average watch under 6s and 0 comments. Emergency content goes in the normal rescue format.",
-    "Payoff-first hooks under 8 words that name the problem or the payoff win ('3 habits that...', 'Track ending? Loop it.'): skip rate 44-48%, against 49-55% for curiosity or guess-first hooks, and they earn more saves.",
-    "Saves track reach and score: 24, 24 and 11 on the top posts, 0-8 on the rest. Every save-earning post used named controls with exact positions or counts and ended on a compact rhythmic rule ('One vocal. Same level. Same key.').",
-    "Shares come from 'we've all done this' lists (1-3 shares) and get-out-of-trouble moves (1). There are still zero comments on any post, so don't design around comments.",
-    "Tighter pacing helps: part 3, with problem and fix in the same scene, held 13.1s against 11.3s for part 2. Keep one move per scene and keep the scene count low (5-6).",
-    "Conversion is about 2.8-3 follows per 1k reach, so reach is the follower lever: +4, +7 and +7 on the days with 1,000+ reach reels. At 24 followers, 50 today would need roughly 9k more reach, so the goal is out of range without a breakout; don't chase it with bait. A series promise alone doesn't lift follows (part 2 converted at 1.6 per 1k). Gig checklists and routine advice earned 0 saves, so stay on concrete technique."
+    "3D-animation reels are the only format that gets distribution: they reach roughly 500-1,440. The first 3D carousel (4 hot cues) got 5 reach, and the old singles and carousels got 1. Put everything into reels.",
+    "The three-item list with one line each is the default main reel. Its best version so far is the positive 'One control, three uses' framing: '3 filter moves that sound pro' scored 401 while still growing (1,362 reach, 26 saves, 7 shares, 3.7 follows per 1k).",
+    "The 'amateur habits' wording slid across three parts (338, 267, 218, with saves falling from 24 to 8), and the positive 'moves that sound pro' reframe reversed it. That series is closed at three parts. Keep the list, rotate the control and the framing, and never run the same hook wording more than twice in a row.",
+    "The rescue trick is the second pillar. 'BPM gap too big? Echo out.' scored 274 while still growing (1,016 reach, 19 saves, 3.7 follows per 1k, the lowest skip rate yet at 38.5%). The panic loop scored 216 (1,079 reach, 11 saves, 3.3 per 1k). Alternate rescues with three-move lists.",
+    "The hook that wins rescues is a problem question plus a two-word command ('Track ending? Loop it.', 'BPM gap too big? Echo out.'): skip rates of 38-44%. For lists, a payoff-first hook under 8 words ('3 X moves that sound pro') gets 47-48%. Curiosity or guess-first hooks get 49-55% and fewer saves.",
+    "Beginner vs pro is a solid third: 1,065 reach, 8 saves and a score of 171, but its curiosity hook had a 54% skip rate and it converted at 2.1 follows per 1k. Repeat it only with a payoff-first hook.",
+    "Narrow single-problem diagnosis reels have a lower ceiling: beatmatch drift got 560 reach and 4 saves, and 'Guess what's wrong' got 530 reach and 1 save. Single-problem reels only pass 1,000 reach as universal panic moments with a command hook. Bundle narrow fixes into lists.",
+    "The quiz is retired and the 3-Second Save series is closed. It failed twice: skip rates of 74-79%, reach of 110-161 and 0 comments. Emergency content goes in the normal rescue format.",
+    "Saves track score: 26, 24, 24, 19 and 11 on the top posts, against 0-8 on the rest. Every save-earning post used named controls with exact knob positions or bar counts and ended on a compact rhythmic rule.",
+    "Shares come from lists people recognise themselves in or want to try: the filter moves got 7 and the habit lists got 1-3. Rescues get 1. There are still zero comments on any post, so don't design around comments.",
+    "Pacing: put problem and fix in the same scene, one move per scene, 5-6 scenes. Average watch is 10-16s, so put the first move right after the hook and keep the voiceover lean.",
+    "Conversion is now about 3-3.7 follows per 1k reach on the best reels, so reach is the follower lever (+4, +7, +7 and +10 on the days with 1,000+ reach reels). At 33 followers, 50 today would need roughly 5k+ more reach, so it's out of range without a breakout; don't chase it with bait. A generic series promise didn't lift follows (1.6 per 1k on habits part 2), and a specific next-episode promise is still untested. Gig checklists and routine advice earned 0 saves, so stay on concrete technique."
   ],
   "followers": {
     "2026-12-11": 0,
@@ -2100,9 +2117,53 @@
     "2026-12-26": 9,
     "2026-12-27": 16,
     "2026-12-28": 23,
-    "2026-12-29": 24
+    "2026-12-29": 33
   },
-  "pending": null,
+  "pending": {
+    "date": "2026-12-29",
+    "slot": "2026-12-29#0",
+    "theme": "One control, three uses: three loop moves with exact counts. Stretch a short intro (4-beat loop on the new track's first bar, lows cut, exit on the one), buy time (4-beat loop on the outro drums while you cue the next track), and the build (loop the old track 4 bars before the new drop, halve it every bar, fader down on the one).",
+    "caption": "3 loop moves, one button.\n\n1. Stretch a short intro: 4-beat loop on the new track's first bar, lows cut. Blend it in, exit the loop on the one, then swap the bass.\n2. Buy time: 4-beat loop on the outro drums while you cue the next track in your headphones.\n3. The build: loop the old track 4 bars before the new drop. Halve it every bar (4 beats, 2, 1, half), then fader down on the one.\n\nLoop it. Count it. Exit on the one.\n\nSave this for your next practice session. Next up in the series: 3 echo moves.\n\n#djtips #learntodj #beginnerdj #djtransitions #ddjflx4 #djlife #djpractice #mixingtips",
+    "hypothesis": "Builds on what works (70%): the '3 X moves that sound pro' three-use list that is the current best post (filter: 401 score, 26 saves, 7 shares), with the same payoff-first hook, one move per scene, exact counts and a rhythmic closing rule, on a new control (loop). The one change: it's framed as a named series with a specific next episode ('Next: 3 echo moves') instead of a generic follow line. I'm checking whether a concrete next-part promise lifts conversion above 3.7 follows per 1k while reach holds above 1,000 and saves stay near 20.",
+    "format": "reel",
+    "trial": false,
+    "concept": "One control, three uses",
+    "series": "Three moves, part 2",
+    "follow_line": "Next: 3 echo moves",
+    "scenes": [
+      {
+        "text": "3 *loop* moves that sound pro",
+        "voice": "Three loop moves that sound pro.",
+        "action": "loop",
+        "label": "LOOP"
+      },
+      {
+        "text": "1. Short intro? *Loop 4 beats*, lows cut",
+        "voice": "One: short intro? Loop the new track's first four beats, lows cut. Blend it in, then exit on the one.",
+        "action": "loop",
+        "label": "4-BEAT LOOP"
+      },
+      {
+        "text": "2. Running out? *Loop the outro* drums",
+        "voice": "Two: track running out? Loop four beats of outro drums. Now cue the next one in your headphones.",
+        "action": "headphone_cue",
+        "label": "HEADPHONE CUE"
+      },
+      {
+        "text": "3. The build: halve the loop *every bar*",
+        "voice": "Three: the build. Loop the old track four bars before the new drop. Halve it every bar, then fader down on the one.",
+        "action": "loop",
+        "label": "LOOP HALVE"
+      },
+      {
+        "text": "*Loop it.* Count it. Exit on the one.",
+        "voice": "Loop it. Count it. Exit on the one. Follow for three echo moves next.",
+        "action": "overview",
+        "label": ""
+      }
+    ],
+    "video": "images/2026-12-29_37.mp4"
+  },
   "failed_posts": [
     {
       "date": "2026-12-23",
@@ -2266,6 +2327,10 @@
     [
       1798506233,
       24
+    ],
+    [
+      1798564290,
+      33
     ]
   ],
   "trials_paused_until": 1798658119.1174402,
