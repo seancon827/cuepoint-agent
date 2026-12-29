@@ -2020,6 +2020,53 @@
       "permalink": "https://www.instagram.com/p/DhgpK4ND1k-/",
       "scored_at": 1798506232.757928,
       "score": 0.0
+    },
+    {
+      "date": "2026-12-29",
+      "slot": "2026-12-28#2",
+      "theme": "One control, three uses: three filter knob moves with exact positions and counts. The smooth exit (old track's filter turned right over 8 bars), the sneak in (new track starts at 3 o'clock and eases back to 12 over 8 bars), and the build (sweep right over the last 4 bars, snap back to 12 on the drop).",
+      "caption": "One knob, three moves. Save this for your next practice session.\n\n1. Smooth exit: old track's filter to the right, slowly, over 8 bars. Then fader down.\n2. Sneak in: new track starts with the filter at 3 o'clock. Ease it back to 12 over 8 bars.\n3. The build: sweep right over the last 4 bars before the drop. Snap back to 12 on the one.\n\nAlways reset to 12 after every mix, or the next track comes in thin.\n\nFollow @cuepoint.daily for a new move every day.\n\n#djtips #beginnerdj #djtutorial #learntodj #djtransitions #ddjflx4 #djlife",
+      "hypothesis": "Builds on what works (70%): the three-item list with a payoff-first hook under 8 words, one move per scene, exact knob positions and bar counts, and a compact rhythmic rule. The one change: a positive 'One control, three uses' framing ('3 filter moves that sound pro') in place of the 'amateur habits' hook, whose returns slid over three parts (338, 267, 218; saves 24 to 8). I'm checking whether a copy-these-moves list brings saves back to 15+ and holds reach at 1,000+ with skip rate under 48%.",
+      "format": "reel",
+      "trial": false,
+      "concept": "One control, three uses",
+      "series": null,
+      "follow_line": "A new move every day",
+      "scenes": [
+        {
+          "text": "3 *filter moves* that sound pro",
+          "voice": "Three filter moves that make your mix sound pro. One knob.",
+          "action": "filter",
+          "label": "FILTER"
+        },
+        {
+          "text": "1. *Smooth exit*: turn right over 8 bars",
+          "voice": "One: the smooth exit. Turn the old track's filter right, slowly, over eight bars. The bass drains away.",
+          "action": "filter",
+          "label": "OLD TRACK FILTER"
+        },
+        {
+          "text": "2. *Sneak in*: start at 3 o'clock, back to 12",
+          "voice": "Two: the sneak in. Start the new track at three o'clock, then ease back to twelve over eight bars.",
+          "action": "channel_fader",
+          "label": "NEW TRACK"
+        },
+        {
+          "text": "3. *The build*: sweep 4 bars, snap on the drop",
+          "voice": "Three: the build. Sweep right over the last four bars, then snap to twelve on the drop.",
+          "action": "phrase",
+          "label": "LAST 4 BARS"
+        },
+        {
+          "text": "*Slow* out. *Snap* back. Reset to 12.",
+          "voice": "Slow out. Snap back. Reset to twelve. Follow for a new move every day.",
+          "action": "overview",
+          "label": ""
+        }
+      ],
+      "video": "images/2026-12-29_36.mp4",
+      "media_id": "18124600375800161",
+      "posted_ts": 1798506450
     }
   ],
   "lessons": [
@@ -2055,51 +2102,7 @@
     "2026-12-28": 23,
     "2026-12-29": 24
   },
-  "pending": {
-    "date": "2026-12-29",
-    "slot": "2026-12-28#2",
-    "theme": "One control, three uses: three filter knob moves with exact positions and counts. The smooth exit (old track's filter turned right over 8 bars), the sneak in (new track starts at 3 o'clock and eases back to 12 over 8 bars), and the build (sweep right over the last 4 bars, snap back to 12 on the drop).",
-    "caption": "One knob, three moves. Save this for your next practice session.\n\n1. Smooth exit: old track's filter to the right, slowly, over 8 bars. Then fader down.\n2. Sneak in: new track starts with the filter at 3 o'clock. Ease it back to 12 over 8 bars.\n3. The build: sweep right over the last 4 bars before the drop. Snap back to 12 on the one.\n\nAlways reset to 12 after every mix, or the next track comes in thin.\n\nFollow @cuepoint.daily for a new move every day.\n\n#djtips #beginnerdj #djtutorial #learntodj #djtransitions #ddjflx4 #djlife",
-    "hypothesis": "Builds on what works (70%): the three-item list with a payoff-first hook under 8 words, one move per scene, exact knob positions and bar counts, and a compact rhythmic rule. The one change: a positive 'One control, three uses' framing ('3 filter moves that sound pro') in place of the 'amateur habits' hook, whose returns slid over three parts (338, 267, 218; saves 24 to 8). I'm checking whether a copy-these-moves list brings saves back to 15+ and holds reach at 1,000+ with skip rate under 48%.",
-    "format": "reel",
-    "trial": false,
-    "concept": "One control, three uses",
-    "series": null,
-    "follow_line": "A new move every day",
-    "scenes": [
-      {
-        "text": "3 *filter moves* that sound pro",
-        "voice": "Three filter moves that make your mix sound pro. One knob.",
-        "action": "filter",
-        "label": "FILTER"
-      },
-      {
-        "text": "1. *Smooth exit*: turn right over 8 bars",
-        "voice": "One: the smooth exit. Turn the old track's filter right, slowly, over eight bars. The bass drains away.",
-        "action": "filter",
-        "label": "OLD TRACK FILTER"
-      },
-      {
-        "text": "2. *Sneak in*: start at 3 o'clock, back to 12",
-        "voice": "Two: the sneak in. Start the new track at three o'clock, then ease back to twelve over eight bars.",
-        "action": "channel_fader",
-        "label": "NEW TRACK"
-      },
-      {
-        "text": "3. *The build*: sweep 4 bars, snap on the drop",
-        "voice": "Three: the build. Sweep right over the last four bars, then snap to twelve on the drop.",
-        "action": "phrase",
-        "label": "LAST 4 BARS"
-      },
-      {
-        "text": "*Slow* out. *Snap* back. Reset to 12.",
-        "voice": "Slow out. Snap back. Reset to twelve. Follow for a new move every day.",
-        "action": "overview",
-        "label": ""
-      }
-    ],
-    "video": "images/2026-12-29_36.mp4"
-  },
+  "pending": null,
   "failed_posts": [
     {
       "date": "2026-12-23",
