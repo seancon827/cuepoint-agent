@@ -2145,6 +2145,53 @@
       "scored_at": 1798580056.8648384,
       "follows_est": 0.62,
       "score": 21.3
+    },
+    {
+      "date": "2026-12-29",
+      "slot": "2026-12-29#1",
+      "theme": "One control, three uses: three echo FX moves with exact settings and counts. The throw (echo at half a beat, tapped on for the last word of a vocal, then off), the exit (echo at one beat for the last bar of the phrase, fader down on the one), and the wash (echo on plus a filter sweep to the right over the last 4 bars, both off on the drop).",
+      "caption": "Your echo button does more than rescue a bad ending.\n\n1. The throw: echo at 1/2 beat. Tap it on for the last word of a vocal, then off.\n2. The exit: echo at 1 beat, on for the last bar of the phrase. Fader down on the one.\n3. The wash: echo on, filter sweeping right over the last 4 bars. Both off on the drop.\n\nSave this for your next practice session and try one move per mix.\n\nNext up: the train wreck rescue.\n\n#djtips #beginnerdj #djtransitions #learntodj #ddjflx4 #djfx #mixingtips",
+      "hypothesis": "Builds on what works (70%): the 'One control, three uses' list that is the top post (filter: 417, 27 saves, 7 shares), with one move per scene, exact settings and bar counts and a three-beat rhythmic rule, and it delivers the promised '3 echo moves'. The one change: the hook swaps 'that sound pro' (used twice in a row) for an outcome payoff, 'for cleaner mixes', and the end card makes a specific cross-pillar promise (the train wreck rescue next) instead of another list. I'm checking whether the new wording holds the skip rate at 44-48% with 15+ saves, and whether the specific promise lifts conversion above 3.8 follows per 1k.",
+      "format": "reel",
+      "trial": false,
+      "concept": "One control, three uses",
+      "series": "Three moves, part 3",
+      "follow_line": "Next: the train wreck rescue",
+      "scenes": [
+        {
+          "text": "3 *echo* moves for cleaner mixes",
+          "voice": "Three echo moves for cleaner mixes. One button.",
+          "action": "overview",
+          "label": ""
+        },
+        {
+          "text": "1. The *throw*: half beat, last word",
+          "voice": "One, the throw. Echo at half a beat. Tap it on for a vocal's last word, then off.",
+          "action": "fx_echo",
+          "label": "ECHO FX"
+        },
+        {
+          "text": "2. The *exit*: last bar, fader down on the one",
+          "voice": "Two, the exit. Echo at one beat, on for the last bar of the phrase. Fader down on the one.",
+          "action": "channel_fader",
+          "label": "CHANNEL FADER"
+        },
+        {
+          "text": "3. The *wash*: echo + filter, last 4 bars",
+          "voice": "Three, the wash. Echo on, sweep the filter right over the last four bars. Both off on the drop.",
+          "action": "filter",
+          "label": "FILTER"
+        },
+        {
+          "text": "*Throw* the word. *Exit* the bar. *Wash* the build.",
+          "voice": "Throw the word, exit the bar, wash the build. Next up: the train wreck rescue.",
+          "action": "fx_echo",
+          "label": ""
+        }
+      ],
+      "video": "images/2026-12-29_38.mp4",
+      "media_id": "18141140131662508",
+      "posted_ts": 1798580251
     }
   ],
   "lessons": [
@@ -2180,51 +2227,7 @@
     "2026-12-28": 23,
     "2026-12-29": 34
   },
-  "pending": {
-    "date": "2026-12-29",
-    "slot": "2026-12-29#1",
-    "theme": "One control, three uses: three echo FX moves with exact settings and counts. The throw (echo at half a beat, tapped on for the last word of a vocal, then off), the exit (echo at one beat for the last bar of the phrase, fader down on the one), and the wash (echo on plus a filter sweep to the right over the last 4 bars, both off on the drop).",
-    "caption": "Your echo button does more than rescue a bad ending.\n\n1. The throw: echo at 1/2 beat. Tap it on for the last word of a vocal, then off.\n2. The exit: echo at 1 beat, on for the last bar of the phrase. Fader down on the one.\n3. The wash: echo on, filter sweeping right over the last 4 bars. Both off on the drop.\n\nSave this for your next practice session and try one move per mix.\n\nNext up: the train wreck rescue.\n\n#djtips #beginnerdj #djtransitions #learntodj #ddjflx4 #djfx #mixingtips",
-    "hypothesis": "Builds on what works (70%): the 'One control, three uses' list that is the top post (filter: 417, 27 saves, 7 shares), with one move per scene, exact settings and bar counts and a three-beat rhythmic rule, and it delivers the promised '3 echo moves'. The one change: the hook swaps 'that sound pro' (used twice in a row) for an outcome payoff, 'for cleaner mixes', and the end card makes a specific cross-pillar promise (the train wreck rescue next) instead of another list. I'm checking whether the new wording holds the skip rate at 44-48% with 15+ saves, and whether the specific promise lifts conversion above 3.8 follows per 1k.",
-    "format": "reel",
-    "trial": false,
-    "concept": "One control, three uses",
-    "series": "Three moves, part 3",
-    "follow_line": "Next: the train wreck rescue",
-    "scenes": [
-      {
-        "text": "3 *echo* moves for cleaner mixes",
-        "voice": "Three echo moves for cleaner mixes. One button.",
-        "action": "overview",
-        "label": ""
-      },
-      {
-        "text": "1. The *throw*: half beat, last word",
-        "voice": "One, the throw. Echo at half a beat. Tap it on for a vocal's last word, then off.",
-        "action": "fx_echo",
-        "label": "ECHO FX"
-      },
-      {
-        "text": "2. The *exit*: last bar, fader down on the one",
-        "voice": "Two, the exit. Echo at one beat, on for the last bar of the phrase. Fader down on the one.",
-        "action": "channel_fader",
-        "label": "CHANNEL FADER"
-      },
-      {
-        "text": "3. The *wash*: echo + filter, last 4 bars",
-        "voice": "Three, the wash. Echo on, sweep the filter right over the last four bars. Both off on the drop.",
-        "action": "filter",
-        "label": "FILTER"
-      },
-      {
-        "text": "*Throw* the word. *Exit* the bar. *Wash* the build.",
-        "voice": "Throw the word, exit the bar, wash the build. Next up: the train wreck rescue.",
-        "action": "fx_echo",
-        "label": ""
-      }
-    ],
-    "video": "images/2026-12-29_38.mp4"
-  },
+  "pending": null,
   "failed_posts": [
     {
       "date": "2026-12-23",
