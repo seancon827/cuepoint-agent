@@ -15,7 +15,8 @@
     "2026-12-25": 0.15086,
     "2026-12-26": 0.39484,
     "2026-12-27": 0.77396,
-    "2026-12-28": 1.389432
+    "2026-12-28": 1.389432,
+    "2026-12-29": 0.254272
   },
   "posts": [
     {
@@ -2006,22 +2007,34 @@
         "images/2026-12-28_35_7.jpg"
       ],
       "media_id": "18424785313083806",
-      "posted_ts": 1798499198
+      "posted_ts": 1798499198,
+      "metrics": {
+        "likes": 0,
+        "comments": 0,
+        "reach": 0,
+        "saved": 0,
+        "shares": 0,
+        "follows": 0,
+        "profile_visits": 0
+      },
+      "permalink": "https://www.instagram.com/p/DhgpK4ND1k-/",
+      "scored_at": 1798506232.757928,
+      "score": 0.0
     }
   ],
   "lessons": [
-    "The 3D-animation reels are the benchmark: they reach roughly 500-1,440, against 59-174 for the old text-on-black reels. The old text-on-black carousels and singles reached 1, but the new 3D carousel is untested, so judge it fresh against the 3D reels on reach and saves per reach.",
-    "The fix list is the proven winner and has repeated three times: part 1 scored 338 (1,438 reach, 24 saves), part 2 scored 267 (1,095 reach, 24 saves, 3 shares), and part 3 is at 218 and still growing (1,171 reach, 8 saves, 3.1 follows per 1k). Three recognizable mistakes with a one-line fix each is the default main reel.",
-    "Returns inside the fix list are sliding (338, 267, 218), and saves fell from 24 to 8 on part 3. Don't run it in back-to-back main slots; alternate with rescue tricks and copy-this technique, and keep lists on clearly audible problems such as red meters, two basslines, two vocals and volume jumps.",
+    "The 3D-animation reels are the benchmark: they reach roughly 500-1,440, against 59-174 for the old text-on-black reels. The first 3D carousel (4 hot cues) has no data yet, so judge it fresh on reach and saves per reach once numbers arrive.",
+    "The fix list is the proven winner and has repeated three times: part 1 scored 338 (1,438 reach, 24 saves), part 2 scored 267 (1,095 reach, 24 saves, 3 shares), part 3 scored 218 (1,171 reach, 8 saves, 3.1 follows per 1k). A list of three with one line each is the default main reel structure.",
+    "Returns inside the 'amateur habits' list are sliding (338, 267, 218), and saves fell from 24 to 8 on part 3. Don't repeat the same hook wording a fourth time in a row; keep the three-item list but change the framing or topic, and alternate with rescue tricks and copy-this technique.",
     "The rescue trick is level with the fix list on conversion: the panic loop scored 216 (1,079 reach, 11 saves, 3.3 follows per 1k, lowest skip rate at 44%). Its average watch was only 9.4s, so put the fix up front and use fewer steps. The echo-out rescue has no data yet.",
     "Beginner vs pro is a solid third: 1,061 reach, 8 saves, 1 share and a score of 170. Its curiosity hook had the worst non-quiz skip rate (54.5%) and it converted at 2.1 follows per 1k. Repeat it only with a payoff-first hook.",
     "Narrow single-problem reels framed as a diagnosis have a lower ceiling: beatmatch drift got 559 reach and 4 saves, and 'Guess what's wrong' got 529 reach and 1 save. The panic loop is the one single-problem reel that passed 1,000 reach, and it was a universal panic moment with a command hook. Bundle narrow fixes into lists.",
-    "The quiz is retired. It failed twice: skip rates of 79% and 74%, reach of 161 and 110, average watch under 6s and 0 comments. Emergency content goes in the normal rescue format.",
+    "The quiz is retired and the 3-Second Save series is closed. It failed twice: skip rates of 79% and 74%, reach of 161 and 110, average watch under 6s and 0 comments. Emergency content goes in the normal rescue format.",
     "Payoff-first hooks under 8 words that name the problem or the payoff win ('3 habits that...', 'Track ending? Loop it.'): skip rate 44-48%, against 49-55% for curiosity or guess-first hooks, and they earn more saves.",
     "Saves track reach and score: 24, 24 and 11 on the top posts, 0-8 on the rest. Every save-earning post used named controls with exact positions or counts and ended on a compact rhythmic rule ('One vocal. Same level. Same key.').",
     "Shares come from 'we've all done this' lists (1-3 shares) and get-out-of-trouble moves (1). There are still zero comments on any post, so don't design around comments.",
-    "Tighter pacing helps: part 3, with problem and fix in the same scene, held 13.1s against 11.3s for part 2. Keep one move per scene or slide and keep the count low (5-7).",
-    "Conversion is about 2.7-3 follows per 1k reach, so reach is the follower lever: +4, +7 and +7 on the days with 1,000+ reach reels. At 23 followers, 50 by tomorrow would need roughly 10k more reach, so the goal is out of range without a breakout; don't chase it with bait. A series promise alone doesn't lift follows (part 2 converted at 1.6 per 1k). Gig checklists and routine advice earned 0 saves, so stay on concrete technique."
+    "Tighter pacing helps: part 3, with problem and fix in the same scene, held 13.1s against 11.3s for part 2. Keep one move per scene and keep the scene count low (5-6).",
+    "Conversion is about 2.8-3 follows per 1k reach, so reach is the follower lever: +4, +7 and +7 on the days with 1,000+ reach reels. At 24 followers, 50 today would need roughly 9k more reach, so the goal is out of range without a breakout; don't chase it with bait. A series promise alone doesn't lift follows (part 2 converted at 1.6 per 1k). Gig checklists and routine advice earned 0 saves, so stay on concrete technique."
   ],
   "followers": {
     "2026-12-11": 0,
@@ -2039,9 +2052,54 @@
     "2026-12-25": 5,
     "2026-12-26": 9,
     "2026-12-27": 16,
-    "2026-12-28": 23
+    "2026-12-28": 23,
+    "2026-12-29": 24
   },
-  "pending": null,
+  "pending": {
+    "date": "2026-12-29",
+    "slot": "2026-12-28#2",
+    "theme": "One control, three uses: three filter knob moves with exact positions and counts. The smooth exit (old track's filter turned right over 8 bars), the sneak in (new track starts at 3 o'clock and eases back to 12 over 8 bars), and the build (sweep right over the last 4 bars, snap back to 12 on the drop).",
+    "caption": "One knob, three moves. Save this for your next practice session.\n\n1. Smooth exit: old track's filter to the right, slowly, over 8 bars. Then fader down.\n2. Sneak in: new track starts with the filter at 3 o'clock. Ease it back to 12 over 8 bars.\n3. The build: sweep right over the last 4 bars before the drop. Snap back to 12 on the one.\n\nAlways reset to 12 after every mix, or the next track comes in thin.\n\nFollow @cuepoint.daily for a new move every day.\n\n#djtips #beginnerdj #djtutorial #learntodj #djtransitions #ddjflx4 #djlife",
+    "hypothesis": "Builds on what works (70%): the three-item list with a payoff-first hook under 8 words, one move per scene, exact knob positions and bar counts, and a compact rhythmic rule. The one change: a positive 'One control, three uses' framing ('3 filter moves that sound pro') in place of the 'amateur habits' hook, whose returns slid over three parts (338, 267, 218; saves 24 to 8). I'm checking whether a copy-these-moves list brings saves back to 15+ and holds reach at 1,000+ with skip rate under 48%.",
+    "format": "reel",
+    "trial": false,
+    "concept": "One control, three uses",
+    "series": null,
+    "follow_line": "A new move every day",
+    "scenes": [
+      {
+        "text": "3 *filter moves* that sound pro",
+        "voice": "Three filter moves that make your mix sound pro. One knob.",
+        "action": "filter",
+        "label": "FILTER"
+      },
+      {
+        "text": "1. *Smooth exit*: turn right over 8 bars",
+        "voice": "One: the smooth exit. Turn the old track's filter right, slowly, over eight bars. The bass drains away.",
+        "action": "filter",
+        "label": "OLD TRACK FILTER"
+      },
+      {
+        "text": "2. *Sneak in*: start at 3 o'clock, back to 12",
+        "voice": "Two: the sneak in. Start the new track at three o'clock, then ease back to twelve over eight bars.",
+        "action": "channel_fader",
+        "label": "NEW TRACK"
+      },
+      {
+        "text": "3. *The build*: sweep 4 bars, snap on the drop",
+        "voice": "Three: the build. Sweep right over the last four bars, then snap to twelve on the drop.",
+        "action": "phrase",
+        "label": "LAST 4 BARS"
+      },
+      {
+        "text": "*Slow* out. *Snap* back. Reset to 12.",
+        "voice": "Slow out. Snap back. Reset to twelve. Follow for a new move every day.",
+        "action": "overview",
+        "label": ""
+      }
+    ],
+    "video": "images/2026-12-29_36.mp4"
+  },
   "failed_posts": [
     {
       "date": "2026-12-23",
@@ -2201,6 +2259,10 @@
     [
       1798499009,
       23
+    ],
+    [
+      1798506233,
+      24
     ]
   ],
   "trials_paused_until": 1798658119.1174402,
