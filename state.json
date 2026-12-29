@@ -2084,6 +2084,53 @@
       "scored_at": 1798564289.9516687,
       "follows_est": 5.08,
       "score": 401.1
+    },
+    {
+      "date": "2026-12-29",
+      "slot": "2026-12-29#0",
+      "theme": "One control, three uses: three loop moves with exact counts. Stretch a short intro (4-beat loop on the new track's first bar, lows cut, exit on the one), buy time (4-beat loop on the outro drums while you cue the next track), and the build (loop the old track 4 bars before the new drop, halve it every bar, fader down on the one).",
+      "caption": "3 loop moves, one button.\n\n1. Stretch a short intro: 4-beat loop on the new track's first bar, lows cut. Blend it in, exit the loop on the one, then swap the bass.\n2. Buy time: 4-beat loop on the outro drums while you cue the next track in your headphones.\n3. The build: loop the old track 4 bars before the new drop. Halve it every bar (4 beats, 2, 1, half), then fader down on the one.\n\nLoop it. Count it. Exit on the one.\n\nSave this for your next practice session. Next up in the series: 3 echo moves.\n\n#djtips #learntodj #beginnerdj #djtransitions #ddjflx4 #djlife #djpractice #mixingtips",
+      "hypothesis": "Builds on what works (70%): the '3 X moves that sound pro' three-use list that is the current best post (filter: 401 score, 26 saves, 7 shares), with the same payoff-first hook, one move per scene, exact counts and a rhythmic closing rule, on a new control (loop). The one change: it's framed as a named series with a specific next episode ('Next: 3 echo moves') instead of a generic follow line. I'm checking whether a concrete next-part promise lifts conversion above 3.7 follows per 1k while reach holds above 1,000 and saves stay near 20.",
+      "format": "reel",
+      "trial": false,
+      "concept": "One control, three uses",
+      "series": "Three moves, part 2",
+      "follow_line": "Next: 3 echo moves",
+      "scenes": [
+        {
+          "text": "3 *loop* moves that sound pro",
+          "voice": "Three loop moves that sound pro.",
+          "action": "loop",
+          "label": "LOOP"
+        },
+        {
+          "text": "1. Short intro? *Loop 4 beats*, lows cut",
+          "voice": "One: short intro? Loop the new track's first four beats, lows cut. Blend it in, then exit on the one.",
+          "action": "loop",
+          "label": "4-BEAT LOOP"
+        },
+        {
+          "text": "2. Running out? *Loop the outro* drums",
+          "voice": "Two: track running out? Loop four beats of outro drums. Now cue the next one in your headphones.",
+          "action": "headphone_cue",
+          "label": "HEADPHONE CUE"
+        },
+        {
+          "text": "3. The build: halve the loop *every bar*",
+          "voice": "Three: the build. Loop the old track four bars before the new drop. Halve it every bar, then fader down on the one.",
+          "action": "loop",
+          "label": "LOOP HALVE"
+        },
+        {
+          "text": "*Loop it.* Count it. Exit on the one.",
+          "voice": "Loop it. Count it. Exit on the one. Follow for three echo moves next.",
+          "action": "overview",
+          "label": ""
+        }
+      ],
+      "video": "images/2026-12-29_37.mp4",
+      "media_id": "17996613408086216",
+      "posted_ts": 1798564533
     }
   ],
   "lessons": [
@@ -2119,51 +2166,7 @@
     "2026-12-28": 23,
     "2026-12-29": 33
   },
-  "pending": {
-    "date": "2026-12-29",
-    "slot": "2026-12-29#0",
-    "theme": "One control, three uses: three loop moves with exact counts. Stretch a short intro (4-beat loop on the new track's first bar, lows cut, exit on the one), buy time (4-beat loop on the outro drums while you cue the next track), and the build (loop the old track 4 bars before the new drop, halve it every bar, fader down on the one).",
-    "caption": "3 loop moves, one button.\n\n1. Stretch a short intro: 4-beat loop on the new track's first bar, lows cut. Blend it in, exit the loop on the one, then swap the bass.\n2. Buy time: 4-beat loop on the outro drums while you cue the next track in your headphones.\n3. The build: loop the old track 4 bars before the new drop. Halve it every bar (4 beats, 2, 1, half), then fader down on the one.\n\nLoop it. Count it. Exit on the one.\n\nSave this for your next practice session. Next up in the series: 3 echo moves.\n\n#djtips #learntodj #beginnerdj #djtransitions #ddjflx4 #djlife #djpractice #mixingtips",
-    "hypothesis": "Builds on what works (70%): the '3 X moves that sound pro' three-use list that is the current best post (filter: 401 score, 26 saves, 7 shares), with the same payoff-first hook, one move per scene, exact counts and a rhythmic closing rule, on a new control (loop). The one change: it's framed as a named series with a specific next episode ('Next: 3 echo moves') instead of a generic follow line. I'm checking whether a concrete next-part promise lifts conversion above 3.7 follows per 1k while reach holds above 1,000 and saves stay near 20.",
-    "format": "reel",
-    "trial": false,
-    "concept": "One control, three uses",
-    "series": "Three moves, part 2",
-    "follow_line": "Next: 3 echo moves",
-    "scenes": [
-      {
-        "text": "3 *loop* moves that sound pro",
-        "voice": "Three loop moves that sound pro.",
-        "action": "loop",
-        "label": "LOOP"
-      },
-      {
-        "text": "1. Short intro? *Loop 4 beats*, lows cut",
-        "voice": "One: short intro? Loop the new track's first four beats, lows cut. Blend it in, then exit on the one.",
-        "action": "loop",
-        "label": "4-BEAT LOOP"
-      },
-      {
-        "text": "2. Running out? *Loop the outro* drums",
-        "voice": "Two: track running out? Loop four beats of outro drums. Now cue the next one in your headphones.",
-        "action": "headphone_cue",
-        "label": "HEADPHONE CUE"
-      },
-      {
-        "text": "3. The build: halve the loop *every bar*",
-        "voice": "Three: the build. Loop the old track four bars before the new drop. Halve it every bar, then fader down on the one.",
-        "action": "loop",
-        "label": "LOOP HALVE"
-      },
-      {
-        "text": "*Loop it.* Count it. Exit on the one.",
-        "voice": "Loop it. Count it. Exit on the one. Follow for three echo moves next.",
-        "action": "overview",
-        "label": ""
-      }
-    ],
-    "video": "images/2026-12-29_37.mp4"
-  },
+  "pending": null,
   "failed_posts": [
     {
       "date": "2026-12-23",
