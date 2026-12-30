@@ -2274,6 +2274,55 @@
       "scored_at": 1798653801.0944958,
       "follows_est": 0.57,
       "score": 50.05
+    },
+    {
+      "date": "2026-12-30",
+      "slot": "2026-12-30#0",
+      "theme": "One control, three uses for new controller owners: the three EQ moves to learn first, with exact positions and counts. The bass swap (new track's lows all the way left, swap on the one), the hats trade (new track's highs from 9 o'clock to 12 over 8 bars while the old ones drop), and vocal room (old track's mids to 9 o'clock when two vocals overlap).",
+      "caption": "3 EQ moves to learn first on a new DJ controller (DDJ-FLX4 or any 2-deck setup). Got decks for Christmas? Start here.\n\n1. Bass swap: bring the new track in with its LOW all the way left. On the one of the next phrase, swap: new lows up to 12, old lows down.\n2. Hats trade: start the new track's HIGH at 9 o'clock. Ease it to 12 over 8 bars while you turn the old track's highs down.\n3. Vocal room: two vocals at once? Turn the old track's MID to 9 o'clock so the new vocal cuts through.\n\nThen put every knob back to 12 after the mix.\n\nLows swap. Highs trade. Mids make room.\n\nTomorrow: how to land the drop exactly at midnight on NYE. Which of the three are you practising first?\n\n#djtips #beginnerdj #ddjflx4 #djcontroller #learntodj",
+      "hypothesis": "Ride the moment: the only change is that the hook names the moment ('New controller?') for people who just unwrapped a controller. Everything else is the proven 'One control, three uses' list: one move per scene, exact knob positions and bar counts, a three-beat rule card, and it delivers the promised '3 EQ moves'. This tests whether a timely beginner hook lifts sends and follows per 1k above the 2.9 baseline, with skip rate held at 44-48% and saves near the filter and echo lists (20-32). The follow line promises tomorrow's NYE midnight-drop reel, which I'll deliver.",
+      "experiment": "timely",
+      "format": "reel",
+      "trial": false,
+      "concept": "One control, three uses",
+      "series": "Three moves, part 5",
+      "follow_line": "Tomorrow: land the midnight drop",
+      "share_line": "Send this to a friend with new decks",
+      "scenes": [
+        {
+          "text": "New controller? Learn these *3 EQ moves* first",
+          "voice": "Got a controller for Christmas? Learn these three EQ moves first.",
+          "action": "overview",
+          "label": ""
+        },
+        {
+          "text": "1. *Bass swap*: lows off, swap on the one",
+          "voice": "One, the bass swap. New track comes in with lows all the way left. Swap them on the one.",
+          "action": "eq_low",
+          "label": "LOW EQ"
+        },
+        {
+          "text": "2. *Hats trade*: highs 9 to 12 over 8 bars",
+          "voice": "Two, the hats trade. New track's highs start at nine o'clock. Ease them to twelve over eight bars while the old ones drop.",
+          "action": "eq_high",
+          "label": "HIGH EQ"
+        },
+        {
+          "text": "3. *Vocal room*: old mids to 9 o'clock",
+          "voice": "Three, vocal room. Two vocals fighting? Old track's mids to nine o'clock.",
+          "action": "eq_mid",
+          "label": "MID EQ"
+        },
+        {
+          "text": "*Lows swap.* Highs trade. Mids make room.",
+          "voice": "Lows swap. Highs trade. Mids make room. Tomorrow: landing the midnight drop.",
+          "action": "overview",
+          "label": ""
+        }
+      ],
+      "video": "images/2026-12-30_40.mp4",
+      "media_id": "18122654216519691",
+      "posted_ts": 1798654082
     }
   ],
   "lessons": [
@@ -2310,53 +2359,7 @@
     "2026-12-29": 34,
     "2026-12-30": 38
   },
-  "pending": {
-    "date": "2026-12-30",
-    "slot": "2026-12-30#0",
-    "theme": "One control, three uses for new controller owners: the three EQ moves to learn first, with exact positions and counts. The bass swap (new track's lows all the way left, swap on the one), the hats trade (new track's highs from 9 o'clock to 12 over 8 bars while the old ones drop), and vocal room (old track's mids to 9 o'clock when two vocals overlap).",
-    "caption": "3 EQ moves to learn first on a new DJ controller (DDJ-FLX4 or any 2-deck setup). Got decks for Christmas? Start here.\n\n1. Bass swap: bring the new track in with its LOW all the way left. On the one of the next phrase, swap: new lows up to 12, old lows down.\n2. Hats trade: start the new track's HIGH at 9 o'clock. Ease it to 12 over 8 bars while you turn the old track's highs down.\n3. Vocal room: two vocals at once? Turn the old track's MID to 9 o'clock so the new vocal cuts through.\n\nThen put every knob back to 12 after the mix.\n\nLows swap. Highs trade. Mids make room.\n\nTomorrow: how to land the drop exactly at midnight on NYE. Which of the three are you practising first?\n\n#djtips #beginnerdj #ddjflx4 #djcontroller #learntodj",
-    "hypothesis": "Ride the moment: the only change is that the hook names the moment ('New controller?') for people who just unwrapped a controller. Everything else is the proven 'One control, three uses' list: one move per scene, exact knob positions and bar counts, a three-beat rule card, and it delivers the promised '3 EQ moves'. This tests whether a timely beginner hook lifts sends and follows per 1k above the 2.9 baseline, with skip rate held at 44-48% and saves near the filter and echo lists (20-32). The follow line promises tomorrow's NYE midnight-drop reel, which I'll deliver.",
-    "experiment": "timely",
-    "format": "reel",
-    "trial": false,
-    "concept": "One control, three uses",
-    "series": "Three moves, part 5",
-    "follow_line": "Tomorrow: land the midnight drop",
-    "share_line": "Send this to a friend with new decks",
-    "scenes": [
-      {
-        "text": "New controller? Learn these *3 EQ moves* first",
-        "voice": "Got a controller for Christmas? Learn these three EQ moves first.",
-        "action": "overview",
-        "label": ""
-      },
-      {
-        "text": "1. *Bass swap*: lows off, swap on the one",
-        "voice": "One, the bass swap. New track comes in with lows all the way left. Swap them on the one.",
-        "action": "eq_low",
-        "label": "LOW EQ"
-      },
-      {
-        "text": "2. *Hats trade*: highs 9 to 12 over 8 bars",
-        "voice": "Two, the hats trade. New track's highs start at nine o'clock. Ease them to twelve over eight bars while the old ones drop.",
-        "action": "eq_high",
-        "label": "HIGH EQ"
-      },
-      {
-        "text": "3. *Vocal room*: old mids to 9 o'clock",
-        "voice": "Three, vocal room. Two vocals fighting? Old track's mids to nine o'clock.",
-        "action": "eq_mid",
-        "label": "MID EQ"
-      },
-      {
-        "text": "*Lows swap.* Highs trade. Mids make room.",
-        "voice": "Lows swap. Highs trade. Mids make room. Tomorrow: landing the midnight drop.",
-        "action": "overview",
-        "label": ""
-      }
-    ],
-    "video": "images/2026-12-30_40.mp4"
-  },
+  "pending": null,
   "failed_posts": [
     {
       "date": "2026-12-23",
