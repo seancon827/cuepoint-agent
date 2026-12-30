@@ -86,5 +86,71 @@
       "to": "2027-01-14",
       "angle": "New year, new skills: people setting a goal to learn to DJ in 2027. Angles: where to start, a learn-to-DJ series from day 1, how to practise in 15 minutes a day."
     }
-  ]
+  ],
+  "experiments": {
+    "start": "2026-12-30",
+    "days_each": 3,
+    "baseline_from": "2026-12-25",
+    "methods": [
+      {
+        "id": "timely",
+        "name": "Ride the moment",
+        "brief": "Every Reel hooks into what DJs are living through right now: New Year's Eve gigs (landing the drop at midnight, the countdown going wrong, reading a party crowd) and people who just unwrapped their first controller. Name the moment in the hook ('Playing NYE?', 'Got a controller for Christmas?')."
+      },
+      {
+        "id": "hear",
+        "name": "Hear the difference",
+        "brief": "Every Reel uses 2-4 ear demos: the wrong mix, then the right one. Open on the ugly sound in the first 3 seconds when it fits."
+      },
+      {
+        "id": "series",
+        "name": "Numbered series",
+        "brief": "Every Reel is one episode of a single named, numbered beginner series that builds in order: set \"series\" to 'Controller bootcamp, part N' and show 'Lesson N' on the hook frame. Teach in a sensible order (gain, EQ, phrasing, beatmatching, transitions...) and promise the next lesson in the follow line."
+      },
+      {
+        "id": "volume",
+        "name": "Post more",
+        "brief": "Six Reels a day instead of four, with the same craft as your best Reels. The test is whether more posts a day grow followers faster, so vary the controls and problems so no two posts in a day overlap.",
+        "post_times_local": [
+          "07:30",
+          "10:00",
+          "12:30",
+          "15:00",
+          "18:00",
+          "21:00"
+        ],
+        "daily_budget_usd": 3.0
+      },
+      {
+        "id": "short",
+        "name": "Short loops",
+        "brief": "Every Reel is 8-15 seconds: 2-3 scenes, one move, voice under about 30 words, no ear demos. End on a line that flows back into the hook so it loops; rewatches count as watch time."
+      },
+      {
+        "id": "deep",
+        "name": "Deep dives",
+        "brief": "Every Reel is 45-60 seconds: 6-7 scenes teaching one technique properly from start to finish (the setup, the move with counts and knob positions, the common mistake, the fix, the rule). Ear demos are welcome. Keep the payoff in the hook so people stay."
+      },
+      {
+        "id": "relatable",
+        "name": "Relatable moments",
+        "brief": "Every Reel opens on a moment every DJ has lived, as a POV or 'every DJ has...' line ('POV: the bride asks for one more song', 'Every bedroom DJ at 2am'), played for a laugh of recognition, then gives the real fix. The share line names the friend who does it. Laugh with DJs, never at them."
+      },
+      {
+        "id": "hot_take",
+        "name": "Myths and hot takes",
+        "brief": "Every Reel leads with a confident, defensible claim that pushes against common beginner advice ('Stop touching the crossfader', 'Your EQ is not a volume knob'), then proves it with the fix. The take must be true and useful. Never trash other DJs, genres or gear brands."
+      },
+      {
+        "id": "ask",
+        "name": "Ask the audience",
+        "brief": "Every Reel ends with one honest, specific question viewers can answer from their own experience ('What was your first train wreck?', 'Which of these do you still do?'), in the rule scene's voice and as the caption's last line. Never ask for a single word or emoji. The test is whether comments lift reach."
+      },
+      {
+        "id": "search",
+        "name": "Search how-tos",
+        "brief": "Every Reel answers one exact beginner question people type into Instagram search, word for word as the hook ('How to beatmatch by ear', 'How to use the filter knob'), and the caption opens with that phrase. Pick the first things a new DJ looks up."
+      }
+    ]
+  }
 }

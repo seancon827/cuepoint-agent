@@ -242,6 +242,8 @@ def post_line(p):
         extra += f" | series: {p['series']}"
     if p.get("share_line"):
         extra += f" | share line: {p['share_line']!r}"
+    if p.get("experiment"):
+        extra += f" | test block: {p['experiment']}"
     return (f"- {p['date']} | {kind} | hook: {hook_of(p)!r}{extra} | SCORE {p.get('score')} | "
             + ", ".join(bits) + f" | theme: {p.get('theme')} | was testing: {str(p.get('hypothesis'))[:220]}")
 
@@ -265,7 +267,8 @@ def follower_story(s):
     goal = ""
     if g:
         left = g["followers"] - s["followers"][days[-1]]
-        goal = (f"\nGOAL: {g['followers']} followers by {g['by']}. Now {s['followers'][days[-1]]}, so {left} to go. "
+        by = f"by {g['by']}" if g["by"] >= today() else f"(the {g['by']} deadline has passed; keep going)"
+        goal = (f"\nGOAL: {g['followers']} followers {by}. Now {s['followers'][days[-1]]}, so {left} to go. "
                 f"Over the last 15 posts, about {rate} follows per 1,000 reach.")
     return "FOLLOWERS BY DAY (UTC):\n" + "\n".join(rows) + goal
 
@@ -505,9 +508,147 @@ def open_series(s):
             for p in latest.values() if p["date"] >= cutoff]
 
 
+# ---------------------------------------------------------------- the 30-day growth test
+
+def experiment_blocks():
+    """[(method, first_day, last_day)] from config.json's experiments: one method per block, local dates."""
+    x = CONFIG.get("experiments") or {}
+    if not x.get("methods") or not x.get("start"):
+        return []
+    start, n = datetime.date.fromisoformat(x["start"]), int(x.get("days_each", 3))
+    return [(m, start + datetime.timedelta(days=n * i), start + datetime.timedelta(days=n * i + n - 1))
+            for i, m in enumerate(x["methods"])]
+
+
+def current_experiment(day=None):
+    """The method being tested today, or None before or after the test."""
+    day = day or local_now().date()
+    return next((m for m, a, b in experiment_blocks() if a <= day <= b), None)
+
+
+def test_over(day=None):
+    blocks = experiment_blocks()
+    return bool(blocks) and (day or local_now().date()) > blocks[-1][2]
+
+
+def block_stats(posts, days):
+    """Numbers for one block's Reels. follows/day is the headline: it counts volume as well as quality."""
+    reach = sum((p.get("metrics") or {}).get("reach", 0) for p in posts)
+    follows = sum(p.get("follows_est") or 0 for p in posts)
+    shares = sum((p.get("metrics") or {}).get("shares", 0) for p in posts)
+    saves = sum((p.get("metrics") or {}).get("saved", 0) for p in posts)
+    skips = [p["metrics"]["reels_skip_rate"] for p in posts if (p.get("metrics") or {}).get("reels_skip_rate")]
+    scores = [p["score"] for p in posts if p.get("score") is not None]
+    return {"posts": len(posts), "reach": reach, "follows": round(follows, 1),
+            "follows_per_day": round(follows / max(1, days), 2),
+            "follows_per_1k": round(1000 * follows / reach, 1) if reach else 0,
+            "saves_per_1k": round(1000 * saves / reach, 1) if reach else 0,
+            "sends_per_1k": round(1000 * shares / reach, 1) if reach else 0,
+            "skip": round(sum(skips) / len(skips), 1) if skips else None,
+            "score": round(sum(scores) / len(scores), 1) if scores else 0}
+
+
+def experiment_results(s, day=None):
+    """[(method, first, last, status, stats)] for every block, plus the baseline before the test."""
+    day = day or local_now().date()
+    out = []
+    for m, a, b in experiment_blocks():
+        status = "done" if day > b else ("RUNNING NOW" if a <= day else "upcoming")
+        posts = [p for p in s["posts"] if p.get("experiment") == m["id"] and p.get("format") == "reel"]
+        out.append((m, a, b, status, block_stats(posts, (min(day, b) - a).days + 1)))
+    return out
+
+
+def experiment_winner(s, day=None):
+    """The finished block with the most follows per day (then the best score per post); None if there's none."""
+    done = [(m, st) for m, a, b, status, st in experiment_results(s, day) if status == "done" and st["posts"] >= 3]
+    if not done:
+        return None
+    return max(done, key=lambda x: (x[1]["follows_per_day"], x[1]["score"]))[0]
+
+
+def baseline_stats(s):
+    x = CONFIG.get("experiments") or {}
+    blocks = experiment_blocks()
+    if not blocks or not x.get("baseline_from"):
+        return None
+    a = datetime.date.fromisoformat(x["baseline_from"])
+    end = blocks[0][1]
+    posts = [p for p in s["posts"] if p.get("format") == "reel" and not p.get("experiment")
+             and a.isoformat() <= p.get("date", "") < end.isoformat()]
+    return a, end - datetime.timedelta(days=1), block_stats(posts, (end - a).days)
+
+
+def stats_line(st):
+    skip = f"{st['skip']}%" if st["skip"] is not None else "?"
+    return (f"{st['posts']} Reels, {st['reach']} reach, ~{st['follows']} follows = {st['follows_per_day']}/day "
+            f"({st['follows_per_1k']} per 1k reach), saves {st['saves_per_1k']}/1k, sends {st['sends_per_1k']}/1k, "
+            f"skip {skip}, score {st['score']}/post")
+
+
+def experiment_report(s, day=None):
+    rows = experiment_results(s, day)
+    if not rows:
+        return ""
+    lines = ["30-DAY GROWTH TEST: one method per 3-day block; the winner (most follows per day, then score per "
+             "post) becomes the default after the last block. Posts keep gaining for a few days, so a block that "
+             "just ended can still rise."]
+    base = baseline_stats(s)
+    if base:
+        lines.append(f"  Baseline before the test ({base[0]:%b %d}-{base[1]:%b %d}): {stats_line(base[2])}")
+    for k, (m, a, b, status, st) in enumerate(rows, 1):
+        lines.append(f"  {k}. {m['name']} ({a:%b %d}-{b:%b %d}) {status}"
+                     + (f": {stats_line(st)}" if status != "upcoming" else ""))
+    return "\n".join(lines)
+
+
+def schedule_method(s=None):
+    """The method whose schedule and budget apply now: today's block, or the winner once the test is over."""
+    m = current_experiment()
+    if m is None and s is not None and test_over():
+        m = experiment_winner(s)
+    return m or {}
+
+
+def post_times(s=None):
+    return schedule_method(s).get("post_times_local") or CONFIG["post_times_local"]
+
+
+def daily_budget(s=None):
+    return schedule_method(s).get("daily_budget_usd") or CONFIG["daily_budget_usd"]
+
+
+def experiment_prompt(s):
+    """What the model is told about the test: this block's method, or the winner to stick with."""
+    m = current_experiment()
+    report = experiment_report(s)
+    if m:
+        k = [x[0]["id"] for x in experiment_blocks()].index(m["id"]) + 1
+        a, b = next((a, b) for x, a, b in experiment_blocks() if x["id"] == m["id"])
+        return (f"THIS BLOCK'S EXPERIMENT ({k} of {len(experiment_blocks())}, {a:%b %d}-{b:%b %d}): "
+                f"{m['name']}. {m['brief']}\nEvery Reel in this block applies it, trial Reels included: it "
+                "replaces the 70/30 rule for now. Keep everything else on what's proven (payoff-first hooks, "
+                "named controls, the rule card, the share line), so the method is the one thing that changes, "
+                f"and name it in your hypothesis.\n{report}\n\n")
+    if test_over():
+        w = experiment_winner(s)
+        if w:
+            ranked = sorted((x for x in experiment_results(s) if x[3] == "done" and x[4]["posts"] >= 3),
+                            key=lambda x: (x[4]["follows_per_day"], x[4]["score"]), reverse=True)
+            runner = ranked[1][0] if len(ranked) > 1 else None
+            return (f"THE 30-DAY TEST IS OVER. The winner is {w['name']}: {w['brief']}\nMake it your default "
+                    "(about 70% of Reels)" + (f"; spend the other 30% on the runner-up, {runner['name']}: "
+                                              f"{runner['brief']}" if runner else "") +
+                    f"\n{report}\n\n")
+    return ""
+
+
 def moments_now():
     """Timely angles from config.json whose dates include today, for the prompt."""
     day = local_now().date().isoformat()
+    m = current_experiment()
+    if m and m["id"] != "timely":
+        return ""           # during the test, only the timely block uses these
     live = [m["angle"] for m in CONFIG.get("moments", []) if m.get("from", "") <= day <= m.get("to", "")]
     if not live:
         return ""
@@ -541,7 +682,7 @@ HOW YOU WORK
 
 {reel_format(trial) if kind == "reel" else carousel_format()}"""
 
-    user = f"Today is {today()}.\n\n{moments_now()}YOUR CURRENT LESSONS:\n" + \
+    user = f"Today is {today()}.\n\n{experiment_prompt(s)}{moments_now()}YOUR CURRENT LESSONS:\n" + \
            ("\n".join(f"- {l}" for l in s["lessons"]) or "(none yet)") + \
            f"\n\n{scoreboard(s)}\n\n"
     if kind == "reel":
@@ -550,11 +691,6 @@ HOW YOU WORK
                  "2026-12-27 (earlier ones are a rough split of each day's gain).\n")
         recent = [p["concept"] for p in s["posts"] if p.get("format") == "reel" and p.get("concept")][-6:]
         user += f"Recent Reel concepts: {'; '.join(recent) or 'none recorded yet'}\n"
-        with_demos = sum(1 for p in s["posts"] if any(sc.get("demo") for sc in p.get("scenes") or []))
-        if reel.DEMOS and with_demos < 3:
-            user += (f"NEW: ear demos (the \"demo\" field) are brand new and {with_demos} of 3 test Reels have used "
-                     "them. Use them in this Reel: a fix list you can HEAR is the obvious first test, so the "
-                     "next lessons can compare it against the plain fix list.\n")
         series = open_series(s)
         if series and not trial:
             user += "OPEN SERIES (deliver the next part soon, in a main Reel):\n" + \
@@ -572,7 +708,7 @@ HOW YOU WORK
     for attempt in (1, 2):
         # Hard spending limit: refuse to make a call that could push past today's budget.
         worst_case = cost_of((len(system) + len(user)) / 3, CONFIG["max_output_tokens"])
-        if spent_today(s) + worst_case > CONFIG["daily_budget_usd"] or \
+        if spent_today(s) + worst_case > daily_budget(s) or \
            spent_month(s) + worst_case > CONFIG["monthly_budget_usd"]:
             print(f"Skipping: this call could cost up to ${worst_case:.3f}, which would go over budget.")
             return None
@@ -791,11 +927,11 @@ def local_now():
     return datetime.datetime.now(ZoneInfo(CONFIG.get("timezone", "America/Denver")))
 
 
-def current_slot():
+def current_slot(s=None):
     """The latest posting time that has passed today, e.g. '2026-12-11#1'. None before the first one.
-    Slot numbers are positions in post_times_local, so new times go at the end of the list."""
+    Slot numbers are positions in the day's list of times, so new times go at the end of a list."""
     now = local_now()
-    passed = [(datetime.time.fromisoformat(t), i) for i, t in enumerate(CONFIG["post_times_local"])
+    passed = [(datetime.time.fromisoformat(t), i) for i, t in enumerate(post_times(s))
               if now.time() >= datetime.time.fromisoformat(t)]
     return f"{now.date().isoformat()}#{max(passed)[1]}" if passed else None
 
@@ -871,7 +1007,7 @@ def next_slot(s):
     then a trial Reel."""
     if quiet_now():
         return None, None
-    slot = current_slot()
+    slot = current_slot(s)
     if slot and slot_free(s, slot):
         return slot, ("reel" if reel_due(s) else "carousel")
     slot = carousel_slot(s)
@@ -927,6 +1063,7 @@ def plan():
         print("A post is already waiting to publish.")
         return
     queue = load_queue()
+    queue_used = bool(queue)
     if queue:
         update_scores(s)
         post = queue.pop(0)
@@ -936,7 +1073,7 @@ def plan():
             QUEUE_PATH.unlink()
         print(f"Using a queued post: {post.get('theme')}")
         data, kind = {"lessons": s["lessons"], "post": post}, ("carousel" if post.get("slides") else "reel")
-        slot = current_slot()
+        slot = current_slot(s)
         if not slot or not slot_free(s, slot):   # a queued post outside the schedule
             slot = f"{local_now().date().isoformat()}#extra{len(s['posts'])}"
     elif not alive(s):
@@ -966,6 +1103,9 @@ def plan():
     stem = f"{today()}_{len(s['posts'])}"
     pending = {"date": today(), "slot": slot, "theme": post.get("theme"), "caption": caption[:2200],
                "hypothesis": post.get("hypothesis")}
+    method = current_experiment() if not queue_used else None
+    if method:
+        pending["experiment"] = method["id"]
     if kind in ("reel", "trial"):
         scenes = clean_scenes(post.get("scenes") or [])
         if len(scenes) < 2:
@@ -1144,6 +1284,12 @@ def status():
         last = sorted(s["followers"])[-1]
         print(f"Followers: {s['followers'][last]} ({last})")
     print(f"Posts: {len(s['posts'])}")
+    report = experiment_report(s)
+    if report:
+        print(report)
+        w = experiment_winner(s)
+        if test_over() and w:
+            print(f"Winner so far: {w['name']}")
     print("Lessons:\n" + "\n".join(f"  - {l}" for l in s["lessons"]))
 
 

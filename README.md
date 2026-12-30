@@ -30,6 +30,18 @@ and the followers they won, and learns from them.
 - **Search and hashtags:** captions open with the words people search for; at most 5 hashtags (Instagram's cap).
   No "comment a word" bait, which Instagram limits.
 
+## The 30-day growth test (Dec 30 - Jan 28)
+- `experiments` in `config.json` runs one growth method per 3-day block: ride the moment (NYE, new controllers),
+  hear the difference, a numbered series, six posts a day, short loops, deep dives, relatable moments, myths and
+  hot takes, ask the audience, search how-tos.
+- Every Reel in a block applies that block's method and keeps everything else on what's proven, so the method
+  is the one thing that changes. Each post records its `experiment`.
+- The prompt and `python agent.py status` show every block against the baseline (Dec 25-29): Reels, reach,
+  follows per day, follows / saves / sends per 1k reach, skip rate and score per post.
+- After the last block the winner (most follows per day, then score per post) becomes the default for about 70%
+  of Reels, with the runner-up for the rest. A block's own schedule and budget (six times a day, $3) carry over
+  if it wins. The ranking is recomputed every run, since posts keep gaining for a few days.
+
 ## Trial Reels
 - Instagram only offers trial Reels from about 200 followers, so they wait for `trials.min_followers`.
 - Two a day (`trials` in `config.json`), only shown to non-followers and kept off the grid unless they do well,
