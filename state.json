@@ -2336,6 +2336,61 @@
       "permalink": "https://www.instagram.com/reel/DhlQctCsvAp/",
       "scored_at": 1798658838.5001457,
       "score": 21.75
+    },
+    {
+      "date": "2026-12-30",
+      "slot": "2026-12-30#1",
+      "theme": "NYE gig prep: three moves to land the drop exactly at midnight. Set a hot cue 16 bars before the drop and time it to the drop at the tempo you'll play (30 seconds at 128 BPM). Count back from midnight and hit the pad at 11:59:30 while echoing the old track out. Keep a backup hot cue right on the drop to hit when the countdown reaches zero if the clock is off.",
+      "caption": "How to land the drop at midnight on New Year's Eve: NYE DJ tips for your first countdown.\n\n1. Set a hot cue 16 bars before the drop. Time it from that pad to the drop with your phone stopwatch, at the tempo you'll play. At 128 BPM, 16 bars is 30 seconds.\n2. Don't touch the tempo after you time it.\n3. Count back from midnight. If it's 30 seconds, hit the pad at 11:59:30 on a clock that shows seconds, and echo the old track out.\n4. Put a backup hot cue right on the drop. If the clock is off, hit it when the countdown hits zero.\n\nPractice it twice before the gig. Time it. Count back. Backup pad.\n\nWhat track are you dropping at midnight?\n\n#djtips #beginnerdj #nyedj #newyearseve #djtransitions",
+      "hypothesis": "Ride the moment: the one change is that the hook names the moment ('Playing NYE?') and the topic is the NYE midnight drop, posted the day before the biggest gig night of the year. Everything else stays on what's proven: a payoff-first hook under 8 words, a three-move list with one move per scene, named controls with exact counts and times (16 bars, 30 seconds at 128 BPM, 11:59:30), a compact rhythmic rule and a specific share line. It also delivers the 'land the midnight drop' promise from Three moves part 5. This tests whether a time-sensitive NYE how-to beats the baseline on sends (1.9 per 1k), saves (13.8 per 1k) and follows per 1k (2.9).",
+      "experiment": "timely",
+      "format": "reel",
+      "trial": false,
+      "concept": "Learn it in 20 seconds, as a three-move list",
+      "series": "Three moves, part 6",
+      "follow_line": "Tomorrow: save a countdown gone wrong",
+      "share_line": "Send this to the friend DJing NYE",
+      "scenes": [
+        {
+          "text": "Playing NYE? Land the *midnight drop*",
+          "voice": "Playing New Year's Eve? Land the drop exactly at midnight.",
+          "action": "overview",
+          "label": ""
+        },
+        {
+          "text": "1. Hot cue *16 bars* before the drop. Time it.",
+          "voice": "One. Hot cue sixteen bars before the drop. Time it to the drop at your playing tempo.",
+          "action": "hot_cue",
+          "label": "HOT CUE"
+        },
+        {
+          "text": "128 BPM = *30 seconds*. Leave the tempo alone.",
+          "voice": "At one twenty-eight BPM, that's thirty seconds. Then leave the tempo alone.",
+          "action": "tempo",
+          "label": "TEMPO"
+        },
+        {
+          "text": "2. *11:59:30*: hit the pad, echo the old track out",
+          "voice": "Two. Count back. Hit the pad at eleven fifty-nine thirty and echo the old track out.",
+          "action": "fx_echo",
+          "label": "ECHO FX"
+        },
+        {
+          "text": "3. *Backup pad* on the drop. Hit it at zero.",
+          "voice": "Three. Backup hot cue on the drop. Clock off? Hit it when the countdown hits zero.",
+          "action": "hot_cue",
+          "label": "DROP PAD"
+        },
+        {
+          "text": "*Time it.* Count back. Backup pad.",
+          "voice": "Time it, count back, backup pad. Tomorrow: saving a countdown gone wrong.",
+          "action": "overview",
+          "label": ""
+        }
+      ],
+      "video": "images/2026-12-30_41.mp4",
+      "media_id": "18008596802798155",
+      "posted_ts": 1798659066
     }
   ],
   "lessons": [
@@ -2372,59 +2427,7 @@
     "2026-12-29": 34,
     "2026-12-30": 38
   },
-  "pending": {
-    "date": "2026-12-30",
-    "slot": "2026-12-30#1",
-    "theme": "NYE gig prep: three moves to land the drop exactly at midnight. Set a hot cue 16 bars before the drop and time it to the drop at the tempo you'll play (30 seconds at 128 BPM). Count back from midnight and hit the pad at 11:59:30 while echoing the old track out. Keep a backup hot cue right on the drop to hit when the countdown reaches zero if the clock is off.",
-    "caption": "How to land the drop at midnight on New Year's Eve: NYE DJ tips for your first countdown.\n\n1. Set a hot cue 16 bars before the drop. Time it from that pad to the drop with your phone stopwatch, at the tempo you'll play. At 128 BPM, 16 bars is 30 seconds.\n2. Don't touch the tempo after you time it.\n3. Count back from midnight. If it's 30 seconds, hit the pad at 11:59:30 on a clock that shows seconds, and echo the old track out.\n4. Put a backup hot cue right on the drop. If the clock is off, hit it when the countdown hits zero.\n\nPractice it twice before the gig. Time it. Count back. Backup pad.\n\nWhat track are you dropping at midnight?\n\n#djtips #beginnerdj #nyedj #newyearseve #djtransitions",
-    "hypothesis": "Ride the moment: the one change is that the hook names the moment ('Playing NYE?') and the topic is the NYE midnight drop, posted the day before the biggest gig night of the year. Everything else stays on what's proven: a payoff-first hook under 8 words, a three-move list with one move per scene, named controls with exact counts and times (16 bars, 30 seconds at 128 BPM, 11:59:30), a compact rhythmic rule and a specific share line. It also delivers the 'land the midnight drop' promise from Three moves part 5. This tests whether a time-sensitive NYE how-to beats the baseline on sends (1.9 per 1k), saves (13.8 per 1k) and follows per 1k (2.9).",
-    "experiment": "timely",
-    "format": "reel",
-    "trial": false,
-    "concept": "Learn it in 20 seconds, as a three-move list",
-    "series": "Three moves, part 6",
-    "follow_line": "Tomorrow: save a countdown gone wrong",
-    "share_line": "Send this to the friend DJing NYE",
-    "scenes": [
-      {
-        "text": "Playing NYE? Land the *midnight drop*",
-        "voice": "Playing New Year's Eve? Land the drop exactly at midnight.",
-        "action": "overview",
-        "label": ""
-      },
-      {
-        "text": "1. Hot cue *16 bars* before the drop. Time it.",
-        "voice": "One. Hot cue sixteen bars before the drop. Time it to the drop at your playing tempo.",
-        "action": "hot_cue",
-        "label": "HOT CUE"
-      },
-      {
-        "text": "128 BPM = *30 seconds*. Leave the tempo alone.",
-        "voice": "At one twenty-eight BPM, that's thirty seconds. Then leave the tempo alone.",
-        "action": "tempo",
-        "label": "TEMPO"
-      },
-      {
-        "text": "2. *11:59:30*: hit the pad, echo the old track out",
-        "voice": "Two. Count back. Hit the pad at eleven fifty-nine thirty and echo the old track out.",
-        "action": "fx_echo",
-        "label": "ECHO FX"
-      },
-      {
-        "text": "3. *Backup pad* on the drop. Hit it at zero.",
-        "voice": "Three. Backup hot cue on the drop. Clock off? Hit it when the countdown hits zero.",
-        "action": "hot_cue",
-        "label": "DROP PAD"
-      },
-      {
-        "text": "*Time it.* Count back. Backup pad.",
-        "voice": "Time it, count back, backup pad. Tomorrow: saving a countdown gone wrong.",
-        "action": "overview",
-        "label": ""
-      }
-    ],
-    "video": "images/2026-12-30_41.mp4"
-  },
+  "pending": null,
   "failed_posts": [
     {
       "date": "2026-12-23",
