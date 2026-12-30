@@ -17,7 +17,7 @@
     "2026-12-27": 0.77396,
     "2026-12-28": 1.389432,
     "2026-12-29": 0.848456,
-    "2026-12-30": 0.580312
+    "2026-12-30": 0.924992
   },
   "posts": [
     {
@@ -2322,22 +2322,35 @@
       ],
       "video": "images/2026-12-30_40.mp4",
       "media_id": "18122654216519691",
-      "posted_ts": 1798654082
+      "posted_ts": 1798654082,
+      "metrics": {
+        "likes": 2,
+        "comments": 0,
+        "reach": 95,
+        "saved": 3,
+        "shares": 0,
+        "views": 123,
+        "ig_reels_avg_watch_time": 8081,
+        "reels_skip_rate": 47.2
+      },
+      "permalink": "https://www.instagram.com/reel/DhlQctCsvAp/",
+      "scored_at": 1798658838.5001457,
+      "score": 21.75
     }
   ],
   "lessons": [
     "3D-animation reels are the only format that gets distribution (roughly 250-1,440 reach). Carousels and singles got 1 reach. Put everything into reels.",
     "The three-item list with one line each is the default main reel, best as 'One control, three uses'. '3 filter moves that sound pro' is the top post at 446 (1,438 reach, 32 saves, 7 shares, 3.8 follows per 1k) and '3 echo moves for cleaner mixes' reached 287 (1,037 reach, 20 saves, 4 shares).",
-    "Rotate hook wording and control. The 'amateur habits' wording slid across three parts (339, 267, 219, saves 24 to 8). Never run the same hook wording more than twice in a row, and change the control each time.",
-    "The rescue trick is the second pillar: 'BPM gap too big? Echo out.' scored 288 (1,039 reach, 19 saves, 3.8 per 1k, 38.8% skip) and the panic loop scored 222 (1,079 reach, 12 saves). 'Train wreck? Fader down.' is early (256 reach, 4 saves, 49.8% skip), so wait before judging it. Alternate rescues with lists.",
+    "Rotate hook wording and control. The 'amateur habits' wording slid across three parts (339, 267, 219, saves 24 to 8). Never run the same hook wording more than twice in a row, and change the control or topic each time.",
+    "The rescue trick is the second pillar: 'BPM gap too big? Echo out.' scored 288 (1,039 reach, 19 saves, 3.8 per 1k, 38.8% skip) and the panic loop scored 222 (1,079 reach, 12 saves). 'Train wreck? Fader down.' is still early (256 reach, 4 saves, 49.8% skip), so don't judge it yet. Alternate rescues with lists.",
     "Rescue hooks work as a problem question plus a two-word command (39-44% skip on the two proven ones). List hooks work payoff-first and under 8 words (44-48% skip). Curiosity or guess-first hooks get 49-55% skip and fewer saves.",
     "Beginner vs pro is a solid third (1,065 reach, 8 saves, score 171), but its curiosity hook had a 54% skip rate and it converted at 2.1 per 1k. Repeat it only with a payoff-first hook.",
     "Narrow single-problem diagnosis reels have a lower ceiling (beatmatch drift: 560 reach, 4 saves; 'Guess what's wrong': 530 reach, 1 save). Bundle narrow fixes into lists, and keep single-problem reels for universal panic moments with a command hook.",
-    "The quiz is retired and the 3-Second Save series is closed: it failed twice (74-79% skip, 110-161 reach, 0 comments). Emergency topics go in the normal rescue format.",
+    "The quiz is retired and the 3-Second Save series is closed: it failed twice (74-79% skip, 110-161 reach, 0 comments). Emergency topics go in the normal rescue format. The Amateur habits series is closed too.",
     "Saves track score: 32, 24, 24, 20 and 19 on the top posts against 0-8 on the weak ones. Every save-earning post used named controls with exact knob positions or bar counts and ended on a compact rhythmic rule.",
     "Shares come from lists people want to try: filter moves got 7, echo moves 4, habit lists 1-3, rescues 1-2. There are still zero comments on any post, so don't design around comments.",
-    "Pacing: one move per scene, 5-6 scenes, the first move right after the hook, voiceover under about 80 words. Average watch is 9-16s on the winners.",
-    "Conversion sits at about 3.1-3.8 follows per 1k reach on the best reels whatever the follow line says, so reach is the follower lever (+7, +7 and +11 on days with 1,000+ reach reels). Deliver every specific promise; generic series promises convert worst (1.6 per 1k). 'Ride the moment' (Dec 30-Jan 1) is being tested against a baseline of 6.27 follows a day, 2.9 per 1k and 174 score per post."
+    "Pacing: one move per scene, 5-6 scenes, the first move right after the hook, voiceover around 80 words. Average watch is 9-16s on the winners.",
+    "Conversion sits at about 3.1-3.8 follows per 1k reach on the best reels whatever the follow line says, so reach is the follower lever. Deliver every specific promise; generic series promises convert worst (1.6 per 1k). 'Ride the moment' (Dec 30-Jan 1) is being tested against a baseline of 6.27 follows a day and 174 score per post. Its first reel ('New controller? Learn these 3 EQ moves first') is too early to judge: 95 reach, 3 saves, 47.2% skip."
   ],
   "followers": {
     "2026-12-11": 0,
@@ -2359,7 +2372,59 @@
     "2026-12-29": 34,
     "2026-12-30": 38
   },
-  "pending": null,
+  "pending": {
+    "date": "2026-12-30",
+    "slot": "2026-12-30#1",
+    "theme": "NYE gig prep: three moves to land the drop exactly at midnight. Set a hot cue 16 bars before the drop and time it to the drop at the tempo you'll play (30 seconds at 128 BPM). Count back from midnight and hit the pad at 11:59:30 while echoing the old track out. Keep a backup hot cue right on the drop to hit when the countdown reaches zero if the clock is off.",
+    "caption": "How to land the drop at midnight on New Year's Eve: NYE DJ tips for your first countdown.\n\n1. Set a hot cue 16 bars before the drop. Time it from that pad to the drop with your phone stopwatch, at the tempo you'll play. At 128 BPM, 16 bars is 30 seconds.\n2. Don't touch the tempo after you time it.\n3. Count back from midnight. If it's 30 seconds, hit the pad at 11:59:30 on a clock that shows seconds, and echo the old track out.\n4. Put a backup hot cue right on the drop. If the clock is off, hit it when the countdown hits zero.\n\nPractice it twice before the gig. Time it. Count back. Backup pad.\n\nWhat track are you dropping at midnight?\n\n#djtips #beginnerdj #nyedj #newyearseve #djtransitions",
+    "hypothesis": "Ride the moment: the one change is that the hook names the moment ('Playing NYE?') and the topic is the NYE midnight drop, posted the day before the biggest gig night of the year. Everything else stays on what's proven: a payoff-first hook under 8 words, a three-move list with one move per scene, named controls with exact counts and times (16 bars, 30 seconds at 128 BPM, 11:59:30), a compact rhythmic rule and a specific share line. It also delivers the 'land the midnight drop' promise from Three moves part 5. This tests whether a time-sensitive NYE how-to beats the baseline on sends (1.9 per 1k), saves (13.8 per 1k) and follows per 1k (2.9).",
+    "experiment": "timely",
+    "format": "reel",
+    "trial": false,
+    "concept": "Learn it in 20 seconds, as a three-move list",
+    "series": "Three moves, part 6",
+    "follow_line": "Tomorrow: save a countdown gone wrong",
+    "share_line": "Send this to the friend DJing NYE",
+    "scenes": [
+      {
+        "text": "Playing NYE? Land the *midnight drop*",
+        "voice": "Playing New Year's Eve? Land the drop exactly at midnight.",
+        "action": "overview",
+        "label": ""
+      },
+      {
+        "text": "1. Hot cue *16 bars* before the drop. Time it.",
+        "voice": "One. Hot cue sixteen bars before the drop. Time it to the drop at your playing tempo.",
+        "action": "hot_cue",
+        "label": "HOT CUE"
+      },
+      {
+        "text": "128 BPM = *30 seconds*. Leave the tempo alone.",
+        "voice": "At one twenty-eight BPM, that's thirty seconds. Then leave the tempo alone.",
+        "action": "tempo",
+        "label": "TEMPO"
+      },
+      {
+        "text": "2. *11:59:30*: hit the pad, echo the old track out",
+        "voice": "Two. Count back. Hit the pad at eleven fifty-nine thirty and echo the old track out.",
+        "action": "fx_echo",
+        "label": "ECHO FX"
+      },
+      {
+        "text": "3. *Backup pad* on the drop. Hit it at zero.",
+        "voice": "Three. Backup hot cue on the drop. Clock off? Hit it when the countdown hits zero.",
+        "action": "hot_cue",
+        "label": "DROP PAD"
+      },
+      {
+        "text": "*Time it.* Count back. Backup pad.",
+        "voice": "Time it, count back, backup pad. Tomorrow: saving a countdown gone wrong.",
+        "action": "overview",
+        "label": ""
+      }
+    ],
+    "video": "images/2026-12-30_41.mp4"
+  },
   "failed_posts": [
     {
       "date": "2026-12-23",
@@ -2539,9 +2604,13 @@
     [
       1798653801,
       38
+    ],
+    [
+      1798658839,
+      38
     ]
   ],
   "trials_paused_until": 1798658119.1174402,
   "trials_error": "Application does not have permission for this action",
-  "replies_checked_at": 1798653814.316327
+  "replies_checked_at": 1798658840.049626
 }
