@@ -2207,6 +2207,59 @@
       "scored_at": 1798596906.2843,
       "follows_est": 1.84,
       "score": 134.1
+    },
+    {
+      "date": "2026-12-30",
+      "slot": "2026-12-29#2",
+      "theme": "Mistake recovery / in-the-moment rescue: a full train wreck mid-blend (kicks galloping, two tracks clashing). Pull the new track's fader all the way down, recue from the intro hot cue, match the kicks in headphones, press play on the one of the next 8-bar phrase, then bring it back with lows cut over 8 bars and swap the bass.",
+      "caption": "Train wreck mid-blend? Don't fight it live.\n\n1. New track's fader all the way down. The crowd just hears one clean track.\n2. Recue from your intro hot cue and match the kicks in your headphones.\n3. Press play on the one of the next 8-bar phrase, lows cut, fader up over 8 bars, then swap the bass.\n\nFader down. Recue. Back in on the one.\n\nSave this for your next practice session. Next up: 3 EQ moves.\n\n#djtips #beginnerdj #djtransitions #learntodj #ddjflx4 #beatmatching",
+      "hypothesis": "Builds on what works (70%): the rescue trick with the proven problem-question plus two-word-command hook ('Train wreck? Fader down.'), one move per scene, exact bar counts and a compact rule. It also delivers the promised train wreck rescue and moves the topic out of the failed quiz format. The one change: the rescue is built as a three-step sequence with a three-beat rule ('Fader down. Recue. Back in on the one.'), borrowing the list structure that earns the most saves and shares. Test: does a rescue built like a three-move list keep the rescue's low skip rate (under 45%) while lifting saves past the rescue range of 11-19 toward the list range of 24-32? It also re-tests the specific next-episode promise ('Next: 3 EQ moves') for follows per 1k.",
+      "format": "reel",
+      "trial": false,
+      "concept": "Rescue trick",
+      "series": "Three moves, part 4",
+      "follow_line": "Next: 3 EQ moves",
+      "scenes": [
+        {
+          "text": "Train wreck? *Fader down.*",
+          "voice": "Train wreck mid-blend? New track's fader down. All the way. The crowd hears one clean track.",
+          "action": "channel_fader",
+          "label": "CHANNEL FADER"
+        },
+        {
+          "text": "Don't chase it. *Recue* from your hot cue.",
+          "voice": "Don't chase it with the jog. Hit your intro hot cue and start over.",
+          "action": "hot_cue",
+          "label": "HOT CUE"
+        },
+        {
+          "text": "Match the kicks in *headphones* first",
+          "voice": "Cue button on. Match the kicks in your headphones first.",
+          "action": "headphone_cue",
+          "label": "HEADPHONE CUE"
+        },
+        {
+          "text": "Press play on the *one* of the next phrase",
+          "voice": "Then press play on the one of the next eight-bar phrase.",
+          "action": "phrase",
+          "label": "8-BAR PHRASE"
+        },
+        {
+          "text": "Lows cut. Fader up over *8 bars*. Swap bass.",
+          "voice": "Lows cut, fader up over eight bars, swap the bass on the one.",
+          "action": "eq_low",
+          "label": "LOW EQ"
+        },
+        {
+          "text": "*Fader down.* Recue. Back in on the one.",
+          "voice": "Fader down, recue, back in on the one. Next up: three EQ moves.",
+          "action": "overview",
+          "label": ""
+        }
+      ],
+      "video": "images/2026-12-30_39.mp4",
+      "media_id": "18403416124165491",
+      "posted_ts": 1798597159
     }
   ],
   "lessons": [
@@ -2243,57 +2296,7 @@
     "2026-12-29": 34,
     "2026-12-30": 36
   },
-  "pending": {
-    "date": "2026-12-30",
-    "slot": "2026-12-29#2",
-    "theme": "Mistake recovery / in-the-moment rescue: a full train wreck mid-blend (kicks galloping, two tracks clashing). Pull the new track's fader all the way down, recue from the intro hot cue, match the kicks in headphones, press play on the one of the next 8-bar phrase, then bring it back with lows cut over 8 bars and swap the bass.",
-    "caption": "Train wreck mid-blend? Don't fight it live.\n\n1. New track's fader all the way down. The crowd just hears one clean track.\n2. Recue from your intro hot cue and match the kicks in your headphones.\n3. Press play on the one of the next 8-bar phrase, lows cut, fader up over 8 bars, then swap the bass.\n\nFader down. Recue. Back in on the one.\n\nSave this for your next practice session. Next up: 3 EQ moves.\n\n#djtips #beginnerdj #djtransitions #learntodj #ddjflx4 #beatmatching",
-    "hypothesis": "Builds on what works (70%): the rescue trick with the proven problem-question plus two-word-command hook ('Train wreck? Fader down.'), one move per scene, exact bar counts and a compact rule. It also delivers the promised train wreck rescue and moves the topic out of the failed quiz format. The one change: the rescue is built as a three-step sequence with a three-beat rule ('Fader down. Recue. Back in on the one.'), borrowing the list structure that earns the most saves and shares. Test: does a rescue built like a three-move list keep the rescue's low skip rate (under 45%) while lifting saves past the rescue range of 11-19 toward the list range of 24-32? It also re-tests the specific next-episode promise ('Next: 3 EQ moves') for follows per 1k.",
-    "format": "reel",
-    "trial": false,
-    "concept": "Rescue trick",
-    "series": "Three moves, part 4",
-    "follow_line": "Next: 3 EQ moves",
-    "scenes": [
-      {
-        "text": "Train wreck? *Fader down.*",
-        "voice": "Train wreck mid-blend? New track's fader down. All the way. The crowd hears one clean track.",
-        "action": "channel_fader",
-        "label": "CHANNEL FADER"
-      },
-      {
-        "text": "Don't chase it. *Recue* from your hot cue.",
-        "voice": "Don't chase it with the jog. Hit your intro hot cue and start over.",
-        "action": "hot_cue",
-        "label": "HOT CUE"
-      },
-      {
-        "text": "Match the kicks in *headphones* first",
-        "voice": "Cue button on. Match the kicks in your headphones first.",
-        "action": "headphone_cue",
-        "label": "HEADPHONE CUE"
-      },
-      {
-        "text": "Press play on the *one* of the next phrase",
-        "voice": "Then press play on the one of the next eight-bar phrase.",
-        "action": "phrase",
-        "label": "8-BAR PHRASE"
-      },
-      {
-        "text": "Lows cut. Fader up over *8 bars*. Swap bass.",
-        "voice": "Lows cut, fader up over eight bars, swap the bass on the one.",
-        "action": "eq_low",
-        "label": "LOW EQ"
-      },
-      {
-        "text": "*Fader down.* Recue. Back in on the one.",
-        "voice": "Fader down, recue, back in on the one. Next up: three EQ moves.",
-        "action": "overview",
-        "label": ""
-      }
-    ],
-    "video": "images/2026-12-30_39.mp4"
-  },
+  "pending": null,
   "failed_posts": [
     {
       "date": "2026-12-23",
