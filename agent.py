@@ -457,16 +457,16 @@ def carousel_schema():
             "properties": {"lessons": {"type": "array", "items": text}, "post": post}}
 
 
-def call_claude(system, user, schema):
+def call_claude(system, user, schema, effort=None, max_tokens=None):
     """One request to the model in config.json, with server-side refusal fallbacks when they're turned on."""
     import anthropic
 
     client = anthropic.Anthropic()
-    params = {"model": CONFIG["model"], "max_tokens": CONFIG["max_output_tokens"], "system": system,
+    params = {"model": CONFIG["model"], "max_tokens": max_tokens or CONFIG["max_output_tokens"], "system": system,
               "messages": [{"role": "user", "content": user}]}
     oc = {}
-    if CONFIG.get("effort"):
-        oc["effort"] = CONFIG["effort"]
+    if effort or CONFIG.get("effort"):
+        oc["effort"] = effort or CONFIG["effort"]
     if schema:
         oc["format"] = {"type": "json_schema", "schema": schema}
     extra = {"output_config": oc} if oc else {}
@@ -684,7 +684,7 @@ HOW YOU WORK
 
     user = f"Today is {today()}.\n\n{experiment_prompt(s)}{moments_now()}YOUR CURRENT LESSONS:\n" + \
            ("\n".join(f"- {l}" for l in s["lessons"]) or "(none yet)") + \
-           f"\n\n{scoreboard(s)}\n\n"
+           f"\n\n{scoreboard(s)}\n\n{recent_comments(s)}"
     if kind == "reel":
         user += ("Note: every Reel now has 3D controller animation, so lessons about the old plain formats "
                  "are history. Reels before 2026-12-25 were plain text on black. Follow estimates start "
@@ -730,6 +730,146 @@ HOW YOU WORK
         except json.JSONDecodeError as e:
             print(f"Couldn't read the answer as JSON ({e}). Attempt {attempt} of 2.")
     return None
+
+
+# ---------------------------------------------------------------- replies to comments on our own Reels
+
+PERMISSION_HINTS = ("permission", "(#10)", "(#200)", "(#3)", "not authorized", "requires")
+
+
+def replies_paused(s):
+    return time.time() < s.get("replies_paused_until", 0)
+
+
+def unanswered_comments(s):
+    """Top-level comments on the account's recent posts that it hasn't answered or decided to skip."""
+    c = CONFIG.get("replies", {})
+    me = c.get("handle", "cuepoint.daily")
+    done = set(s.get("replied_comments", []))
+    cutoff = time.time() - c.get("days_back", 14) * 86400
+    out = []
+    for p in reversed(s["posts"]):
+        if not p.get("media_id") or posted_time(p) < cutoff or not (p.get("metrics") or {}).get("comments"):
+            continue
+        data = graph_get(f"{p['media_id']}/comments", fields="id,text,username,timestamp,replies{username}",
+                         limit=50)
+        for cm in data.get("data", []):
+            if cm["id"] in done or cm.get("username") == me:
+                continue
+            if any(r.get("username") == me for r in (cm.get("replies") or {}).get("data", [])):
+                continue        # already answered, by hand or on an earlier run
+            out.append({"id": cm["id"], "text": cm.get("text", ""), "post": p})
+    return out
+
+
+def reply_rules():
+    a = CONFIG["account"]
+    return f"""You are @cuepoint.daily replying to comments on your own Instagram Reels.
+Voice: {a['voice']}
+Never: {a['never']}
+
+For each comment, write a reply that answers what that person actually said:
+- A question: answer it with one concrete tip (the control, the count, the knob position).
+- Their own mistake or story: relate to it in a few words, then one line that helps.
+- An answer to the Reel's question: react to their specific answer.
+- Praise or just an emoji: a short, warm thanks, sometimes with a tiny tip or a question back.
+Sometimes end with a short question back when it fits naturally, so the conversation keeps going; not every time.
+Max ~25 words, 1-2 sentences, at most one emoji. No hashtags, no links, no asking them to follow, DM, share or
+comment, no promises of future posts, no made-up stats or claims about gigs you've played. Never argue.
+If someone asks whether this account is AI: be honest that the Reels are made with AI tools.
+Reply in the commenter's language.
+Return an empty reply ("") to skip a comment that is spam, a bot, self-promotion, hostile, sexual, about
+politics, or anything else a friendly DJ-tips account shouldn't engage with.
+Return ONLY JSON: {{"replies": [{{"id": "...", "reply": "..."}}]}}, one entry per comment, same ids."""
+
+
+def write_replies(s, comments):
+    """{comment_id: reply text ('' = skip)} from one small model call, inside the daily budget."""
+    user = "Comments to answer:\n" + "\n".join(
+        f"- id {c['id']} | on the Reel {hook_of(c['post'])!r} (theme: {str(c['post'].get('theme'))[:160]}) | "
+        f"comment: {c['text'][:400]!r}" for c in comments)
+    worst = cost_of((len(reply_rules()) + len(user)) / 3, 2000)
+    if spent_today(s) + worst > daily_budget(s) or spent_month(s) + worst > CONFIG["monthly_budget_usd"]:
+        print("Skipping replies: over budget for today.")
+        return {}
+    schema = {"type": "object", "additionalProperties": False, "required": ["replies"],
+              "properties": {"replies": {"type": "array", "items": {
+                  "type": "object", "additionalProperties": False, "required": ["id", "reply"],
+                  "properties": {"id": {"type": "string"}, "reply": {"type": "string"}}}}}}
+    resp = call_claude(reply_rules(), user, schema, effort="low", max_tokens=2000)
+    s["spend"][today()] = round(spent_today(s) + usage_cost(resp), 6)
+    save_state(s)
+    if resp.stop_reason != "end_turn":
+        print(f"No usable replies (stop reason: {resp.stop_reason}).")
+        return {}
+    text = next((b.text for b in reversed(resp.content) if b.type == "text"), "")
+    try:
+        items = json.loads(text[text.find("{"): text.rfind("}") + 1]).get("replies", [])
+    except json.JSONDecodeError:
+        return {}
+    wanted = {c["id"] for c in comments}
+    return {str(r.get("id")): str(r.get("reply") or "").strip() for r in items if str(r.get("id")) in wanted}
+
+
+def answer_comments(s):
+    """Reply to new comments on recent posts (at most max_per_run a run, at most every 30 minutes).
+    Needs the comments permission on the token; without it, try again in 12 hours."""
+    c = CONFIG.get("replies", {})
+    if not c.get("enabled") or replies_paused(s) or time.time() - s.get("replies_checked_at", 0) < 1800:
+        return
+    s["replies_checked_at"] = time.time()
+    try:
+        todo = unanswered_comments(s)[: c.get("max_per_run", 10)]
+    except RuntimeError as e:
+        if any(h in str(e).lower() for h in PERMISSION_HINTS):
+            s["replies_paused_until"] = time.time() + 12 * 3600
+            s["replies_error"] = str(e)[:300]
+            print(f"Comment replies need the comments permission on the token; trying again in 12 hours. ({e})")
+        else:
+            print(f"Couldn't read comments: {e}")
+        save_state(s)
+        return
+    if not todo:
+        save_state(s)
+        return
+    replies = write_replies(s, todo)
+    log, done = s.get("comment_log", []), s.get("replied_comments", [])
+    for cm in todo:
+        if cm["id"] not in replies:
+            continue                     # the model left it out; ask again next time
+        text = replies[cm["id"]][:300]
+        try:
+            if text:
+                graph_post(f"{cm['id']}/replies", message=text)
+        except RuntimeError as e:
+            if any(h in str(e).lower() for h in PERMISSION_HINTS):
+                s["replies_paused_until"] = time.time() + 12 * 3600
+                s["replies_error"] = str(e)[:300]
+                print(f"Replying needs the comments permission; trying again in 12 hours. ({e})")
+                break
+            print(f"Couldn't reply to {cm['id']}: {e}")
+            continue
+        done.append(cm["id"])
+        log.append({"ts": round(time.time()), "media_id": cm["post"]["media_id"], "comment": cm["text"][:300],
+                    "reply": text})
+        print(f"Replied to a comment: {cm['text'][:60]!r} -> {text[:80]!r}" if text else
+              f"Skipped a comment: {cm['text'][:60]!r}")
+    s["replied_comments"], s["comment_log"] = done[-1000:], log[-200:]
+    if not replies_paused(s):
+        s.pop("replies_error", None)        # it worked: the permission is there now
+    save_state(s)
+
+
+def recent_comments(s, n=8):
+    """What viewers have been saying lately, for the prompt."""
+    hooks = {p.get("media_id"): hook_of(p) for p in s["posts"]}
+    rows = [x for x in s.get("comment_log", []) if x.get("comment")][-n:]
+    if not rows:
+        return ""
+    return ("WHAT VIEWERS SAID LATELY (their questions are ideas for posts):\n" +
+            "\n".join(f"- on {hooks.get(x['media_id'], '?')!r}: {x['comment'][:160]!r}"
+                       + (f" (you replied: {x['reply'][:100]!r})" if x.get("reply") else " (skipped)")
+                       for x in rows) + "\n\n")
 
 
 # ---------------------------------------------------------------- images
@@ -1081,6 +1221,7 @@ def plan():
         return
     else:
         update_scores(s)
+        answer_comments(s)
         slot, kind = next_slot(s)
         if not slot:
             print("Nothing due right now.")
@@ -1284,6 +1425,10 @@ def status():
         last = sorted(s["followers"])[-1]
         print(f"Followers: {s['followers'][last]} ({last})")
     print(f"Posts: {len(s['posts'])}")
+    if s.get("replies_error"):
+        print(f"Comment replies paused: {s['replies_error'][:160]}")
+    elif s.get("comment_log"):
+        print(f"Comment replies so far: {sum(1 for x in s['comment_log'] if x.get('reply'))}")
     report = experiment_report(s)
     if report:
         print(report)

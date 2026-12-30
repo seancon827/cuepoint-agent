@@ -152,5 +152,11 @@
         "brief": "Every Reel answers one exact beginner question people type into Instagram search, word for word as the hook ('How to beatmatch by ear', 'How to use the filter knob'), and the caption opens with that phrase. Pick the first things a new DJ looks up."
       }
     ]
+  },
+  "replies": {
+    "enabled": true,
+    "handle": "cuepoint.daily",
+    "max_per_run": 10,
+    "days_back": 14
   }
 }

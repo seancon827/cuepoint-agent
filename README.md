@@ -30,6 +30,16 @@ and the followers they won, and learns from them.
 - **Search and hashtags:** captions open with the words people search for; at most 5 hashtags (Instagram's cap).
   No "comment a word" bait, which Instagram limits.
 
+## Comment replies
+- On each planning run (at most every 30 minutes) the agent reads new comments on posts from the last 14 days
+  and answers each with a short, specific reply in the account's voice (one small low-effort model call), up to
+  `replies.max_per_run`. It skips spam, bots, self-promotion and hostile comments, never asks for follows,
+  DMs or comments, and never posts links. Replies only go to top-level comments (Instagram's rule).
+- Answered and skipped comment ids are kept in `state.json` (`replied_comments`, `comment_log`), and the latest
+  comments go into the prompt so viewers' questions become post ideas.
+- Without `instagram_manage_comments` on the token, Instagram refuses; the agent pauses replies for 12 hours,
+  shows the error in `status` and tries again, so it starts by itself once the permission is added.
+
 ## The 30-day growth test (Dec 30 - Jan 28)
 - `experiments` in `config.json` runs one growth method per 3-day block: ride the moment (NYE, new controllers),
   hear the difference, a numbered series, six posts a day, short loops, deep dives, relatable moments, myths and
@@ -74,12 +84,12 @@ and the followers they won, and learns from them.
   then `sh blender/encode_stills.sh build/stills`.
 - If the 3D slides fail for any reason, the agent posts plain text slides instead.
 
-## 1. Instagram (uses Instagram Login, no Facebook Page)
-1. Instagram account @cuepoint.daily is a Creator account.
-2. Meta developer app with the Instagram use case ("Instagram API with Instagram Login"),
-   permissions `instagram_business_basic`, `instagram_business_content_publish`, `instagram_business_manage_insights`.
-3. In the app's Instagram API setup, @cuepoint.daily is added and a token is generated.
-   That token lasts about 60 days. Put a reminder in your phone to generate a new one and update the secret.
+## 1. Instagram (Instagram API with Facebook Login, through the Cue Point DJ Tips Page)
+1. Instagram account @cuepoint.daily is a professional account linked to the Facebook Page.
+2. Meta developer app, token from Facebook Login (`graph.facebook.com`) with `instagram_basic`,
+   `instagram_content_publish`, `instagram_manage_insights`, `pages_show_list`, `pages_read_engagement`, and
+   `instagram_manage_comments` for the comment replies.
+3. The token lasts about 60 days. Put a reminder in your phone to generate a new one and update the secret.
 4. IG user ID = the account ID shown next to @cuepoint.daily on that same setup page.
 
 ## 2. GitHub (10 min)
