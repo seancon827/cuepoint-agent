@@ -2613,6 +2613,55 @@
       "permalink": "https://www.instagram.com/reel/Dhnlhd2soLB/",
       "scored_at": 1798755243.072328,
       "score": 19.05
+    },
+    {
+      "date": "2026-12-31",
+      "slot": "2026-12-31#3",
+      "theme": "Fix list for new controller owners: three day-one mistakes to skip, each with its fix. Levels in the red (turn the trim down until the loudest part peaks just under the red), boosting EQ past 12 o'clock (start every knob at 12 and cut the other track instead), and mixing without headphones (press cue on the next deck and line up the kicks before the fader comes up).",
+      "caption": "Beginner DJ mistakes to skip on a new controller (DDJ-FLX4 or any decks).\n\nGot decks for Christmas? Fix these three on day one:\n1. Levels in the red. Turn the TRIM down until the loudest part of the track peaks just under the red. Loud and clean beats loud and crunchy.\n2. Boosting EQ. Start every EQ knob at 12 o'clock. If two tracks are fighting, cut the other track. Don't boost yours.\n3. Mixing without headphones. Press CUE on the next deck, line up the kicks in your headphones, then bring the fader up.\n\nThe rule: green levels, cut don't boost, cue before the fader.\n\nWhich one did you catch yourself doing this week?\n\n#djtips #beginnerdj #ddjflx4 #djcontroller #learntodj",
+      "hypothesis": "Ride the moment: the hook names the new-controller moment ('New decks?') and is attached to the account's broadest proven format, the three-item fix list (339 score, 1,442 reach, 24 saves), instead of a single narrow skill like the phrasing reel (52.5% skip, 181 reach so far). Everything else is the proven build: a payoff-first hook under 8 words, one named control per scene with exact positions, a compact rhythmic rule card and a specific share line. I'm testing whether a moment-named fix list gets skip under 50% and saves back to baseline (14 per 1k) with new-controller owners.",
+      "experiment": "timely",
+      "format": "reel",
+      "trial": false,
+      "concept": "Fix list",
+      "series": null,
+      "follow_line": "A new fix every day",
+      "share_line": "Send to your friend who redlines",
+      "scenes": [
+        {
+          "text": "New decks? Skip these *3 mistakes*",
+          "voice": "Got new decks for Christmas? Skip these three mistakes and your first mixes sound way cleaner.",
+          "action": "overview",
+          "label": ""
+        },
+        {
+          "text": "1. Levels in the *red*",
+          "voice": "One: levels in the red. Turn the trim down until the loudest part peaks just under the red.",
+          "action": "trim",
+          "label": "TRIM"
+        },
+        {
+          "text": "2. Boosting EQ past *12 o'clock*",
+          "voice": "Two: boosting EQ. Start every knob at 12 o'clock. Need room? Cut the other track. Don't boost yours.",
+          "action": "eq_mid",
+          "label": "MID EQ"
+        },
+        {
+          "text": "3. Mixing without *headphones*",
+          "voice": "Three: mixing blind. Press cue on the next deck and line up the kicks in your headphones before the fader comes up.",
+          "action": "headphone_cue",
+          "label": "HEADPHONE CUE"
+        },
+        {
+          "text": "*Green* levels. Cut, don't boost. *Cue* first.",
+          "voice": "Green levels. Cut, don't boost. Cue before the fader. Follow for a new fix every day.",
+          "action": "overview",
+          "label": ""
+        }
+      ],
+      "video": "images/2026-12-31_45.mp4",
+      "media_id": "18106567910438819",
+      "posted_ts": 1798755491
     }
   ],
   "lessons": [
@@ -2650,53 +2699,7 @@
     "2026-12-30": 38,
     "2026-12-31": 40
   },
-  "pending": {
-    "date": "2026-12-31",
-    "slot": "2026-12-31#3",
-    "theme": "Fix list for new controller owners: three day-one mistakes to skip, each with its fix. Levels in the red (turn the trim down until the loudest part peaks just under the red), boosting EQ past 12 o'clock (start every knob at 12 and cut the other track instead), and mixing without headphones (press cue on the next deck and line up the kicks before the fader comes up).",
-    "caption": "Beginner DJ mistakes to skip on a new controller (DDJ-FLX4 or any decks).\n\nGot decks for Christmas? Fix these three on day one:\n1. Levels in the red. Turn the TRIM down until the loudest part of the track peaks just under the red. Loud and clean beats loud and crunchy.\n2. Boosting EQ. Start every EQ knob at 12 o'clock. If two tracks are fighting, cut the other track. Don't boost yours.\n3. Mixing without headphones. Press CUE on the next deck, line up the kicks in your headphones, then bring the fader up.\n\nThe rule: green levels, cut don't boost, cue before the fader.\n\nWhich one did you catch yourself doing this week?\n\n#djtips #beginnerdj #ddjflx4 #djcontroller #learntodj",
-    "hypothesis": "Ride the moment: the hook names the new-controller moment ('New decks?') and is attached to the account's broadest proven format, the three-item fix list (339 score, 1,442 reach, 24 saves), instead of a single narrow skill like the phrasing reel (52.5% skip, 181 reach so far). Everything else is the proven build: a payoff-first hook under 8 words, one named control per scene with exact positions, a compact rhythmic rule card and a specific share line. I'm testing whether a moment-named fix list gets skip under 50% and saves back to baseline (14 per 1k) with new-controller owners.",
-    "experiment": "timely",
-    "format": "reel",
-    "trial": false,
-    "concept": "Fix list",
-    "series": null,
-    "follow_line": "A new fix every day",
-    "share_line": "Send to your friend who redlines",
-    "scenes": [
-      {
-        "text": "New decks? Skip these *3 mistakes*",
-        "voice": "Got new decks for Christmas? Skip these three mistakes and your first mixes sound way cleaner.",
-        "action": "overview",
-        "label": ""
-      },
-      {
-        "text": "1. Levels in the *red*",
-        "voice": "One: levels in the red. Turn the trim down until the loudest part peaks just under the red.",
-        "action": "trim",
-        "label": "TRIM"
-      },
-      {
-        "text": "2. Boosting EQ past *12 o'clock*",
-        "voice": "Two: boosting EQ. Start every knob at 12 o'clock. Need room? Cut the other track. Don't boost yours.",
-        "action": "eq_mid",
-        "label": "MID EQ"
-      },
-      {
-        "text": "3. Mixing without *headphones*",
-        "voice": "Three: mixing blind. Press cue on the next deck and line up the kicks in your headphones before the fader comes up.",
-        "action": "headphone_cue",
-        "label": "HEADPHONE CUE"
-      },
-      {
-        "text": "*Green* levels. Cut, don't boost. *Cue* first.",
-        "voice": "Green levels. Cut, don't boost. Cue before the fader. Follow for a new fix every day.",
-        "action": "overview",
-        "label": ""
-      }
-    ],
-    "video": "images/2026-12-31_45.mp4"
-  },
+  "pending": null,
   "failed_posts": [
     {
       "date": "2026-12-23",
