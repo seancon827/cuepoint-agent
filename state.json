@@ -2475,6 +2475,61 @@
       "permalink": "https://www.instagram.com/reel/Dhl5j9QMbyO/",
       "scored_at": 1798678817.7484453,
       "score": 3.75
+    },
+    {
+      "date": "2026-12-31",
+      "slot": "2026-12-30#2",
+      "theme": "First mix on a new controller: the basic 16-bar bass-swap blend in four moves with exact counts. Match the BPM with the tempo fader, start the new track on the one with its lows all the way left, ease its fader up over 8 bars, then swap the bass on the one and fade the old track out.",
+      "caption": "How to do your first DJ mix on a new controller (DDJ-FLX4 or any beginner DJ controller).\n\nThe first transition to learn, in 16 bars:\n1. Pick two tracks within 4 BPM. Move the tempo fader until both read the same BPM.\n2. New track: low EQ all the way left. Press play on the first beat of a phrase.\n3. Ease its channel fader up over 8 bars.\n4. On the next one, swap the bass: old track's lows left, new track's lows back to 12 o'clock. Then fade the old track out over 8 bars.\n\nMatch. Start on the one. Swap the bass.\n\nSave this for your first practice session. Which step trips you up most?\n\n#djtips #beginnerdj #ddjflx4 #learntodj #djtransitions",
+      "hypothesis": "Ride the moment: the one change is that the hook names the moment ('New controller?') as a question plus a short command under 8 words, on the first mix that people who just unwrapped a controller would search for. Everything else stays proven: one move per scene, named controls, exact counts, a rhythmic rule card and a share line. It tests whether the short moment hook beats the 55.3% skip of the long 'New controller? Learn these 3 EQ moves first', and whether the broader new-controller moment earns more saves than the NYE-gig reels (0-2 saves). It also delivers the promised 'first mix on new decks' part.",
+      "experiment": "timely",
+      "format": "reel",
+      "trial": false,
+      "concept": "Learn it in 20 seconds",
+      "series": "Three moves, part 8",
+      "follow_line": "A new DJ move every day",
+      "share_line": "Send this to whoever just got decks",
+      "scenes": [
+        {
+          "text": "New controller? Learn *this mix* first",
+          "voice": "Got a controller for Christmas? Learn this mix first.",
+          "action": "overview",
+          "label": ""
+        },
+        {
+          "text": "1. Match the *BPM*",
+          "voice": "One. Two tracks within four BPM. Slide the tempo fader till both read the same.",
+          "action": "tempo",
+          "label": "TEMPO FADER"
+        },
+        {
+          "text": "2. Lows left. Play *on the one*",
+          "voice": "Two. New track's low EQ all the way left. Press play on the first beat of a phrase.",
+          "action": "play_cue",
+          "label": "PLAY"
+        },
+        {
+          "text": "3. Fader up over *8 bars*",
+          "voice": "Three. Ease its fader up over eight bars. Don't rush it.",
+          "action": "channel_fader",
+          "label": "CHANNEL FADER"
+        },
+        {
+          "text": "4. *Swap the bass* on the one",
+          "voice": "Four. On the next one, old lows left, new lows to twelve. Then fade the old track out.",
+          "action": "eq_low",
+          "label": "LOW EQ"
+        },
+        {
+          "text": "*Match.* Start on the one. *Swap the bass.*",
+          "voice": "Match, start on the one, swap the bass. New move every day.",
+          "action": "overview",
+          "label": ""
+        }
+      ],
+      "video": "images/2026-12-31_43.mp4",
+      "media_id": "18106898252419456",
+      "posted_ts": 1798678997
     }
   ],
   "lessons": [
@@ -2512,59 +2567,7 @@
     "2026-12-30": 38,
     "2026-12-31": 39
   },
-  "pending": {
-    "date": "2026-12-31",
-    "slot": "2026-12-30#2",
-    "theme": "First mix on a new controller: the basic 16-bar bass-swap blend in four moves with exact counts. Match the BPM with the tempo fader, start the new track on the one with its lows all the way left, ease its fader up over 8 bars, then swap the bass on the one and fade the old track out.",
-    "caption": "How to do your first DJ mix on a new controller (DDJ-FLX4 or any beginner DJ controller).\n\nThe first transition to learn, in 16 bars:\n1. Pick two tracks within 4 BPM. Move the tempo fader until both read the same BPM.\n2. New track: low EQ all the way left. Press play on the first beat of a phrase.\n3. Ease its channel fader up over 8 bars.\n4. On the next one, swap the bass: old track's lows left, new track's lows back to 12 o'clock. Then fade the old track out over 8 bars.\n\nMatch. Start on the one. Swap the bass.\n\nSave this for your first practice session. Which step trips you up most?\n\n#djtips #beginnerdj #ddjflx4 #learntodj #djtransitions",
-    "hypothesis": "Ride the moment: the one change is that the hook names the moment ('New controller?') as a question plus a short command under 8 words, on the first mix that people who just unwrapped a controller would search for. Everything else stays proven: one move per scene, named controls, exact counts, a rhythmic rule card and a share line. It tests whether the short moment hook beats the 55.3% skip of the long 'New controller? Learn these 3 EQ moves first', and whether the broader new-controller moment earns more saves than the NYE-gig reels (0-2 saves). It also delivers the promised 'first mix on new decks' part.",
-    "experiment": "timely",
-    "format": "reel",
-    "trial": false,
-    "concept": "Learn it in 20 seconds",
-    "series": "Three moves, part 8",
-    "follow_line": "A new DJ move every day",
-    "share_line": "Send this to whoever just got decks",
-    "scenes": [
-      {
-        "text": "New controller? Learn *this mix* first",
-        "voice": "Got a controller for Christmas? Learn this mix first.",
-        "action": "overview",
-        "label": ""
-      },
-      {
-        "text": "1. Match the *BPM*",
-        "voice": "One. Two tracks within four BPM. Slide the tempo fader till both read the same.",
-        "action": "tempo",
-        "label": "TEMPO FADER"
-      },
-      {
-        "text": "2. Lows left. Play *on the one*",
-        "voice": "Two. New track's low EQ all the way left. Press play on the first beat of a phrase.",
-        "action": "play_cue",
-        "label": "PLAY"
-      },
-      {
-        "text": "3. Fader up over *8 bars*",
-        "voice": "Three. Ease its fader up over eight bars. Don't rush it.",
-        "action": "channel_fader",
-        "label": "CHANNEL FADER"
-      },
-      {
-        "text": "4. *Swap the bass* on the one",
-        "voice": "Four. On the next one, old lows left, new lows to twelve. Then fade the old track out.",
-        "action": "eq_low",
-        "label": "LOW EQ"
-      },
-      {
-        "text": "*Match.* Start on the one. *Swap the bass.*",
-        "voice": "Match, start on the one, swap the bass. New move every day.",
-        "action": "overview",
-        "label": ""
-      }
-    ],
-    "video": "images/2026-12-31_43.mp4"
-  },
+  "pending": null,
   "failed_posts": [
     {
       "date": "2026-12-23",
