@@ -18,7 +18,7 @@
     "2026-12-28": 1.389432,
     "2026-12-29": 0.848456,
     "2026-12-30": 0.924992,
-    "2026-12-31": 0.341968
+    "2026-12-31": 0.632968
   },
   "posts": [
     {
@@ -2461,7 +2461,20 @@
       ],
       "video": "images/2026-12-31_42.mp4",
       "media_id": "17997420486072744",
-      "posted_ts": 1798675601
+      "posted_ts": 1798675601,
+      "metrics": {
+        "likes": 0,
+        "comments": 0,
+        "reach": 75,
+        "saved": 0,
+        "shares": 0,
+        "views": 121,
+        "ig_reels_avg_watch_time": 8624,
+        "reels_skip_rate": 31.8
+      },
+      "permalink": "https://www.instagram.com/reel/Dhl5j9QMbyO/",
+      "scored_at": 1798678817.7484453,
+      "score": 3.75
     }
   ],
   "lessons": [
@@ -2469,14 +2482,14 @@
     "The three-item list with one line each is the default main reel, best as 'One control, three uses'. '3 filter moves that sound pro' is the top post at 447 (1,444 reach, 32 saves, 7 shares, 3.8 follows per 1k) and '3 echo moves for cleaner mixes' scored 304 (1,043 reach, 23 saves, 4 shares).",
     "Rotate hook wording and control. The 'amateur habits' wording slid across three parts (339, 267, 219, saves 24 to 8). Never run the same hook wording more than twice in a row, and change the control or topic each time.",
     "The rescue trick is the second pillar: 'BPM gap too big? Echo out.' scored 288 (1,041 reach, 19 saves, 3.8 per 1k, 38.8% skip) and 'Track ending? Loop it.' scored 222 (1,079 reach, 12 saves, 44.2% skip). Alternate rescues with lists.",
-    "Rescue hooks work as a problem question plus a short command (39-44% skip). List hooks work payoff-first and under 8 words (44-48% skip). Curiosity or guess-first hooks get 49-55% skip and fewer saves.",
+    "Rescue hooks work as a problem question plus a short command (32-44% skip). List hooks work payoff-first and under 8 words (44-48% skip). Curiosity or guess-first hooks get 49-55% skip and fewer saves.",
     "Beginner vs pro is a solid third (1,065 reach, 8 saves, score 171), but its curiosity hook had a 54% skip rate and it converted at 2.1 per 1k. Repeat it only with a payoff-first hook.",
     "Narrow single-problem diagnosis reels have a lower ceiling (beatmatch drift: 560 reach, 4 saves; 'Guess what's wrong': 530 reach, 1 save). Bundle narrow fixes into lists, and keep single-problem reels for universal panic moments with a command hook.",
-    "The quiz is retired: it failed twice (74-79% skip, 110-161 reach, 0 comments). Emergency topics go in the normal rescue format. The Amateur habits and 3-Second Save series are closed.",
+    "The quiz is retired: it failed twice (74-79% skip, 110-161 reach, 0 comments). Emergency topics go in the normal rescue format. The Amateur habits and 3-Second Save series are closed, and Three moves closes once the promised 'first mix on new decks' part is out.",
     "Saves track score: 32, 24, 24, 23 and 19 on the top posts against 0-8 on the weak ones. Every save-earning post used named controls with exact knob positions or bar counts and ended on a compact rhythmic rule.",
     "Shares come from lists people want to try: filter moves got 7, echo moves 4, habit lists 1-3, rescues 1-2. There are still zero comments on any post, so don't design around comments.",
-    "Pacing: one move per scene, 5-6 scenes, the first move right after the hook, voiceover around 80 words. Average watch is 9-16s on the winners.",
-    "Conversion sits at about 3.1-3.8 follows per 1k reach on the best reels whatever the follow line says, so reach is the follower lever. Deliver every specific promise. 'Ride the moment' is behind baseline so far (0.91 follows a day against 6.27), but both reels are under 20 hours old. A moment question plus a short command held attention ('Playing NYE? Land the midnight drop': 42.7% skip, 488 reach, only 2 saves). A moment question stacked on a long list hook did not ('New controller? Learn these 3 EQ moves first': 55.3% skip, 131 reach). Keep moment hooks to a question plus a short command, under 8 words."
+    "Pacing: one move per scene, 5-6 scenes, the first move right after the hook, voiceover around 80 words. Average watch is 9-16s on the winners. Conversion sits at about 3.1-3.8 follows per 1k reach on the best reels whatever the follow line says, so reach is the follower lever. Deliver every specific promise.",
+    "'Ride the moment' is well behind baseline so far (0.91 follows a day against 6.27, saves 7.2 per 1k against 14.1), though all three reels are under 20 hours old. Moment hooks hold attention as a question plus a short command ('Playing NYE? Land the midnight drop': 42.7% skip, 488 reach; 'NYE countdown off? Hit the cue.': 31.8% skip at 75 early reach). The same question stacked on a long list hook did not ('New controller? Learn these 3 EQ moves first': 55.3% skip, 131 reach). NYE-gig topics earn few saves (0-2), probably because few viewers have a gig tonight. Prefer the broader new-controller moment and evergreen technique inside the moment hook."
   ],
   "followers": {
     "2026-12-11": 0,
@@ -2499,7 +2512,59 @@
     "2026-12-30": 38,
     "2026-12-31": 39
   },
-  "pending": null,
+  "pending": {
+    "date": "2026-12-31",
+    "slot": "2026-12-30#2",
+    "theme": "First mix on a new controller: the basic 16-bar bass-swap blend in four moves with exact counts. Match the BPM with the tempo fader, start the new track on the one with its lows all the way left, ease its fader up over 8 bars, then swap the bass on the one and fade the old track out.",
+    "caption": "How to do your first DJ mix on a new controller (DDJ-FLX4 or any beginner DJ controller).\n\nThe first transition to learn, in 16 bars:\n1. Pick two tracks within 4 BPM. Move the tempo fader until both read the same BPM.\n2. New track: low EQ all the way left. Press play on the first beat of a phrase.\n3. Ease its channel fader up over 8 bars.\n4. On the next one, swap the bass: old track's lows left, new track's lows back to 12 o'clock. Then fade the old track out over 8 bars.\n\nMatch. Start on the one. Swap the bass.\n\nSave this for your first practice session. Which step trips you up most?\n\n#djtips #beginnerdj #ddjflx4 #learntodj #djtransitions",
+    "hypothesis": "Ride the moment: the one change is that the hook names the moment ('New controller?') as a question plus a short command under 8 words, on the first mix that people who just unwrapped a controller would search for. Everything else stays proven: one move per scene, named controls, exact counts, a rhythmic rule card and a share line. It tests whether the short moment hook beats the 55.3% skip of the long 'New controller? Learn these 3 EQ moves first', and whether the broader new-controller moment earns more saves than the NYE-gig reels (0-2 saves). It also delivers the promised 'first mix on new decks' part.",
+    "experiment": "timely",
+    "format": "reel",
+    "trial": false,
+    "concept": "Learn it in 20 seconds",
+    "series": "Three moves, part 8",
+    "follow_line": "A new DJ move every day",
+    "share_line": "Send this to whoever just got decks",
+    "scenes": [
+      {
+        "text": "New controller? Learn *this mix* first",
+        "voice": "Got a controller for Christmas? Learn this mix first.",
+        "action": "overview",
+        "label": ""
+      },
+      {
+        "text": "1. Match the *BPM*",
+        "voice": "One. Two tracks within four BPM. Slide the tempo fader till both read the same.",
+        "action": "tempo",
+        "label": "TEMPO FADER"
+      },
+      {
+        "text": "2. Lows left. Play *on the one*",
+        "voice": "Two. New track's low EQ all the way left. Press play on the first beat of a phrase.",
+        "action": "play_cue",
+        "label": "PLAY"
+      },
+      {
+        "text": "3. Fader up over *8 bars*",
+        "voice": "Three. Ease its fader up over eight bars. Don't rush it.",
+        "action": "channel_fader",
+        "label": "CHANNEL FADER"
+      },
+      {
+        "text": "4. *Swap the bass* on the one",
+        "voice": "Four. On the next one, old lows left, new lows to twelve. Then fade the old track out.",
+        "action": "eq_low",
+        "label": "LOW EQ"
+      },
+      {
+        "text": "*Match.* Start on the one. *Swap the bass.*",
+        "voice": "Match, start on the one, swap the bass. New move every day.",
+        "action": "overview",
+        "label": ""
+      }
+    ],
+    "video": "images/2026-12-31_43.mp4"
+  },
   "failed_posts": [
     {
       "date": "2026-12-23",
@@ -2687,9 +2752,13 @@
     [
       1798675353,
       39
+    ],
+    [
+      1798678818,
+      39
     ]
   ],
   "trials_paused_until": 1798658119.1174402,
   "trials_error": "Application does not have permission for this action",
-  "replies_checked_at": 1798675362.8717275
+  "replies_checked_at": 1798678819.2484438
 }
