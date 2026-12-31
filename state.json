@@ -2545,6 +2545,61 @@
       "scored_at": 1798731946.7302382,
       "follows_est": 0.34,
       "score": 82.85
+    },
+    {
+      "date": "2026-12-31",
+      "slot": "2026-12-31#0",
+      "theme": "Phrasing for new controller owners: when to press play on the next track. Dance music changes every 32 beats (8 bars). Set a hot cue on the first kick of the new track (Pad 1), count 4 beats 8 times on the live track from the moment a new sound comes in, and press play when the count comes back to one so both tracks change together.",
+      "caption": "When to start the next track on a new DJ controller (DDJ-FLX4 or any beginner decks). This is phrasing, and it's the first thing to learn after you unbox.\n\n1. Dance music changes every 32 beats. That's 8 bars.\n2. Set a hot cue on the first kick of the new track. Pad 1.\n3. Count the live track: 4 beats, 8 times. Start counting when a new sound comes in or drops out.\n4. When the count comes back to one, press play.\n\nNow both tracks change at the same moment, and the mix sounds planned instead of random.\n\nRule: Pad 1. Count 32. Play on the one.\n\nGot decks this Christmas? Which track are you mixing first?\n\n#djtips #beginnerdj #ddjflx4 #learntodj #djphrasing",
+      "hypothesis": "Ride the moment: the hook names the new-controller moment ('New decks?') on an evergreen beginner skill, phrasing, which people who just unwrapped decks search for. Everything else is the proven build: one move per scene, named controls, exact counts, a three-beat rule card and a share line. The one change inside the method is that the hook command states the exact fix ('Count 32, then press play') where the last two new-controller hooks said 'Learn this...' and lost 55% at the hook. If the moment itself isn't the problem, skip rate should fall under 48% and saves should hold near the first-mix reel's rate (8 at 407 reach). If skip stays around 55%, the 'New decks?' opener is filtering out viewers no matter what follows it.",
+      "experiment": "timely",
+      "format": "reel",
+      "trial": false,
+      "concept": "Learn it in 20 seconds",
+      "series": null,
+      "follow_line": "Daily moves for new decks",
+      "share_line": "Send this to your friend with new decks",
+      "scenes": [
+        {
+          "text": "New decks? *Count 32*, then press play",
+          "voice": "Got new decks? Count thirty-two beats, then press play on the one. Here's how.",
+          "action": "play_cue",
+          "label": "PLAY"
+        },
+        {
+          "text": "Tracks change every *32 beats*",
+          "voice": "Dance music changes every thirty-two beats. That's eight bars. Start there and your mix sounds planned.",
+          "action": "phrase",
+          "label": "8 BARS"
+        },
+        {
+          "text": "Hot cue on the *first kick*: Pad 1",
+          "voice": "First, set a hot cue on the first kick of the new track. Pad one.",
+          "action": "hot_cue",
+          "label": "HOT CUE"
+        },
+        {
+          "text": "Count *4 beats, 8 times* on the live track",
+          "voice": "Then count the live track. Four beats, eight times, starting when a new sound comes in.",
+          "action": "phrase",
+          "label": "COUNT 32"
+        },
+        {
+          "text": "Back to one? *Press play*",
+          "voice": "When the count hits one again, press play. Both tracks now change together.",
+          "action": "play_cue",
+          "label": "PLAY"
+        },
+        {
+          "text": "Pad 1. Count 32. *Play on the one.*",
+          "voice": "Pad one. Count thirty-two. Play on the one. Follow for daily moves for new decks.",
+          "action": "overview",
+          "label": ""
+        }
+      ],
+      "video": "images/2026-12-31_44.mp4",
+      "media_id": "18123429161048771",
+      "posted_ts": 1798732217
     }
   ],
   "lessons": [
@@ -2582,59 +2637,7 @@
     "2026-12-30": 38,
     "2026-12-31": 40
   },
-  "pending": {
-    "date": "2026-12-31",
-    "slot": "2026-12-31#0",
-    "theme": "Phrasing for new controller owners: when to press play on the next track. Dance music changes every 32 beats (8 bars). Set a hot cue on the first kick of the new track (Pad 1), count 4 beats 8 times on the live track from the moment a new sound comes in, and press play when the count comes back to one so both tracks change together.",
-    "caption": "When to start the next track on a new DJ controller (DDJ-FLX4 or any beginner decks). This is phrasing, and it's the first thing to learn after you unbox.\n\n1. Dance music changes every 32 beats. That's 8 bars.\n2. Set a hot cue on the first kick of the new track. Pad 1.\n3. Count the live track: 4 beats, 8 times. Start counting when a new sound comes in or drops out.\n4. When the count comes back to one, press play.\n\nNow both tracks change at the same moment, and the mix sounds planned instead of random.\n\nRule: Pad 1. Count 32. Play on the one.\n\nGot decks this Christmas? Which track are you mixing first?\n\n#djtips #beginnerdj #ddjflx4 #learntodj #djphrasing",
-    "hypothesis": "Ride the moment: the hook names the new-controller moment ('New decks?') on an evergreen beginner skill, phrasing, which people who just unwrapped decks search for. Everything else is the proven build: one move per scene, named controls, exact counts, a three-beat rule card and a share line. The one change inside the method is that the hook command states the exact fix ('Count 32, then press play') where the last two new-controller hooks said 'Learn this...' and lost 55% at the hook. If the moment itself isn't the problem, skip rate should fall under 48% and saves should hold near the first-mix reel's rate (8 at 407 reach). If skip stays around 55%, the 'New decks?' opener is filtering out viewers no matter what follows it.",
-    "experiment": "timely",
-    "format": "reel",
-    "trial": false,
-    "concept": "Learn it in 20 seconds",
-    "series": null,
-    "follow_line": "Daily moves for new decks",
-    "share_line": "Send this to your friend with new decks",
-    "scenes": [
-      {
-        "text": "New decks? *Count 32*, then press play",
-        "voice": "Got new decks? Count thirty-two beats, then press play on the one. Here's how.",
-        "action": "play_cue",
-        "label": "PLAY"
-      },
-      {
-        "text": "Tracks change every *32 beats*",
-        "voice": "Dance music changes every thirty-two beats. That's eight bars. Start there and your mix sounds planned.",
-        "action": "phrase",
-        "label": "8 BARS"
-      },
-      {
-        "text": "Hot cue on the *first kick*: Pad 1",
-        "voice": "First, set a hot cue on the first kick of the new track. Pad one.",
-        "action": "hot_cue",
-        "label": "HOT CUE"
-      },
-      {
-        "text": "Count *4 beats, 8 times* on the live track",
-        "voice": "Then count the live track. Four beats, eight times, starting when a new sound comes in.",
-        "action": "phrase",
-        "label": "COUNT 32"
-      },
-      {
-        "text": "Back to one? *Press play*",
-        "voice": "When the count hits one again, press play. Both tracks now change together.",
-        "action": "play_cue",
-        "label": "PLAY"
-      },
-      {
-        "text": "Pad 1. Count 32. *Play on the one.*",
-        "voice": "Pad one. Count thirty-two. Play on the one. Follow for daily moves for new decks.",
-        "action": "overview",
-        "label": ""
-      }
-    ],
-    "video": "images/2026-12-31_44.mp4"
-  },
+  "pending": null,
   "failed_posts": [
     {
       "date": "2026-12-23",
