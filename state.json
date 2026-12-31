@@ -2407,6 +2407,61 @@
       "scored_at": 1798675353.1909113,
       "follows_est": 0.85,
       "score": 75.65
+    },
+    {
+      "date": "2026-12-31",
+      "slot": "2026-12-30#3",
+      "theme": "NYE rescue: the midnight countdown is off from your drop. Prep one hot cue on the first beat of the drop. Running late (the crowd hits zero while the build is still going): hit the drop pad on zero. Running early (the drop is coming before the crowd finishes counting): hold a 4-beat loop on the last bar of the build, then hit the drop pad on zero. If the clock and the crowd disagree, follow the crowd's count.",
+      "caption": "How to save a New Year's Eve countdown as a DJ when your midnight drop is off.\n\nPrep: put one hot cue on the first beat of the drop and remember which pad it is.\n\nRunning late (the crowd hits zero, your build is still going): hit the drop pad on zero. You skip the rest of the build and land the drop.\n\nRunning early (the drop is coming before the count ends): set a 4-beat loop on the last bar of the build, hold it while they count, then hit the drop pad on zero.\n\nClock and crowd don't match: follow the crowd. Their zero is midnight.\n\nLate: jump. Early: loop. Drop on zero.\n\nPlaying tonight? Which track is your midnight drop?\n\n#djtips #beginnerdj #nyedj #djtransitions #ddjflx4",
+      "hypothesis": "Ride the moment: the one change is that the hook names the moment ('NYE countdown off?') and the topic is a NYE-night emergency, posted on the day itself. Everything else is the proven rescue format: a problem question plus a short command hook, named controls with exact counts, one move per scene, and a rhythmic rule card. It also delivers yesterday's promise ('Tomorrow: save a countdown gone wrong'). Yesterday's NYE hook had a 42.7% skip rate but only 2 saves. This checks whether a same-day rescue with a command hook keeps skip under 45% and lifts saves and sends toward the rescue baseline (12-19 saves, about 1,000 reach, 3.3-3.8 follows per 1k).",
+      "experiment": "timely",
+      "format": "reel",
+      "trial": false,
+      "concept": "Rescue trick",
+      "series": "Three moves, part 7",
+      "follow_line": "Tomorrow: first mix on new decks",
+      "share_line": "Send this to the DJ playing tonight",
+      "scenes": [
+        {
+          "text": "NYE countdown off? *Hit the cue.*",
+          "voice": "Playing New Year's Eve and the countdown's off? Hit the drop cue.",
+          "action": "hot_cue",
+          "label": "DROP CUE"
+        },
+        {
+          "text": "Prep: *hot cue* on the drop's first beat",
+          "voice": "Prep: one hot cue on the first beat of the drop. Know the pad.",
+          "action": "hot_cue",
+          "label": "HOT CUE"
+        },
+        {
+          "text": "Running late? Hit the pad *on zero*",
+          "voice": "Running late? Crowd's at zero, your build's still going. Hit that pad on zero.",
+          "action": "hot_cue",
+          "label": "DROP PAD"
+        },
+        {
+          "text": "Running early? *4-beat loop* the last bar",
+          "voice": "Running early? Four-beat loop on the last bar of the build. Hold it, then hit the pad on zero.",
+          "action": "loop",
+          "label": "4-BEAT LOOP"
+        },
+        {
+          "text": "Clock vs crowd? *Follow the crowd*",
+          "voice": "Clock and crowd disagree? Follow the crowd. Their zero is midnight.",
+          "action": "overview",
+          "label": ""
+        },
+        {
+          "text": "Late: jump. Early: loop. *Drop on zero.*",
+          "voice": "Late, jump. Early, loop. Drop on zero. Tomorrow: your first mix on new decks.",
+          "action": "overview",
+          "label": ""
+        }
+      ],
+      "video": "images/2026-12-31_42.mp4",
+      "media_id": "17997420486072744",
+      "posted_ts": 1798675601
     }
   ],
   "lessons": [
@@ -2444,59 +2499,7 @@
     "2026-12-30": 38,
     "2026-12-31": 39
   },
-  "pending": {
-    "date": "2026-12-31",
-    "slot": "2026-12-30#3",
-    "theme": "NYE rescue: the midnight countdown is off from your drop. Prep one hot cue on the first beat of the drop. Running late (the crowd hits zero while the build is still going): hit the drop pad on zero. Running early (the drop is coming before the crowd finishes counting): hold a 4-beat loop on the last bar of the build, then hit the drop pad on zero. If the clock and the crowd disagree, follow the crowd's count.",
-    "caption": "How to save a New Year's Eve countdown as a DJ when your midnight drop is off.\n\nPrep: put one hot cue on the first beat of the drop and remember which pad it is.\n\nRunning late (the crowd hits zero, your build is still going): hit the drop pad on zero. You skip the rest of the build and land the drop.\n\nRunning early (the drop is coming before the count ends): set a 4-beat loop on the last bar of the build, hold it while they count, then hit the drop pad on zero.\n\nClock and crowd don't match: follow the crowd. Their zero is midnight.\n\nLate: jump. Early: loop. Drop on zero.\n\nPlaying tonight? Which track is your midnight drop?\n\n#djtips #beginnerdj #nyedj #djtransitions #ddjflx4",
-    "hypothesis": "Ride the moment: the one change is that the hook names the moment ('NYE countdown off?') and the topic is a NYE-night emergency, posted on the day itself. Everything else is the proven rescue format: a problem question plus a short command hook, named controls with exact counts, one move per scene, and a rhythmic rule card. It also delivers yesterday's promise ('Tomorrow: save a countdown gone wrong'). Yesterday's NYE hook had a 42.7% skip rate but only 2 saves. This checks whether a same-day rescue with a command hook keeps skip under 45% and lifts saves and sends toward the rescue baseline (12-19 saves, about 1,000 reach, 3.3-3.8 follows per 1k).",
-    "experiment": "timely",
-    "format": "reel",
-    "trial": false,
-    "concept": "Rescue trick",
-    "series": "Three moves, part 7",
-    "follow_line": "Tomorrow: first mix on new decks",
-    "share_line": "Send this to the DJ playing tonight",
-    "scenes": [
-      {
-        "text": "NYE countdown off? *Hit the cue.*",
-        "voice": "Playing New Year's Eve and the countdown's off? Hit the drop cue.",
-        "action": "hot_cue",
-        "label": "DROP CUE"
-      },
-      {
-        "text": "Prep: *hot cue* on the drop's first beat",
-        "voice": "Prep: one hot cue on the first beat of the drop. Know the pad.",
-        "action": "hot_cue",
-        "label": "HOT CUE"
-      },
-      {
-        "text": "Running late? Hit the pad *on zero*",
-        "voice": "Running late? Crowd's at zero, your build's still going. Hit that pad on zero.",
-        "action": "hot_cue",
-        "label": "DROP PAD"
-      },
-      {
-        "text": "Running early? *4-beat loop* the last bar",
-        "voice": "Running early? Four-beat loop on the last bar of the build. Hold it, then hit the pad on zero.",
-        "action": "loop",
-        "label": "4-BEAT LOOP"
-      },
-      {
-        "text": "Clock vs crowd? *Follow the crowd*",
-        "voice": "Clock and crowd disagree? Follow the crowd. Their zero is midnight.",
-        "action": "overview",
-        "label": ""
-      },
-      {
-        "text": "Late: jump. Early: loop. *Drop on zero.*",
-        "voice": "Late, jump. Early, loop. Drop on zero. Tomorrow: your first mix on new decks.",
-        "action": "overview",
-        "label": ""
-      }
-    ],
-    "video": "images/2026-12-31_42.mp4"
-  },
+  "pending": null,
   "failed_posts": [
     {
       "date": "2026-12-23",
