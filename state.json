@@ -2741,6 +2741,55 @@
       "scored_at": 1798835417.1279593,
       "follows_est": 4.15,
       "score": 332.05
+    },
+    {
+      "date": "2027-01-01",
+      "slot": "2027-01-01#1",
+      "theme": "New Year fix list: three beginner habits to drop in 2027, each with its fix and exact counts. Chasing the jog wheel all blend (if you nudge the same way twice, move the tempo slider a hair that way), echo on every mix (one effect per transition, on for the last bar, off on the one), and fading the old track too early (hold its fader at full until the bass swap, then bring it down over 4 bars).",
+      "caption": "3 beginner DJ habits to drop in 2027, and the fix for each. DJ tips for beginners on a DDJ-FLX4 or any controller.\n\n1. Chasing the jog wheel all blend. If you nudge the same way twice, the tempo is off. Move the tempo slider a hair that way, then hands off.\n2. Echo on every mix. Pick one effect per transition. On for the last bar, off on the one.\n3. Fading the old track too early. Hold its fader at full until the bass swap, then bring it down over 4 bars.\n\nThe rule: fix the tempo, one effect, fade late.\n\nSave this for your next practice session. Which habit are you dropping first?\n\n#djtips #beginnerdj #djmistakes #learntodj #ddjflx4",
+      "hypothesis": "Ride the moment: the hook names the New Year's resolution moment ('to drop in 2027') on the account's most reliable format, the three-item habit fix list (339, 267, 224), with three fresh habits, named controls, exact counts and a three-beat rule. The one variation inside the method is that the moment sits at the end of a payoff-first hook instead of opening as a question: 'New decks?' ran 48-53% skip and 'Learning to DJ in 2027?' ran 60.5%. Success looks like skip under 50% with saves at 20 or more and about 1,000 reach.",
+      "experiment": "timely",
+      "format": "reel",
+      "trial": false,
+      "concept": "Fix list, framed as New Year habits to drop",
+      "series": null,
+      "follow_line": "A new fix every day",
+      "share_line": "Send to the DJ who echoes everything",
+      "scenes": [
+        {
+          "text": "3 DJ habits to *drop* in *2027*",
+          "voice": "Three DJ habits to drop in 2027. Here's the fix for each.",
+          "action": "overview",
+          "label": ""
+        },
+        {
+          "text": "Chasing the *jog*? Fix the *tempo*",
+          "voice": "One: chasing the jog all blend. If you nudge the same way twice, move the tempo slider a hair that way.",
+          "action": "jog",
+          "label": "JOG WHEEL"
+        },
+        {
+          "text": "Echo on every mix? *One effect*, last bar",
+          "voice": "Two: echo on every mix. Pick one effect per transition. On for the last bar, off on the one.",
+          "action": "fx_echo",
+          "label": "ECHO FX"
+        },
+        {
+          "text": "Fading too early? Hold till the *bass swap*",
+          "voice": "Three: fading the old track too early. Hold its fader at full until the bass swap, then bring it down over four bars.",
+          "action": "channel_fader",
+          "label": "CHANNEL FADER"
+        },
+        {
+          "text": "Fix the *tempo*. One *effect*. Fade *late*.",
+          "voice": "Fix the tempo. One effect. Fade late. Follow for a new fix every day.",
+          "action": "overview",
+          "label": ""
+        }
+      ],
+      "video": "images/2027-01-01_47.mp4",
+      "media_id": "18142935124640890",
+      "posted_ts": 1798835703
     }
   ],
   "lessons": [
@@ -2779,53 +2828,7 @@
     "2026-12-31": 40,
     "2027-01-01": 49
   },
-  "pending": {
-    "date": "2027-01-01",
-    "slot": "2027-01-01#1",
-    "theme": "New Year fix list: three beginner habits to drop in 2027, each with its fix and exact counts. Chasing the jog wheel all blend (if you nudge the same way twice, move the tempo slider a hair that way), echo on every mix (one effect per transition, on for the last bar, off on the one), and fading the old track too early (hold its fader at full until the bass swap, then bring it down over 4 bars).",
-    "caption": "3 beginner DJ habits to drop in 2027, and the fix for each. DJ tips for beginners on a DDJ-FLX4 or any controller.\n\n1. Chasing the jog wheel all blend. If you nudge the same way twice, the tempo is off. Move the tempo slider a hair that way, then hands off.\n2. Echo on every mix. Pick one effect per transition. On for the last bar, off on the one.\n3. Fading the old track too early. Hold its fader at full until the bass swap, then bring it down over 4 bars.\n\nThe rule: fix the tempo, one effect, fade late.\n\nSave this for your next practice session. Which habit are you dropping first?\n\n#djtips #beginnerdj #djmistakes #learntodj #ddjflx4",
-    "hypothesis": "Ride the moment: the hook names the New Year's resolution moment ('to drop in 2027') on the account's most reliable format, the three-item habit fix list (339, 267, 224), with three fresh habits, named controls, exact counts and a three-beat rule. The one variation inside the method is that the moment sits at the end of a payoff-first hook instead of opening as a question: 'New decks?' ran 48-53% skip and 'Learning to DJ in 2027?' ran 60.5%. Success looks like skip under 50% with saves at 20 or more and about 1,000 reach.",
-    "experiment": "timely",
-    "format": "reel",
-    "trial": false,
-    "concept": "Fix list, framed as New Year habits to drop",
-    "series": null,
-    "follow_line": "A new fix every day",
-    "share_line": "Send to the DJ who echoes everything",
-    "scenes": [
-      {
-        "text": "3 DJ habits to *drop* in *2027*",
-        "voice": "Three DJ habits to drop in 2027. Here's the fix for each.",
-        "action": "overview",
-        "label": ""
-      },
-      {
-        "text": "Chasing the *jog*? Fix the *tempo*",
-        "voice": "One: chasing the jog all blend. If you nudge the same way twice, move the tempo slider a hair that way.",
-        "action": "jog",
-        "label": "JOG WHEEL"
-      },
-      {
-        "text": "Echo on every mix? *One effect*, last bar",
-        "voice": "Two: echo on every mix. Pick one effect per transition. On for the last bar, off on the one.",
-        "action": "fx_echo",
-        "label": "ECHO FX"
-      },
-      {
-        "text": "Fading too early? Hold till the *bass swap*",
-        "voice": "Three: fading the old track too early. Hold its fader at full until the bass swap, then bring it down over four bars.",
-        "action": "channel_fader",
-        "label": "CHANNEL FADER"
-      },
-      {
-        "text": "Fix the *tempo*. One *effect*. Fade *late*.",
-        "voice": "Fix the tempo. One effect. Fade late. Follow for a new fix every day.",
-        "action": "overview",
-        "label": ""
-      }
-    ],
-    "video": "images/2027-01-01_47.mp4"
-  },
+  "pending": null,
   "failed_posts": [
     {
       "date": "2026-12-23",
