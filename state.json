@@ -2678,6 +2678,55 @@
       "scored_at": 1798773306.5693853,
       "follows_est": 0.82,
       "score": 52.2
+    },
+    {
+      "date": "2027-01-01",
+      "slot": "2026-12-31#2",
+      "theme": "New Year practice routine: three daily drills, ten minutes in total, with exact controls and counts. Beatmatch by ear with sync off using the tempo slider (3 minutes), bass swap on the one with the new track's lows all the way left (3 minutes, five clean swaps), and starting the next track on the one after counting 8 bars (4 minutes, five clean starts).",
+      "caption": "DJ practice routine for beginners: 3 drills, 10 minutes a day. Works on a DDJ-FLX4 or any controller.\n\nDrill 1, beatmatch by ear (3 min): sync off, don't look at the BPM. Move the tempo slider until both kicks land as one.\nDrill 2, bass swap (3 min): new track's low EQ all the way left. Swap the lows on the one. Five clean swaps in a row.\nDrill 3, start on the one (4 min): count 8 bars (32 beats) on the live track and press play on the one. Five clean starts in a row.\n\nMatch it. Swap it. Start on the one.\n\nLearning to DJ in 2027? Save this and run it before every practice session. Which drill is hardest for you right now?\n\n#djtips #beginnerdj #djpractice #learntodj #ddjflx4",
+      "hypothesis": "Ride the moment: the hook names the New Year's resolution moment ('Learning to DJ in 2027?') with the payoff in the same line ('3 daily drills'). This replaces the 'New decks?' prefix, which ran 51-53% skip twice. The rest is the proven build: a three-item list, one drill per scene, named controls with exact counts, a rhythmic rule card and a share line for a specific friend. It tests whether a resolution-framed practice routine gets skip under 50% and saves near the 14 per 1k baseline, where the NYE and 'New decks?' reels earned 0-2 saves each.",
+      "experiment": "timely",
+      "format": "reel",
+      "trial": false,
+      "concept": "Fix list, as a three-drill practice routine",
+      "series": null,
+      "follow_line": "A new DJ move every day",
+      "share_line": "Send to your friend learning to DJ",
+      "scenes": [
+        {
+          "text": "Learning to DJ in 2027? *3 daily drills*",
+          "voice": "Learning to DJ this year? Three drills, ten minutes a day.",
+          "action": "overview",
+          "label": ""
+        },
+        {
+          "text": "Drill 1: *beatmatch by ear*. 3 minutes, sync off",
+          "voice": "Drill one, three minutes. Sync off, eyes off the BPM. Ride the tempo slider until both kicks hit as one.",
+          "action": "tempo",
+          "label": "TEMPO SLIDER"
+        },
+        {
+          "text": "Drill 2: *bass swap* on the one. 5 clean swaps",
+          "voice": "Drill two, three minutes. New track's lows all the way left, then swap on the one. Five clean swaps.",
+          "action": "eq_low",
+          "label": "LOW EQ"
+        },
+        {
+          "text": "Drill 3: count 8 bars, *play on the one*. 5 clean starts",
+          "voice": "Drill three, four minutes. Count eight bars, press play right on the one. Five clean starts.",
+          "action": "phrase",
+          "label": "8-BAR PHRASE"
+        },
+        {
+          "text": "Match it. Swap it. *Start on the one.*",
+          "voice": "Match it. Swap it. Start on the one. Follow for a new DJ move every day.",
+          "action": "overview",
+          "label": ""
+        }
+      ],
+      "video": "images/2027-01-01_46.mp4",
+      "media_id": "17880530610593910",
+      "posted_ts": 1798773495
     }
   ],
   "lessons": [
@@ -2716,53 +2765,7 @@
     "2026-12-31": 40,
     "2027-01-01": 41
   },
-  "pending": {
-    "date": "2027-01-01",
-    "slot": "2026-12-31#2",
-    "theme": "New Year practice routine: three daily drills, ten minutes in total, with exact controls and counts. Beatmatch by ear with sync off using the tempo slider (3 minutes), bass swap on the one with the new track's lows all the way left (3 minutes, five clean swaps), and starting the next track on the one after counting 8 bars (4 minutes, five clean starts).",
-    "caption": "DJ practice routine for beginners: 3 drills, 10 minutes a day. Works on a DDJ-FLX4 or any controller.\n\nDrill 1, beatmatch by ear (3 min): sync off, don't look at the BPM. Move the tempo slider until both kicks land as one.\nDrill 2, bass swap (3 min): new track's low EQ all the way left. Swap the lows on the one. Five clean swaps in a row.\nDrill 3, start on the one (4 min): count 8 bars (32 beats) on the live track and press play on the one. Five clean starts in a row.\n\nMatch it. Swap it. Start on the one.\n\nLearning to DJ in 2027? Save this and run it before every practice session. Which drill is hardest for you right now?\n\n#djtips #beginnerdj #djpractice #learntodj #ddjflx4",
-    "hypothesis": "Ride the moment: the hook names the New Year's resolution moment ('Learning to DJ in 2027?') with the payoff in the same line ('3 daily drills'). This replaces the 'New decks?' prefix, which ran 51-53% skip twice. The rest is the proven build: a three-item list, one drill per scene, named controls with exact counts, a rhythmic rule card and a share line for a specific friend. It tests whether a resolution-framed practice routine gets skip under 50% and saves near the 14 per 1k baseline, where the NYE and 'New decks?' reels earned 0-2 saves each.",
-    "experiment": "timely",
-    "format": "reel",
-    "trial": false,
-    "concept": "Fix list, as a three-drill practice routine",
-    "series": null,
-    "follow_line": "A new DJ move every day",
-    "share_line": "Send to your friend learning to DJ",
-    "scenes": [
-      {
-        "text": "Learning to DJ in 2027? *3 daily drills*",
-        "voice": "Learning to DJ this year? Three drills, ten minutes a day.",
-        "action": "overview",
-        "label": ""
-      },
-      {
-        "text": "Drill 1: *beatmatch by ear*. 3 minutes, sync off",
-        "voice": "Drill one, three minutes. Sync off, eyes off the BPM. Ride the tempo slider until both kicks hit as one.",
-        "action": "tempo",
-        "label": "TEMPO SLIDER"
-      },
-      {
-        "text": "Drill 2: *bass swap* on the one. 5 clean swaps",
-        "voice": "Drill two, three minutes. New track's lows all the way left, then swap on the one. Five clean swaps.",
-        "action": "eq_low",
-        "label": "LOW EQ"
-      },
-      {
-        "text": "Drill 3: count 8 bars, *play on the one*. 5 clean starts",
-        "voice": "Drill three, four minutes. Count eight bars, press play right on the one. Five clean starts.",
-        "action": "phrase",
-        "label": "8-BAR PHRASE"
-      },
-      {
-        "text": "Match it. Swap it. *Start on the one.*",
-        "voice": "Match it. Swap it. Start on the one. Follow for a new DJ move every day.",
-        "action": "overview",
-        "label": ""
-      }
-    ],
-    "video": "images/2027-01-01_46.mp4"
-  },
+  "pending": null,
   "failed_posts": [
     {
       "date": "2026-12-23",
