@@ -18,7 +18,8 @@
     "2026-12-28": 1.389432,
     "2026-12-29": 0.848456,
     "2026-12-30": 0.924992,
-    "2026-12-31": 1.483192
+    "2026-12-31": 1.483192,
+    "2027-01-01": 0.330504
   },
   "posts": [
     {
@@ -2144,7 +2145,7 @@
         "reels_skip_rate": 48
       },
       "permalink": "https://www.instagram.com/reel/DhilsL4p1ZG/",
-      "scored_at": 1798755243.072328,
+      "scored_at": 1798773306.5693853,
       "follows_est": 0.65,
       "score": 22.55
     },
@@ -2197,17 +2198,17 @@
       "metrics": {
         "likes": 23,
         "comments": 0,
-        "reach": 1044,
+        "reach": 1045,
         "saved": 24,
         "shares": 4,
-        "views": 1181,
-        "ig_reels_avg_watch_time": 9194,
+        "views": 1183,
+        "ig_reels_avg_watch_time": 9218,
         "reels_skip_rate": 48.3
       },
       "permalink": "https://www.instagram.com/reel/DhjDvBSg0xD/",
-      "scored_at": 1798755243.072328,
+      "scored_at": 1798773306.5693853,
       "follows_est": 3.26,
-      "score": 308.7
+      "score": 308.75
     },
     {
       "date": "2026-12-30",
@@ -2272,7 +2273,7 @@
         "reels_skip_rate": 48.3
       },
       "permalink": "https://www.instagram.com/reel/Dhjj6TBqiiU/",
-      "scored_at": 1798755243.072328,
+      "scored_at": 1798773306.5693853,
       "follows_est": 0.63,
       "score": 54.45
     },
@@ -2335,7 +2336,7 @@
         "reels_skip_rate": 56.8
       },
       "permalink": "https://www.instagram.com/reel/DhlQctCsvAp/",
-      "scored_at": 1798755243.072328,
+      "scored_at": 1798773306.5693853,
       "score": 27.1,
       "follows_est": 0.08
     },
@@ -2404,7 +2405,7 @@
         "reels_skip_rate": 44.7
       },
       "permalink": "https://www.instagram.com/reel/DhlaAErhmcP/",
-      "scored_at": 1798755243.072328,
+      "scored_at": 1798773306.5693853,
       "follows_est": 1.31,
       "score": 151.9
     },
@@ -2465,17 +2466,17 @@
       "metrics": {
         "likes": 0,
         "comments": 0,
-        "reach": 296,
+        "reach": 300,
         "saved": 0,
         "shares": 0,
-        "views": 323,
-        "ig_reels_avg_watch_time": 8767,
-        "reels_skip_rate": 40.4
+        "views": 324,
+        "ig_reels_avg_watch_time": 8739,
+        "reels_skip_rate": 40.6
       },
       "permalink": "https://www.instagram.com/reel/Dhl5j9QMbyO/",
-      "scored_at": 1798755243.072328,
-      "score": 19.05,
-      "follows_est": 0.17
+      "scored_at": 1798773306.5693853,
+      "score": 19.75,
+      "follows_est": 0.19
     },
     {
       "date": "2026-12-31",
@@ -2532,19 +2533,19 @@
       "media_id": "18106898252419456",
       "posted_ts": 1798678997,
       "metrics": {
-        "likes": 15,
+        "likes": 17,
         "comments": 0,
-        "reach": 467,
+        "reach": 497,
         "saved": 9,
         "shares": 0,
-        "views": 545,
-        "ig_reels_avg_watch_time": 8289,
-        "reels_skip_rate": 55.6
+        "views": 576,
+        "ig_reels_avg_watch_time": 8200,
+        "reels_skip_rate": 56
       },
       "permalink": "https://www.instagram.com/reel/DhmAEpKBvEf/",
-      "scored_at": 1798755243.072328,
-      "follows_est": 0.34,
-      "score": 91.85
+      "scored_at": 1798773306.5693853,
+      "follows_est": 0.47,
+      "score": 98.6
     },
     {
       "date": "2026-12-31",
@@ -2603,16 +2604,17 @@
       "metrics": {
         "likes": 5,
         "comments": 0,
-        "reach": 181,
-        "saved": 1,
+        "reach": 189,
+        "saved": 2,
         "shares": 0,
-        "views": 196,
-        "ig_reels_avg_watch_time": 7241,
-        "reels_skip_rate": 52.5
+        "views": 205,
+        "ig_reels_avg_watch_time": 7375,
+        "reels_skip_rate": 51.1
       },
       "permalink": "https://www.instagram.com/reel/Dhnlhd2soLB/",
-      "scored_at": 1798755243.072328,
-      "score": 19.05
+      "scored_at": 1798773306.5693853,
+      "score": 25.2,
+      "follows_est": 0.03
     },
     {
       "date": "2026-12-31",
@@ -2661,22 +2663,36 @@
       ],
       "video": "images/2026-12-31_45.mp4",
       "media_id": "18106567910438819",
-      "posted_ts": 1798755491
+      "posted_ts": 1798755491,
+      "metrics": {
+        "likes": 4,
+        "comments": 0,
+        "reach": 194,
+        "saved": 2,
+        "shares": 1,
+        "views": 229,
+        "ig_reels_avg_watch_time": 9627,
+        "reels_skip_rate": 52.8
+      },
+      "permalink": "https://www.instagram.com/reel/DhoR6PHNii_/",
+      "scored_at": 1798773306.5693853,
+      "follows_est": 0.82,
+      "score": 52.2
     }
   ],
   "lessons": [
     "Only 3D-animation reels get distribution (roughly 130-1,440 reach). Carousels and singles got 1 reach. Put everything into reels.",
-    "The three-item list with one line each is the default main reel. '3 filter moves that sound pro' is the top post at 447 (1,444 reach, 32 saves, 7 shares, 3.8 follows per 1k), '3 habits that make your mix sound amateur' scored 339 (1,442 reach, 24 saves, 15.8s watch) and '3 echo moves for cleaner mixes' scored 309.",
-    "Rotate hook wording and control. The 'amateur habits' wording slid across three parts (339, 267, 224, saves 24 to 9). Never run the same hook wording more than twice in a row, and change the control or topic each time.",
+    "The three-item list with one line each is the default main reel. '3 filter moves that sound pro' is the top post at 447 (1,444 reach, 32 saves, 7 shares, 3.8 follows per 1k), '3 habits that make your mix sound amateur' scored 339 (1,442 reach, 24 saves) and '3 echo moves for cleaner mixes' scored 309.",
+    "Rotate hook wording and control. The 'amateur habits' wording slid across three parts (339, 267, 224, saves 24 to 9). Never run the same hook wording more than twice in a row ('New decks?' has now run twice), and change the control or topic each time.",
     "The rescue trick is the second pillar: 'BPM gap too big? Echo out.' scored 288 (1,041 reach, 19 saves, 3.8 per 1k, 38.7% skip) and 'Track ending? Loop it.' scored 222 (1,079 reach, 12 saves, 44.2% skip). Alternate rescues with lists.",
     "Rescue hooks work as a problem question plus a short command that names the fix (39-44% skip). List hooks work payoff-first and under 8 words (47-50% skip). Curiosity, guess-first or 'learn this' hooks that hold the payoff back get 52-55% skip.",
     "Beginner vs pro is a solid third (1,065 reach, 8 saves, score 171), but its curiosity hook had a 54% skip rate and it converted at 2.1 per 1k. Repeat it only with a payoff-first hook.",
-    "Narrow single-problem or single-skill reels have a lower ceiling (beatmatch drift: 560 reach, 4 saves; 'Guess what's wrong': 530 reach, 1 save; 'Count 32, then press play': 181 reach and 1 save so far). Bundle narrow fixes into lists, and keep single-problem reels for universal panic moments with a command hook.",
+    "Narrow single-problem or single-skill reels have a lower ceiling (beatmatch drift: 560 reach, 4 saves; 'Guess what's wrong': 530 reach, 1 save; 'Count 32, then press play': 189 reach, 2 saves, 0 follows so far). Bundle narrow fixes into lists, and keep single-problem reels for universal panic moments with a command hook.",
     "The quiz is retired: it failed twice (74-79% skip, 110-161 reach, 0 comments). Emergency topics go in the normal rescue format. The Amateur habits, 3-Second Save and Three moves series are closed. Don't open a new series until the Numbered series block.",
     "Saves track score: 32, 24, 24, 24 and 19 on the top posts against 0-8 on the weak ones. Every save-earning post used named controls with exact knob positions or bar counts and ended on a compact rhythmic rule.",
     "Shares come from lists people want to try: filter moves got 7, echo moves 4, habit lists 1-3, rescues 1-2. There are still zero comments on any post, so don't design around comments.",
     "Pacing: one move per scene, 5-6 scenes, the first move right after the hook, voiceover around 80 words. Average watch is 9-16s on the winners. Conversion sits at about 3.1-3.8 follows per 1k reach on the best reels whatever the follow line says, so reach is the follower lever. Deliver every specific promise.",
-    "'Ride the moment' is far behind baseline so far (0.95 follows a day against 6.27, saves 8.4 per 1k against 14.3, 0.9 follows per 1k against 2.9), though the reels are young. NYE hooks that name the fix hold attention (41-43% skip) but earn 0-2 saves, because few viewers have a gig tonight. 'New decks?' plus a single skill stays small (phrasing: 52.5% skip, 181 reach so far). When naming the moment, attach it to the broad three-item list with evergreen fixes, not to one narrow skill."
+    "'Ride the moment' is far behind baseline (6 reels: 1.45 follows a day against 6.27, saves 8.8 per 1k against 14.3, 1.2 follows per 1k against 2.9, score 62.5 a post against 176.3), though the reels are young. NYE hooks that name the fix hold attention (41-43% skip) but earn 0-2 saves. The 'New decks?' prefix runs 51-53% skip with under 200 reach so far, on both a narrow skill and a fix list. If a moment is named, keep the payoff in the same short line and attach it to an evergreen three-item list."
   ],
   "followers": {
     "2026-12-11": 0,
@@ -2697,9 +2713,56 @@
     "2026-12-28": 23,
     "2026-12-29": 34,
     "2026-12-30": 38,
-    "2026-12-31": 40
+    "2026-12-31": 40,
+    "2027-01-01": 41
   },
-  "pending": null,
+  "pending": {
+    "date": "2027-01-01",
+    "slot": "2026-12-31#2",
+    "theme": "New Year practice routine: three daily drills, ten minutes in total, with exact controls and counts. Beatmatch by ear with sync off using the tempo slider (3 minutes), bass swap on the one with the new track's lows all the way left (3 minutes, five clean swaps), and starting the next track on the one after counting 8 bars (4 minutes, five clean starts).",
+    "caption": "DJ practice routine for beginners: 3 drills, 10 minutes a day. Works on a DDJ-FLX4 or any controller.\n\nDrill 1, beatmatch by ear (3 min): sync off, don't look at the BPM. Move the tempo slider until both kicks land as one.\nDrill 2, bass swap (3 min): new track's low EQ all the way left. Swap the lows on the one. Five clean swaps in a row.\nDrill 3, start on the one (4 min): count 8 bars (32 beats) on the live track and press play on the one. Five clean starts in a row.\n\nMatch it. Swap it. Start on the one.\n\nLearning to DJ in 2027? Save this and run it before every practice session. Which drill is hardest for you right now?\n\n#djtips #beginnerdj #djpractice #learntodj #ddjflx4",
+    "hypothesis": "Ride the moment: the hook names the New Year's resolution moment ('Learning to DJ in 2027?') with the payoff in the same line ('3 daily drills'). This replaces the 'New decks?' prefix, which ran 51-53% skip twice. The rest is the proven build: a three-item list, one drill per scene, named controls with exact counts, a rhythmic rule card and a share line for a specific friend. It tests whether a resolution-framed practice routine gets skip under 50% and saves near the 14 per 1k baseline, where the NYE and 'New decks?' reels earned 0-2 saves each.",
+    "experiment": "timely",
+    "format": "reel",
+    "trial": false,
+    "concept": "Fix list, as a three-drill practice routine",
+    "series": null,
+    "follow_line": "A new DJ move every day",
+    "share_line": "Send to your friend learning to DJ",
+    "scenes": [
+      {
+        "text": "Learning to DJ in 2027? *3 daily drills*",
+        "voice": "Learning to DJ this year? Three drills, ten minutes a day.",
+        "action": "overview",
+        "label": ""
+      },
+      {
+        "text": "Drill 1: *beatmatch by ear*. 3 minutes, sync off",
+        "voice": "Drill one, three minutes. Sync off, eyes off the BPM. Ride the tempo slider until both kicks hit as one.",
+        "action": "tempo",
+        "label": "TEMPO SLIDER"
+      },
+      {
+        "text": "Drill 2: *bass swap* on the one. 5 clean swaps",
+        "voice": "Drill two, three minutes. New track's lows all the way left, then swap on the one. Five clean swaps.",
+        "action": "eq_low",
+        "label": "LOW EQ"
+      },
+      {
+        "text": "Drill 3: count 8 bars, *play on the one*. 5 clean starts",
+        "voice": "Drill three, four minutes. Count eight bars, press play right on the one. Five clean starts.",
+        "action": "phrase",
+        "label": "8-BAR PHRASE"
+      },
+      {
+        "text": "Match it. Swap it. *Start on the one.*",
+        "voice": "Match it. Swap it. Start on the one. Follow for a new DJ move every day.",
+        "action": "overview",
+        "label": ""
+      }
+    ],
+    "video": "images/2027-01-01_46.mp4"
+  },
   "failed_posts": [
     {
       "date": "2026-12-23",
@@ -2899,9 +2962,13 @@
     [
       1798755243,
       40
+    ],
+    [
+      1798773307,
+      41
     ]
   ],
   "trials_paused_until": 1798658119.1174402,
   "trials_error": "Application does not have permission for this action",
-  "replies_checked_at": 1798755253.3539221
+  "replies_checked_at": 1798773312.9031677
 }
