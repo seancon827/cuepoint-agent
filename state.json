@@ -2868,6 +2868,65 @@
       "scored_at": 1798905083.150933,
       "follows_est": 2.92,
       "score": 379.35
+    },
+    {
+      "date": "2027-01-02",
+      "slot": "2027-01-02#0",
+      "theme": "Hear the difference: the two reasons a mix sounds off, and how to tell them apart by ear. Timing: Deck B is a hair fast and the kicks gallop (nudge the jog back, slow the tempo slider a hair). Key: the chords clash (stay on the same Camelot number or move one step up or down). Check both in headphones for 8 bars before the fader moves.",
+      "caption": "Why your DJ mix sounds off: beatmatching drift and key clashes, with sound on so you can hear both.\n\n1. Galloping kicks = timing. One deck is a hair fast. Nudge the jog back to line the kicks up, then slow the tempo slider a hair so they stay locked.\n2. Sour chords = key. Pick a next track on the same Camelot number, or one step up or down. Your software shows the key next to the BPM.\n3. Check both in headphones: press cue on the next deck and listen for 8 bars before the fader moves.\n\nGallop means tempo. Sour means key.\n\nWhich one catches you more often, the gallop or the sour chords?\n\n#djtips #beginnerdj #beatmatching #harmonicmixing #ddjflx4",
+      "hypothesis": "Method under test: Hear the difference. Two wrong-then-right ear demo pairs (drift then locked, key clash then key match), with the galloping kicks in the first 3 seconds. Everything else stays on what's proven: a payoff-first list hook under 8 words, one fix per scene with named controls and exact steps, a compact rhythmic rule card and a specific share line. I'm checking whether hearing the mistake lowers skip rate (baseline 47-50% for list hooks) and raises avg watch, saves and sends per 1k reach against the silent three-item list. I chose demos that stay audible on a phone speaker, and two fully heard fixes over three, to fit the 4-demo limit.",
+      "experiment": "hear",
+      "format": "reel",
+      "trial": false,
+      "concept": "Hear the difference: a two-item fix list where each mistake plays wrong, then right",
+      "series": null,
+      "follow_line": "A new fix every day",
+      "share_line": "Send to the friend learning to beatmatch",
+      "scenes": [
+        {
+          "text": "2 reasons your mix sounds *off*. One: *galloping* kicks",
+          "voice": "Two reasons your mix sounds off. One: Deck B is a hair fast.",
+          "action": "beatgrid",
+          "label": "KICKS DRIFTING",
+          "demo": "drift"
+        },
+        {
+          "text": "Nudge the *jog* back, tempo down a hair: *locked*",
+          "voice": "Nudge the jog back, then slow the tempo slider a hair. Now they're locked.",
+          "action": "jog",
+          "label": "JOG WHEEL",
+          "demo": "locked"
+        },
+        {
+          "text": "Two: *clashing* keys. Hear the *sour* chords",
+          "voice": "Two: the keys clash. Listen to the chords.",
+          "action": "camelot",
+          "label": "CAMELOT WHEEL",
+          "demo": "key_clash"
+        },
+        {
+          "text": "Same number or *one step* away: the chords *fit*",
+          "voice": "Stay on the same Camelot number, or move one step up or down.",
+          "action": "camelot",
+          "label": "CAMELOT WHEEL",
+          "demo": "key_match"
+        },
+        {
+          "text": "Check both in *headphones* for 8 bars first",
+          "voice": "Press cue on the next deck and listen for 8 bars before the fader moves.",
+          "action": "headphone_cue",
+          "label": "HEADPHONE CUE"
+        },
+        {
+          "text": "Kicks *locked*. Keys *matched*.",
+          "voice": "Gallop means tempo. Sour means key. Kicks locked, keys matched. Follow for a new fix every day.",
+          "action": "overview",
+          "label": ""
+        }
+      ],
+      "video": "images/2027-01-02_49.mp4",
+      "media_id": "17928591936525073",
+      "posted_ts": 1798905364
     }
   ],
   "lessons": [
@@ -2907,63 +2966,7 @@
     "2027-01-01": 49,
     "2027-01-02": 52
   },
-  "pending": {
-    "date": "2027-01-02",
-    "slot": "2027-01-02#0",
-    "theme": "Hear the difference: the two reasons a mix sounds off, and how to tell them apart by ear. Timing: Deck B is a hair fast and the kicks gallop (nudge the jog back, slow the tempo slider a hair). Key: the chords clash (stay on the same Camelot number or move one step up or down). Check both in headphones for 8 bars before the fader moves.",
-    "caption": "Why your DJ mix sounds off: beatmatching drift and key clashes, with sound on so you can hear both.\n\n1. Galloping kicks = timing. One deck is a hair fast. Nudge the jog back to line the kicks up, then slow the tempo slider a hair so they stay locked.\n2. Sour chords = key. Pick a next track on the same Camelot number, or one step up or down. Your software shows the key next to the BPM.\n3. Check both in headphones: press cue on the next deck and listen for 8 bars before the fader moves.\n\nGallop means tempo. Sour means key.\n\nWhich one catches you more often, the gallop or the sour chords?\n\n#djtips #beginnerdj #beatmatching #harmonicmixing #ddjflx4",
-    "hypothesis": "Method under test: Hear the difference. Two wrong-then-right ear demo pairs (drift then locked, key clash then key match), with the galloping kicks in the first 3 seconds. Everything else stays on what's proven: a payoff-first list hook under 8 words, one fix per scene with named controls and exact steps, a compact rhythmic rule card and a specific share line. I'm checking whether hearing the mistake lowers skip rate (baseline 47-50% for list hooks) and raises avg watch, saves and sends per 1k reach against the silent three-item list. I chose demos that stay audible on a phone speaker, and two fully heard fixes over three, to fit the 4-demo limit.",
-    "experiment": "hear",
-    "format": "reel",
-    "trial": false,
-    "concept": "Hear the difference: a two-item fix list where each mistake plays wrong, then right",
-    "series": null,
-    "follow_line": "A new fix every day",
-    "share_line": "Send to the friend learning to beatmatch",
-    "scenes": [
-      {
-        "text": "2 reasons your mix sounds *off*. One: *galloping* kicks",
-        "voice": "Two reasons your mix sounds off. One: Deck B is a hair fast.",
-        "action": "beatgrid",
-        "label": "KICKS DRIFTING",
-        "demo": "drift"
-      },
-      {
-        "text": "Nudge the *jog* back, tempo down a hair: *locked*",
-        "voice": "Nudge the jog back, then slow the tempo slider a hair. Now they're locked.",
-        "action": "jog",
-        "label": "JOG WHEEL",
-        "demo": "locked"
-      },
-      {
-        "text": "Two: *clashing* keys. Hear the *sour* chords",
-        "voice": "Two: the keys clash. Listen to the chords.",
-        "action": "camelot",
-        "label": "CAMELOT WHEEL",
-        "demo": "key_clash"
-      },
-      {
-        "text": "Same number or *one step* away: the chords *fit*",
-        "voice": "Stay on the same Camelot number, or move one step up or down.",
-        "action": "camelot",
-        "label": "CAMELOT WHEEL",
-        "demo": "key_match"
-      },
-      {
-        "text": "Check both in *headphones* for 8 bars first",
-        "voice": "Press cue on the next deck and listen for 8 bars before the fader moves.",
-        "action": "headphone_cue",
-        "label": "HEADPHONE CUE"
-      },
-      {
-        "text": "Kicks *locked*. Keys *matched*.",
-        "voice": "Gallop means tempo. Sour means key. Kicks locked, keys matched. Follow for a new fix every day.",
-        "action": "overview",
-        "label": ""
-      }
-    ],
-    "video": "images/2027-01-02_49.mp4"
-  },
+  "pending": null,
   "failed_posts": [
     {
       "date": "2026-12-23",
