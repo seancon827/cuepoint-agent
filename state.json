@@ -20,7 +20,7 @@
     "2026-12-30": 0.924992,
     "2026-12-31": 1.483192,
     "2027-01-01": 0.809488,
-    "2027-01-02": 0.788368
+    "2027-01-02": 1.130688
   },
   "posts": [
     {
@@ -1080,16 +1080,16 @@
       "metrics": {
         "likes": 3,
         "comments": 0,
-        "reach": 174,
+        "reach": 175,
         "saved": 3,
         "shares": 0,
-        "views": 211,
-        "ig_reels_avg_watch_time": 8726,
-        "reels_skip_rate": 55.4
+        "views": 212,
+        "ig_reels_avg_watch_time": 8790,
+        "reels_skip_rate": 55.1
       },
       "permalink": "https://www.instagram.com/reel/DhVuEYpqpRZ/",
-      "score": 101.7,
-      "scored_at": 1798835417.1279593,
+      "score": 101.75,
+      "scored_at": 1798922704.4899116,
       "follows_est": 3.0
     },
     {
@@ -1139,7 +1139,7 @@
       },
       "permalink": "https://www.instagram.com/reel/DhYV0RhpX71/",
       "score": 8.8,
-      "scored_at": 1798835417.1279593,
+      "scored_at": 1798922704.4899116,
       "follows_est": 0.15
     },
     {
@@ -1195,13 +1195,13 @@
         "reach": 1442,
         "saved": 24,
         "shares": 1,
-        "views": 1762,
-        "ig_reels_avg_watch_time": 15832,
-        "reels_skip_rate": 48.3
+        "views": 1764,
+        "ig_reels_avg_watch_time": 15812,
+        "reels_skip_rate": 48.4
       },
       "permalink": "https://www.instagram.com/reel/DhZZxZrhW8H/",
       "score": 339.1,
-      "scored_at": 1798835417.1279593,
+      "scored_at": 1798922704.4899116,
       "follows_est": 4.8
     },
     {
@@ -1263,7 +1263,7 @@
       },
       "permalink": "https://www.instagram.com/reel/DhaxHoCBCgf/",
       "score": 69.3,
-      "scored_at": 1798835417.1279593,
+      "scored_at": 1798922704.4899116,
       "follows_est": 0.57
     },
     {
@@ -1331,7 +1331,7 @@
       },
       "permalink": "https://www.instagram.com/reel/DhbQOZUuFhb/",
       "score": 221.7,
-      "scored_at": 1798835417.1279593,
+      "scored_at": 1798922704.4899116,
       "follows_est": 3.51
     },
     {
@@ -1438,7 +1438,7 @@
         "profile_visits": 0
       },
       "permalink": "https://www.instagram.com/p/DhdJTHvDkkb/",
-      "scored_at": 1798835417.1279593,
+      "scored_at": 1798922704.4899116,
       "score": 0.3,
       "follows_est": 0.0
     },
@@ -1499,7 +1499,7 @@
         "reels_skip_rate": 49.6
       },
       "permalink": "https://www.instagram.com/reel/DhdpoGDCwU3/",
-      "scored_at": 1798835417.1279593,
+      "scored_at": 1798922704.4899116,
       "score": 267.25,
       "follows_est": 1.7
     },
@@ -1567,7 +1567,7 @@
         "reels_skip_rate": 48.9
       },
       "permalink": "https://www.instagram.com/reel/Dhdp9u4zvVt/",
-      "scored_at": 1798835417.1279593,
+      "scored_at": 1798922704.4899116,
       "follows_est": 1.27,
       "score": 69.25
     },
@@ -1652,7 +1652,7 @@
         "reels_skip_rate": 79.9
       },
       "permalink": "https://www.instagram.com/reel/DheBBb0vDo0/",
-      "scored_at": 1798835417.1279593,
+      "scored_at": 1798922704.4899116,
       "score": 14.5,
       "follows_est": 0.17
     },
@@ -1719,7 +1719,7 @@
         "reels_skip_rate": 54.4
       },
       "permalink": "https://www.instagram.com/reel/DheCG-yPFTU/",
-      "scored_at": 1798835417.1279593,
+      "scored_at": 1798922704.4899116,
       "follows_est": 2.23,
       "score": 171.05
     },
@@ -1780,7 +1780,7 @@
         "reels_skip_rate": 46.8
       },
       "permalink": "https://www.instagram.com/reel/Dhehr3sMhms/",
-      "scored_at": 1798835417.1279593,
+      "scored_at": 1798922704.4899116,
       "follows_est": 3.61,
       "score": 224.1
     },
@@ -1857,16 +1857,16 @@
       "metrics": {
         "likes": 1,
         "comments": 0,
-        "reach": 128,
+        "reach": 130,
         "saved": 0,
         "shares": 1,
-        "views": 144,
-        "ig_reels_avg_watch_time": 4778,
-        "reels_skip_rate": 72.7
+        "views": 147,
+        "ig_reels_avg_watch_time": 4924,
+        "reels_skip_rate": 72.3
       },
       "permalink": "https://www.instagram.com/reel/Dhf77Jnh3xY/",
-      "scored_at": 1798835417.1279593,
-      "score": 17.15,
+      "scored_at": 1798922704.4899116,
+      "score": 17.25,
       "follows_est": 0.07
     },
     {
@@ -1921,12 +1921,12 @@
         "reach": 1041,
         "saved": 19,
         "shares": 2,
-        "views": 1212,
-        "ig_reels_avg_watch_time": 10077,
-        "reels_skip_rate": 38.8
+        "views": 1213,
+        "ig_reels_avg_watch_time": 10068,
+        "reels_skip_rate": 38.9
       },
       "permalink": "https://www.instagram.com/reel/DhgoxbBv6bl/",
-      "scored_at": 1798835417.1279593,
+      "scored_at": 1798922704.4899116,
       "score": 287.8,
       "follows_est": 3.91
     },
@@ -2024,7 +2024,7 @@
         "profile_visits": 0
       },
       "permalink": "https://www.instagram.com/p/DhgpK4ND1k-/",
-      "scored_at": 1798835417.1279593,
+      "scored_at": 1798922704.4899116,
       "score": 1.2,
       "follows_est": 0.03
     },
@@ -2080,12 +2080,12 @@
         "reach": 1446,
         "saved": 32,
         "shares": 7,
-        "views": 1646,
-        "ig_reels_avg_watch_time": 9829,
+        "views": 1648,
+        "ig_reels_avg_watch_time": 9825,
         "reels_skip_rate": 47.5
       },
       "permalink": "https://www.instagram.com/reel/Dhg27zHhXoI/",
-      "scored_at": 1798835417.1279593,
+      "scored_at": 1798922704.4899116,
       "follows_est": 5.48,
       "score": 447.3
     },
@@ -2199,17 +2199,17 @@
       "metrics": {
         "likes": 23,
         "comments": 0,
-        "reach": 1046,
+        "reach": 1047,
         "saved": 24,
         "shares": 4,
-        "views": 1184,
-        "ig_reels_avg_watch_time": 9232,
+        "views": 1185,
+        "ig_reels_avg_watch_time": 9229,
         "reels_skip_rate": 48.2
       },
       "permalink": "https://www.instagram.com/reel/DhjDvBSg0xD/",
-      "scored_at": 1798835417.1279593,
+      "scored_at": 1798922704.4899116,
       "follows_est": 3.26,
-      "score": 308.8
+      "score": 308.85
     },
     {
       "date": "2026-12-30",
@@ -2475,7 +2475,7 @@
         "reels_skip_rate": 40.7
       },
       "permalink": "https://www.instagram.com/reel/Dhl5j9QMbyO/",
-      "scored_at": 1798905083.150933,
+      "scored_at": 1798922704.4899116,
       "score": 19.8,
       "follows_est": 0.19
     },
@@ -2544,7 +2544,7 @@
         "reels_skip_rate": 56.2
       },
       "permalink": "https://www.instagram.com/reel/DhmAEpKBvEf/",
-      "scored_at": 1798905083.150933,
+      "scored_at": 1798922704.4899116,
       "follows_est": 0.48,
       "score": 99.0
     },
@@ -2613,7 +2613,7 @@
         "reels_skip_rate": 55.2
       },
       "permalink": "https://www.instagram.com/reel/Dhnlhd2soLB/",
-      "scored_at": 1798905083.150933,
+      "scored_at": 1798922704.4899116,
       "score": 54.75,
       "follows_est": 0.36
     },
@@ -2668,17 +2668,17 @@
       "metrics": {
         "likes": 15,
         "comments": 0,
-        "reach": 1076,
+        "reach": 1078,
         "saved": 7,
         "shares": 1,
-        "views": 1229,
-        "ig_reels_avg_watch_time": 11044,
-        "reels_skip_rate": 48.2
+        "views": 1231,
+        "ig_reels_avg_watch_time": 11033,
+        "reels_skip_rate": 48.1
       },
       "permalink": "https://www.instagram.com/reel/DhoR6PHNii_/",
-      "scored_at": 1798905083.150933,
+      "scored_at": 1798922704.4899116,
       "follows_est": 4.28,
-      "score": 218.8
+      "score": 218.9
     },
     {
       "date": "2027-01-01",
@@ -2739,7 +2739,7 @@
         "reels_skip_rate": 60.4
       },
       "permalink": "https://www.instagram.com/reel/Dho0UMeJ7tw/",
-      "scored_at": 1798905083.150933,
+      "scored_at": 1798922704.4899116,
       "follows_est": 4.15,
       "score": 337.3
     },
@@ -2794,16 +2794,16 @@
       "metrics": {
         "likes": 14,
         "comments": 0,
-        "reach": 1118,
+        "reach": 1120,
         "saved": 8,
         "shares": 0,
-        "views": 1247,
-        "ig_reels_avg_watch_time": 11469,
+        "views": 1250,
+        "ig_reels_avg_watch_time": 11476,
         "reels_skip_rate": 49.2
       },
       "permalink": "https://www.instagram.com/reel/Dhqq5_Fl2eZ/",
-      "scored_at": 1798905083.150933,
-      "score": 111.15,
+      "scored_at": 1798922704.4899116,
+      "score": 111.25,
       "follows_est": 0.05
     },
     {
@@ -2857,17 +2857,17 @@
       "metrics": {
         "likes": 29,
         "comments": 0,
-        "reach": 1207,
-        "saved": 37,
+        "reach": 1251,
+        "saved": 39,
         "shares": 4,
-        "views": 1390,
-        "ig_reels_avg_watch_time": 10123,
-        "reels_skip_rate": 48.3
+        "views": 1437,
+        "ig_reels_avg_watch_time": 10212,
+        "reels_skip_rate": 48.1
       },
       "permalink": "https://www.instagram.com/reel/DhrOaUZnYiK/",
-      "scored_at": 1798905083.150933,
-      "follows_est": 2.92,
-      "score": 379.35
+      "scored_at": 1798922704.4899116,
+      "follows_est": 3.02,
+      "score": 394.05
     },
     {
       "date": "2027-01-02",
@@ -2926,22 +2926,36 @@
       ],
       "video": "images/2027-01-02_49.mp4",
       "media_id": "17928591936525073",
-      "posted_ts": 1798905364
+      "posted_ts": 1798905364,
+      "metrics": {
+        "likes": 3,
+        "comments": 0,
+        "reach": 371,
+        "saved": 5,
+        "shares": 1,
+        "views": 417,
+        "ig_reels_avg_watch_time": 12675,
+        "reels_skip_rate": 49.2
+      },
+      "permalink": "https://www.instagram.com/reel/Dhsvxs7z71Z/",
+      "scored_at": 1798922704.4899116,
+      "follows_est": 0.88,
+      "score": 76.55
     }
   ],
   "lessons": [
-    "Only 3D-animation reels get distribution (roughly 130-1,450 reach). Carousels and singles got 1 reach. Put everything into reels.",
-    "The three-item, do-this list with one line each is the default main reel. '3 filter moves that sound pro' scored 447 (1,446 reach, 32 saves, 7 shares). '3 settings to change on new decks' is at 379 with 37 saves, the most saves so far, and still growing. '3 habits that make your mix sound amateur' scored 339, '3 daily drills' 337 and '3 echo moves' 309.",
-    "Rotate hook wording, angle and control. The 'habits' framing is worn out: it slid 339, 267, 224, and '3 DJ habits to drop in 2027' sits at 111 with 8 saves and 0 shares on 1,118 reach. Fresh angles jumped back up (filter moves 447, settings 379, drills 337). Lead with moves, drills, setups or settings.",
-    "The rescue trick is the second pillar: 'BPM gap too big? Echo out.' scored 288 (1,041 reach, 19 saves, 38.8% skip) and 'Track ending? Loop it.' scored 222 (12 saves, 44.1% skip). Alternate rescues with lists.",
+    "Every post is a 3D-animation Reel; the old carousels and singles got 1 reach. Reels range from about 130 to 1,450 reach, and conversion sits at 2.4-4.0 follows per 1k reach whatever the follow line says, so reach is the follower lever.",
+    "The three-item do-this list with one line each is the default main Reel: '3 filter moves that sound pro' 447 (1,446 reach, 32 saves, 7 shares), '3 settings to change on new decks' 394 and still growing (39 saves, the most so far), '3 amateur habits' 339, '3 daily drills' 337, '3 echo moves' 309.",
+    "Rotate hook wording, angle and control. The 'habits' framing is worn out (339, 267, 224, then 111 for '3 DJ habits to drop in 2027'). Fresh positive angles jumped back up (filter moves 447, settings 394, drills 337). Lead with moves, drills, setups or settings.",
+    "The rescue trick is the second pillar: 'BPM gap too big? Echo out.' scored 288 (19 saves, 38.9% skip) and 'Track ending? Loop it.' scored 222 (12 saves, 44.1% skip). Alternate rescues with lists.",
     "Rescue hooks work as a problem question plus a short command that names the fix (39-44% skip). List hooks work payoff-first and under 8 words (47-50% skip). Curiosity, guess-first or 'learn this' hooks that hold the payoff back get 52-55% skip.",
-    "A moment only helps when it sits at the end of a short payoff-first line on an evergreen beginner list: '3 settings to change on new decks' ran 48.3% skip and scored 379. As a question prefix it costs skip ('New decks?' 48-53%, 'Learning to DJ in 2027?' 60.4%). Event-specific reels (NYE gigs) stayed under 200 reach with 0-2 saves. The Ride the moment block finished below baseline (4.61 follows a day against 6.28, score 155.5 a post against 176.3).",
-    "Narrow single-problem or single-skill reels have a lower ceiling (beatmatch drift: 560 reach, 4 saves; 'Guess what's wrong': 530 reach, 1 save; 'Count 32, then press play': 189 reach, 2 saves). Bundle narrow fixes into lists, and keep single-problem reels for universal panic moments with a command hook.",
-    "The quiz is retired: it failed twice (74-79% skip, 110-161 reach, 0 comments). The Amateur habits, 3-Second Save and Three moves series are closed; the daily main Reel already covers the 'new DJ move every day' promise. Don't open a new series until the Numbered series block.",
-    "Saves track score: 37, 32, 28, 24, 24 and 19 on the top posts against 0-9 on the weak ones. Every save-earning post used named controls with exact settings, knob positions, bar counts or minutes, and ended on a compact rhythmic rule. Things to do or set up once out-save things to stop doing.",
-    "Shares come from lists people want to try: filter moves got 7, echo moves and settings 4 each, habit and drill lists 0-3, rescues 1-2. There are still zero comments on any post, so don't design around comments.",
-    "Pacing: one move per scene, 5-6 scenes, the first move right after the hook, voiceover around 80 words. Conversion runs about 2.4-4.0 follows per 1k reach on the best reels whatever the follow line says, so reach is the follower lever. Deliver every specific promise.",
-    "Open test, no data yet (Hear the difference, Jan 02-04): ear demos in wrong-then-right pairs. Starting assumptions to check: sounds that carry on a phone speaker (galloping kicks, sour chords, clipping, harsh hats) should work better than bass mud, and two fully heard fixes fit the 4-demo limit better than three rushed ones. Compare skip rate, avg watch, saves and sends with the list baseline."
+    "Ride the moment finished below baseline (4.64 follows a day against 6.28, score 157 a post against 176). A moment only helps at the end of a short payoff-first evergreen line ('3 settings to change on new decks', 48.1% skip, 394). Question prefixes cost skip ('Learning to DJ in 2027?' 60.4%), and event-specific NYE reels stayed under 200 reach.",
+    "Narrow single-problem or single-skill reels have a lower ceiling (beatmatch drift 560 reach and 4 saves, 'Guess what's wrong' 530 reach and 1 save, 'Count 32' 189 reach). Bundle narrow fixes into lists, and keep single-problem reels for universal panic moments with a command hook.",
+    "The quiz is retired (74-79% skip, 110-161 reach, 0 comments, twice). The Amateur habits, 3-Second Save and Three moves series are closed; the daily main Reel covers the 'new DJ move every day' promise. No new series until the Numbered series block.",
+    "Saves track score: 39, 32, 28, 24, 24 and 19 on the top posts against 0-9 on the weak ones. Every save-earning post used named controls with exact settings, knob positions, bar counts or minutes, and ended on a compact rhythmic rule. Things to do or set up once out-save things to stop doing.",
+    "Shares come from lists people want to try: filter moves 7, echo moves and settings 4 each, habit and drill lists 0-3, rescues 1-2. There are still zero comments on any post, so don't design around comments.",
+    "Pacing: one move per scene, 5-6 scenes, the first move right after the hook, voiceover around 80 words. Deliver every specific promise.",
+    "Hear the difference (Jan 02-04), early read only: the first ear-demo Reel ('2 reasons your mix sounds off', drift and key pairs) is at 371 reach after a few hours, 49.2% skip, 12.7s avg watch, 5 saves and 1 share. Skip matches the list baseline and sends per 1k are slightly higher (2.7 against 1.9), but reach is too young to judge. Still to check: whether a problem-plus-fix hook beats '2 reasons', and whether clipping and harsh hats carry as well as galloping kicks and sour chords. Keep to two fully heard pairs."
   ],
   "followers": {
     "2026-12-11": 0,
@@ -2964,9 +2978,65 @@
     "2026-12-30": 38,
     "2026-12-31": 40,
     "2027-01-01": 49,
-    "2027-01-02": 52
+    "2027-01-02": 53
   },
-  "pending": null,
+  "pending": {
+    "date": "2027-01-02",
+    "slot": "2027-01-02#1",
+    "theme": "Hear the difference: two knobs that fix a harsh mix. Trim: gain too hot sounds crunchy, so turn it down until the loudest part peaks just under the red. High EQ: two sets of hi-hats at full sound harsh, so start the new track's highs at 9 o'clock and trade them over 8 bars (new highs up to 12, old highs down to 9).",
+    "caption": "How to fix a harsh, distorted DJ mix on a DDJ-FLX4 or any controller: gain staging and high EQ for beginners. Sound on, you can hear both fixes.\n\n1. Trim: if the meter sits in the red, the mix gets crunchy. Turn the trim down until the loudest part of the track peaks just under the red.\n2. High EQ: two sets of hi-hats at full sound harsh. Start the new track's highs at 9 o'clock.\n3. Trade them over 8 bars: new highs up to 12, old highs down to 9.\n\nRule: trim under the red, one set of hats.\n\nWhich one was making your mixes harsh, the trim or the hats?\n\n#djtips #beginnerdj #gainstaging #ddjflx4 #djtransitions",
+    "hypothesis": "Method under test: Hear the difference. Two wrong-then-right ear demo pairs (clipping then clean gain, harsh highs then highs cut), with the crunchy clipping sound in the first 3 seconds. Everything else stays on what's proven: named controls, exact settings (just under the red, 9 o'clock, 8 bars), one move per scene, a rhythmic rule card and a specific share line. Against the first ear-demo Reel ('2 reasons your mix sounds off', 49.2% skip), this one swaps in the rescue-style hook (problem question plus the fix, 'Harsh mix? 2 knobs fix it') and two other phone-speaker-friendly sounds, to see whether skip drops toward the 39-44% rescue range and whether saves and sends per 1k beat the list baseline (14.3 and 1.9).",
+    "experiment": "hear",
+    "format": "reel",
+    "trial": false,
+    "concept": "Hear the difference: a two-knob fix list where each problem plays wrong, then right",
+    "series": null,
+    "follow_line": "A new DJ fix every day",
+    "share_line": "Send to your friend who redlines",
+    "scenes": [
+      {
+        "text": "Harsh mix? *2 knobs* fix it. Hear the *crunch*",
+        "voice": "Harsh mix? Two knobs fix it. Listen: gain too hot.",
+        "action": "trim",
+        "label": "TRIM",
+        "demo": "clipping"
+      },
+      {
+        "text": "Trim down: peaks *just under the red*",
+        "voice": "Knob one, trim. Turn it down until the loudest part peaks just under the red.",
+        "action": "meter",
+        "label": "LEVEL METER",
+        "demo": "clean_gain"
+      },
+      {
+        "text": "Both hi-hats at full: *harsh*",
+        "voice": "Now two tracks with both hi-hats at full.",
+        "action": "eq_high",
+        "label": "HIGH EQ",
+        "demo": "harsh_highs"
+      },
+      {
+        "text": "New track's highs at *9 o'clock*: crisp",
+        "voice": "Knob two, high EQ. Start the new track's highs at nine o'clock.",
+        "action": "eq_high",
+        "label": "HIGH EQ",
+        "demo": "highs_cut"
+      },
+      {
+        "text": "Trade the highs over *8 bars*",
+        "voice": "Then trade over eight bars: new highs up to twelve, old highs down to nine.",
+        "action": "eq_high",
+        "label": "HIGH EQ"
+      },
+      {
+        "text": "Trim under the red. *One set of hats.*",
+        "voice": "Trim under the red, one set of hats. Follow for a new fix every day.",
+        "action": "overview",
+        "label": ""
+      }
+    ],
+    "video": "images/2027-01-02_50.mp4"
+  },
   "failed_posts": [
     {
       "date": "2026-12-23",
@@ -3182,9 +3252,13 @@
     [
       1798905083,
       52
+    ],
+    [
+      1798922704,
+      53
     ]
   ],
   "trials_paused_until": 1798658119.1174402,
   "trials_error": "Application does not have permission for this action",
-  "replies_checked_at": 1798905088.593696
+  "replies_checked_at": 1798922717.1990993
 }
