@@ -2804,6 +2804,55 @@
       "permalink": "https://www.instagram.com/reel/Dhqq5_Fl2eZ/",
       "scored_at": 1798854079.4571722,
       "score": 103.9
+    },
+    {
+      "date": "2027-01-02",
+      "slot": "2027-01-01#2",
+      "theme": "Setup checklist for new controller owners: three settings to change before the first mix. Tempo range on the smallest option (6 or 8 percent) so the slider moves in finer steps, key lock (Master Tempo) on so a tempo change doesn't change the key, and quantize on so hot cues and loops snap to the beat.",
+      "caption": "DJ controller settings for beginners: 3 to change first on a new DDJ-FLX4 or any controller, in rekordbox or Serato.\n\n1. Tempo range: pick the smallest option (6 or 8 percent). The slider moves the BPM in finer steps, so beatmatching by ear gets easier.\n2. Key lock (called Master Tempo in rekordbox): on. Speed a track up or down and the key stays the same.\n3. Quantize: on. Hot cues and loops snap to the beat. Check your beatgrid sits on the kicks first, or they'll snap to the wrong place.\n\nSmall range. Key locked. Quantize on.\n\nSave this for your next practice session. Which of the three was off on yours?\n\n#djtips #beginnerdj #ddjflx4 #learntodj #djcontroller",
+      "hypothesis": "Ride the moment: the hook names the just-unwrapped-a-controller moment ('on new decks') at the end of a payoff-first line under 8 words, not as a question prefix, which ran 48-60% skip. Everything else stays on what's proven: a three-item list, one item per scene, named controls, exact values and a three-beat rule card. The topic is a fresh set-once checklist (tempo range, key lock, quantize), not another habits list, since that framing has faded. I expect skip under 50% and 15 or more saves, which would show that a beginner moment on a do-this list can match the drills reel.",
+      "experiment": "timely",
+      "format": "reel",
+      "trial": false,
+      "concept": "Fix list, as a three-setting setup checklist for a new controller",
+      "series": null,
+      "follow_line": "A new fix every day",
+      "share_line": "Send to the friend with new decks",
+      "scenes": [
+        {
+          "text": "*3 settings* to change on new decks",
+          "voice": "Three settings to change on a new controller before your first mix.",
+          "action": "overview",
+          "label": ""
+        },
+        {
+          "text": "1. Tempo range: *smallest* (6 or 8%)",
+          "voice": "One. Tempo range. Pick the smallest, six or eight percent. Finer steps make beatmatching easier.",
+          "action": "tempo",
+          "label": "TEMPO SLIDER"
+        },
+        {
+          "text": "2. *Key lock* ON (Master Tempo)",
+          "voice": "Two. Key lock, or Master Tempo. Turn it on, so changing a track's speed doesn't change its key.",
+          "action": "camelot",
+          "label": "KEY LOCK"
+        },
+        {
+          "text": "3. *Quantize* ON: pads snap to the beat",
+          "voice": "Three. Quantize on. Hot cues and loops snap to the beat, even when your finger's a little late.",
+          "action": "hot_cue",
+          "label": "HOT CUES"
+        },
+        {
+          "text": "*Small range.* Key locked. Quantize on.",
+          "voice": "Small range. Key locked. Quantize on. Set them once. Follow for a new fix every day.",
+          "action": "overview",
+          "label": ""
+        }
+      ],
+      "video": "images/2027-01-02_48.mp4",
+      "media_id": "17962156944337663",
+      "posted_ts": 1798854348
     }
   ],
   "lessons": [
@@ -2843,53 +2892,7 @@
     "2027-01-01": 49,
     "2027-01-02": 49
   },
-  "pending": {
-    "date": "2027-01-02",
-    "slot": "2027-01-01#2",
-    "theme": "Setup checklist for new controller owners: three settings to change before the first mix. Tempo range on the smallest option (6 or 8 percent) so the slider moves in finer steps, key lock (Master Tempo) on so a tempo change doesn't change the key, and quantize on so hot cues and loops snap to the beat.",
-    "caption": "DJ controller settings for beginners: 3 to change first on a new DDJ-FLX4 or any controller, in rekordbox or Serato.\n\n1. Tempo range: pick the smallest option (6 or 8 percent). The slider moves the BPM in finer steps, so beatmatching by ear gets easier.\n2. Key lock (called Master Tempo in rekordbox): on. Speed a track up or down and the key stays the same.\n3. Quantize: on. Hot cues and loops snap to the beat. Check your beatgrid sits on the kicks first, or they'll snap to the wrong place.\n\nSmall range. Key locked. Quantize on.\n\nSave this for your next practice session. Which of the three was off on yours?\n\n#djtips #beginnerdj #ddjflx4 #learntodj #djcontroller",
-    "hypothesis": "Ride the moment: the hook names the just-unwrapped-a-controller moment ('on new decks') at the end of a payoff-first line under 8 words, not as a question prefix, which ran 48-60% skip. Everything else stays on what's proven: a three-item list, one item per scene, named controls, exact values and a three-beat rule card. The topic is a fresh set-once checklist (tempo range, key lock, quantize), not another habits list, since that framing has faded. I expect skip under 50% and 15 or more saves, which would show that a beginner moment on a do-this list can match the drills reel.",
-    "experiment": "timely",
-    "format": "reel",
-    "trial": false,
-    "concept": "Fix list, as a three-setting setup checklist for a new controller",
-    "series": null,
-    "follow_line": "A new fix every day",
-    "share_line": "Send to the friend with new decks",
-    "scenes": [
-      {
-        "text": "*3 settings* to change on new decks",
-        "voice": "Three settings to change on a new controller before your first mix.",
-        "action": "overview",
-        "label": ""
-      },
-      {
-        "text": "1. Tempo range: *smallest* (6 or 8%)",
-        "voice": "One. Tempo range. Pick the smallest, six or eight percent. Finer steps make beatmatching easier.",
-        "action": "tempo",
-        "label": "TEMPO SLIDER"
-      },
-      {
-        "text": "2. *Key lock* ON (Master Tempo)",
-        "voice": "Two. Key lock, or Master Tempo. Turn it on, so changing a track's speed doesn't change its key.",
-        "action": "camelot",
-        "label": "KEY LOCK"
-      },
-      {
-        "text": "3. *Quantize* ON: pads snap to the beat",
-        "voice": "Three. Quantize on. Hot cues and loops snap to the beat, even when your finger's a little late.",
-        "action": "hot_cue",
-        "label": "HOT CUES"
-      },
-      {
-        "text": "*Small range.* Key locked. Quantize on.",
-        "voice": "Small range. Key locked. Quantize on. Set them once. Follow for a new fix every day.",
-        "action": "overview",
-        "label": ""
-      }
-    ],
-    "video": "images/2027-01-02_48.mp4"
-  },
+  "pending": null,
   "failed_posts": [
     {
       "date": "2026-12-23",
