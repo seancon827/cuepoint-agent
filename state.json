@@ -2941,6 +2941,65 @@
       "scored_at": 1798922704.4899116,
       "follows_est": 0.88,
       "score": 76.55
+    },
+    {
+      "date": "2027-01-02",
+      "slot": "2027-01-02#1",
+      "theme": "Hear the difference: two knobs that fix a harsh mix. Trim: gain too hot sounds crunchy, so turn it down until the loudest part peaks just under the red. High EQ: two sets of hi-hats at full sound harsh, so start the new track's highs at 9 o'clock and trade them over 8 bars (new highs up to 12, old highs down to 9).",
+      "caption": "How to fix a harsh, distorted DJ mix on a DDJ-FLX4 or any controller: gain staging and high EQ for beginners. Sound on, you can hear both fixes.\n\n1. Trim: if the meter sits in the red, the mix gets crunchy. Turn the trim down until the loudest part of the track peaks just under the red.\n2. High EQ: two sets of hi-hats at full sound harsh. Start the new track's highs at 9 o'clock.\n3. Trade them over 8 bars: new highs up to 12, old highs down to 9.\n\nRule: trim under the red, one set of hats.\n\nWhich one was making your mixes harsh, the trim or the hats?\n\n#djtips #beginnerdj #gainstaging #ddjflx4 #djtransitions",
+      "hypothesis": "Method under test: Hear the difference. Two wrong-then-right ear demo pairs (clipping then clean gain, harsh highs then highs cut), with the crunchy clipping sound in the first 3 seconds. Everything else stays on what's proven: named controls, exact settings (just under the red, 9 o'clock, 8 bars), one move per scene, a rhythmic rule card and a specific share line. Against the first ear-demo Reel ('2 reasons your mix sounds off', 49.2% skip), this one swaps in the rescue-style hook (problem question plus the fix, 'Harsh mix? 2 knobs fix it') and two other phone-speaker-friendly sounds, to see whether skip drops toward the 39-44% rescue range and whether saves and sends per 1k beat the list baseline (14.3 and 1.9).",
+      "experiment": "hear",
+      "format": "reel",
+      "trial": false,
+      "concept": "Hear the difference: a two-knob fix list where each problem plays wrong, then right",
+      "series": null,
+      "follow_line": "A new DJ fix every day",
+      "share_line": "Send to your friend who redlines",
+      "scenes": [
+        {
+          "text": "Harsh mix? *2 knobs* fix it. Hear the *crunch*",
+          "voice": "Harsh mix? Two knobs fix it. Listen: gain too hot.",
+          "action": "trim",
+          "label": "TRIM",
+          "demo": "clipping"
+        },
+        {
+          "text": "Trim down: peaks *just under the red*",
+          "voice": "Knob one, trim. Turn it down until the loudest part peaks just under the red.",
+          "action": "meter",
+          "label": "LEVEL METER",
+          "demo": "clean_gain"
+        },
+        {
+          "text": "Both hi-hats at full: *harsh*",
+          "voice": "Now two tracks with both hi-hats at full.",
+          "action": "eq_high",
+          "label": "HIGH EQ",
+          "demo": "harsh_highs"
+        },
+        {
+          "text": "New track's highs at *9 o'clock*: crisp",
+          "voice": "Knob two, high EQ. Start the new track's highs at nine o'clock.",
+          "action": "eq_high",
+          "label": "HIGH EQ",
+          "demo": "highs_cut"
+        },
+        {
+          "text": "Trade the highs over *8 bars*",
+          "voice": "Then trade over eight bars: new highs up to twelve, old highs down to nine.",
+          "action": "eq_high",
+          "label": "HIGH EQ"
+        },
+        {
+          "text": "Trim under the red. *One set of hats.*",
+          "voice": "Trim under the red, one set of hats. Follow for a new fix every day.",
+          "action": "overview",
+          "label": ""
+        }
+      ],
+      "video": "images/2027-01-02_50.mp4",
+      "media_id": "18090496058707101",
+      "posted_ts": 1798922941
     }
   ],
   "lessons": [
@@ -2980,63 +3039,7 @@
     "2027-01-01": 49,
     "2027-01-02": 53
   },
-  "pending": {
-    "date": "2027-01-02",
-    "slot": "2027-01-02#1",
-    "theme": "Hear the difference: two knobs that fix a harsh mix. Trim: gain too hot sounds crunchy, so turn it down until the loudest part peaks just under the red. High EQ: two sets of hi-hats at full sound harsh, so start the new track's highs at 9 o'clock and trade them over 8 bars (new highs up to 12, old highs down to 9).",
-    "caption": "How to fix a harsh, distorted DJ mix on a DDJ-FLX4 or any controller: gain staging and high EQ for beginners. Sound on, you can hear both fixes.\n\n1. Trim: if the meter sits in the red, the mix gets crunchy. Turn the trim down until the loudest part of the track peaks just under the red.\n2. High EQ: two sets of hi-hats at full sound harsh. Start the new track's highs at 9 o'clock.\n3. Trade them over 8 bars: new highs up to 12, old highs down to 9.\n\nRule: trim under the red, one set of hats.\n\nWhich one was making your mixes harsh, the trim or the hats?\n\n#djtips #beginnerdj #gainstaging #ddjflx4 #djtransitions",
-    "hypothesis": "Method under test: Hear the difference. Two wrong-then-right ear demo pairs (clipping then clean gain, harsh highs then highs cut), with the crunchy clipping sound in the first 3 seconds. Everything else stays on what's proven: named controls, exact settings (just under the red, 9 o'clock, 8 bars), one move per scene, a rhythmic rule card and a specific share line. Against the first ear-demo Reel ('2 reasons your mix sounds off', 49.2% skip), this one swaps in the rescue-style hook (problem question plus the fix, 'Harsh mix? 2 knobs fix it') and two other phone-speaker-friendly sounds, to see whether skip drops toward the 39-44% rescue range and whether saves and sends per 1k beat the list baseline (14.3 and 1.9).",
-    "experiment": "hear",
-    "format": "reel",
-    "trial": false,
-    "concept": "Hear the difference: a two-knob fix list where each problem plays wrong, then right",
-    "series": null,
-    "follow_line": "A new DJ fix every day",
-    "share_line": "Send to your friend who redlines",
-    "scenes": [
-      {
-        "text": "Harsh mix? *2 knobs* fix it. Hear the *crunch*",
-        "voice": "Harsh mix? Two knobs fix it. Listen: gain too hot.",
-        "action": "trim",
-        "label": "TRIM",
-        "demo": "clipping"
-      },
-      {
-        "text": "Trim down: peaks *just under the red*",
-        "voice": "Knob one, trim. Turn it down until the loudest part peaks just under the red.",
-        "action": "meter",
-        "label": "LEVEL METER",
-        "demo": "clean_gain"
-      },
-      {
-        "text": "Both hi-hats at full: *harsh*",
-        "voice": "Now two tracks with both hi-hats at full.",
-        "action": "eq_high",
-        "label": "HIGH EQ",
-        "demo": "harsh_highs"
-      },
-      {
-        "text": "New track's highs at *9 o'clock*: crisp",
-        "voice": "Knob two, high EQ. Start the new track's highs at nine o'clock.",
-        "action": "eq_high",
-        "label": "HIGH EQ",
-        "demo": "highs_cut"
-      },
-      {
-        "text": "Trade the highs over *8 bars*",
-        "voice": "Then trade over eight bars: new highs up to twelve, old highs down to nine.",
-        "action": "eq_high",
-        "label": "HIGH EQ"
-      },
-      {
-        "text": "Trim under the red. *One set of hats.*",
-        "voice": "Trim under the red, one set of hats. Follow for a new fix every day.",
-        "action": "overview",
-        "label": ""
-      }
-    ],
-    "video": "images/2027-01-02_50.mp4"
-  },
+  "pending": null,
   "failed_posts": [
     {
       "date": "2026-12-23",
